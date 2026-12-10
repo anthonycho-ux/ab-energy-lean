@@ -6,15 +6,9 @@ Except it isn't. Sitting right on top of the same wellpad is Canada's enhanced f
 
 Nobody sets out to build a maze like this. It grows the way legacy code grows when nobody owns a compiler.
 
-<!-- INSERT_HUMAN_MEMORY
-     Slot: A brief, specific memory or moment from your perspective illustrating how Alberta red tape slows down builders compared with US states like Arizona.
-     Owner: the author, not an agent.
-     Shape: 2 to 4 short sentences, first person, plain spoken.
-     Constraint: No invented anecdotes. Leave this marker intact until the author fills it in.
-     Sources an agent may NOT use to fill this: nothing in the repository.
--->
+On December 9, 2026, I saw Shopify CEO Tobi Lutke quote Richardson Dackam's formalization of Canadian federal law in Lean 4, a project that checked 207,638 cross-references across 266,332 federal sections and uncovered 2,854 broken pointers. Lutke added five words: We've got some work to do.
 
-Try building anything new in Alberta and you feel the drag immediately. In the United States, states like Arizona built their pitch to founders and infrastructure builders around getting out of the way early: statutory regulatory sandboxes where new ideas can actually be tested under clear boundaries, and executive orders like 2025-13 aimed at clearing permitting logjams before projects die in review. Alberta has passed red-tape slogans of its own, from the Automatic Yes Toolkit to 120-day approval clocks under Bill 30. Yet on the ground in upstream energy, an operator still has to reconcile provincial statutes, provincial rules, AER directives, AER manuals, regional Peace River overrides, and federal CEPA mandates that do not even agree on what legal means in 2028.
+That post hit a nerve. Try building anything new in Alberta and you feel the regulatory drag immediately compared with US states like Arizona. In the United States, states like Arizona built their pitch to founders and infrastructure builders around getting out of the way early: statutory regulatory sandboxes where new ideas can actually be tested under clear boundaries, and executive orders like 2025-13 aimed at clearing permitting logjams before projects die in review. Alberta has passed red-tape slogans of its own, from the Automatic Yes Toolkit to 120-day approval clocks under Bill 30. Yet on the ground in upstream energy, an operator still has to reconcile provincial statutes, provincial rules, AER directives, AER manuals, regional Peace River overrides, and federal CEPA mandates that do not even agree on what legal means in 2028.
 
 So instead of writing another opinion piece complaining about Canadian red tape, I decided to treat the rulebook like software and try to compile it.
 

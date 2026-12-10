@@ -2,11 +2,12 @@
 
 Every factual claim in `docs/STORY.md` must trace to an entry below or remain fenced as a human slot.
 
-## 1. Author Thesis & Origin (Supplied by User)
+## 1. Author Thesis & Origin (Supplied by User & Verified Live)
 
 | Claim | Source |
 | --- | --- |
 | Author's premise: Alberta's regulatory red tape makes it nearly impossible to promote innovation compared with US states such as Arizona | Direct user statement (2026-12-10) |
+| Inspiration trigger: Tobi Lutke (`@tobi`, 2026-12-09) posted "We've got some work to do" quoting Richardson Dackam (`@RichardsonDx`, 2026-12-08) formalizing Canadian federal law in Lean (`266,332` sections, `987,199` subdivisions, `207,638` cross-references checked, `2,854` broken references found) | Direct user statement + live X post `2130509588881354954` quoting `2130363393156739131` (verified via Aside `twitter.getTweet`) |
 
 ## 2. Verified Regulatory Corpus & Audit Numbers (`omarchy:~/Projects/ab-energy-lean`)
 
@@ -30,6 +31,5 @@ Every factual claim in `docs/STORY.md` must trace to an entry below or remain fe
 
 ## 4. Explicitly NOT in This Fact Pack (Must Not Be Invented)
 
-- Any specific personal meeting, client conversation, or Calgary anecdote not supplied by Anthony (fenced in `INSERT_HUMAN_MEMORY`).
-- Any claim about what individual AER or ECCC staff members think privately.
+- Any claim about what individual AER, ECCC, or corporate staff members think privately.
 - Any unverified benchmark of permitting approval days saved in Arizona vs. Alberta.
