@@ -1,0 +1,1374 @@
+{
+  "instrument_id": "aer-manual-023",
+  "title": "AER Manual 023: Licensee Life-Cycle Management",
+  "issuer": "AER",
+  "instrument_type": "manual",
+  "effective_date": "2026-11-01",
+  "source_url": "https://static.aer.ca/prd/documents/manuals/Manual023.pdf",
+  "source_sha256": "ad699add5d2fc1cf8e4c04e8d07980ff724edb5d07437a6bec25b1f4b8247c78",
+  "enabling_authority": "AER Directive 088",
+  "sections": [
+    {
+      "clause_id": "s.1",
+      "designation": "1",
+      "heading": "Introduction",
+      "text": "1 Introduction\nThis manual supplements Directive 088: Licensee Life-Cycle Management and expands on its\nrequirements and programs. This manual is designed to be flexible and responsive to new information.\nThe Alberta Energy Regulator (AER) actively monitors the effectiveness of these programs and updates\nthis manual as required.\nOilfield waste management facilities are included in the scope of this manual, but are approved rather\nthan licensed. The terms “licence” and “licensee” are to be read as also including oilfield waste\nmanagement approvals and oilfield waste management approval holders. The term “facility” includes\noilfield waste management facilities.\nIn this edition the method of notifications for ceased operations has changed (see section 7).",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 088",
+          "scope": "external",
+          "target_instrument": "aer-directive-088",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "section 7",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "7"
+        }
+      ]
+    },
+    {
+      "clause_id": "s.2",
+      "designation": "2",
+      "heading": "Holistic Licensee Assessment",
+      "text": "2 Holistic Licensee Assessment\nAs described in Directive 088, the holistic licensee assessment includes multiple factors. The licensee\ncapability assessment (LCA) is a critical one. Additional factors are described in section 4.5 of\nAER may consider any other factors or information that are appropriate in each circumstance. These\nfactors include other inspection, audit, or compliance elements not included in the LCA, as well as\ninformation provided to the AER through complaints and other licensee submissions and reporting.\nSection 5.2 describes other factors that may be considered in relation to transfer applications.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 088",
+          "scope": "external",
+          "target_instrument": "aer-directive-088",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Section 5.2",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "5.2"
+        }
+      ],
+      "children": [
+        {
+          "clause_id": "s.2.1",
+          "designation": "2.1",
+          "heading": "Licensee Capability Assessment",
+          "text": "2.1 Licensee Capability Assessment\nAs described in section 2 of Directive 088, the LCA uses various factors to identify the risks posed by a\nlicensee. Table 1 groups the factors described in Directive 088 into two groups-risk and performance-\nand ties them to terms used in the LCA. The groups and terms are further explained with details in the\nfollowing sections and tables.\nTable 1. Licensee capability assessment terms and factors\nLCA group LCA factors in Directive 088 LCA term\nRisk Financial health Level of financial distress\nTotal magnitude of estimated liability (active Magnitude of liability\nand inactive), including abandonment,\nremediation, and reclamation\nPerformance Remaining lifespan of mineral resources and Remaining lifespan of resources\ninfrastructure and the extent to which existing\noperations may fund current and future\nliabilities\nManagement and maintenance of regulated Operations\ninfrastructure and sites, including compliance\nwith operational requirements\nLCA group LCA factors in Directive 088 LCA term\nRate of closure activities, closure spending, Closure\nand inactive liability change\nCompliance with administrative regulatory Administration\nrequirements, including the management of\ndebts, fees, and levies\nThe LCA report is accessible to licensees at any time through OneStop and is refreshed nightly with the\nmost recent data. Note that the frequency of data updates varies by type (e.g., financial parameters are\nupdated every 12 months; total magnitude of estimated liability is updated daily).\nSnapshots of a licensee’s LCA are taken as required by the AER for decision making. A snapshot\ncaptures the licensee’s LCA results at a specific point in time. Snapshots are taken daily, or as often as\nnecessary, to maintain a record that supports regulatory decisions and performance trend analysis.\nThe AER continues to monitor and update the LCA to ensure the information remains relevant and aligns\nwith the liability management outcomes. The AER may add, remove, or recalibrate factors and\nparameters where appropriate, and any such revisions will be noted in this manual.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "section 2 of Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": "2"
+            },
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            }
+          ],
+          "children": [
+            {
+              "clause_id": "s.2.1.1",
+              "designation": "2.1.1",
+              "heading": "Risk Group",
+              "text": "2.1.1 Risk Group\nThe risk group factors in the LCA are used to assess the level of financial distress and the magnitude of\nestimated liability for each licensee and will be categorized as low, medium, or high. These factors\nevaluate the likelihood of a licensee being able to fund and manage their regulatory and liability\nobligations.\nLevel of Financial Distress\nLevel of financial distress is determined by analyzing the financial information required annually or as\ndirected by the AER through Directive 067. Widely accepted financial ratios (parameters) were selected\nbased on their ability to distinguish licensees that are financially healthy from those that are in distress.\nThe selected ratios measure a company’s profitability over time, their liquidity and ability to meet\nobligations as they come due, and the level of debt used to finance the business. Ratios are calculated\nusing information submitted directly to the AER, as required, via schedule 3 of Directive 067. The\nfinancial parameters and associated weightings used in the LCA are represented in table 2.\nTable 2. Level of financial distress: parameters, definitions, risk ranges, and associated weightings\nRelative\nParameter Description Low Medium High Weight\nNet profit margin Ratio of net profit over revenues, or the >0% ≤0% and ≤−25% 30%\n(three-year percentage of income kept as profit. This is >−25%\naverage) averaged over three years to smooth unusual\ngains/losses in a single year.\nCurrent ratio Ratio of current assets (i.e., cash and other >90% ≤90% and ≤70% 30%\nassets that are expected to be converted to >70%\ncash within a year) over current liabilities (i.e.,\namounts due to be paid to creditors within a\nyear) to measure whether a company can pay\ntheir obligations as they come due.\nDebt to equity A ratio of debt over equity to measure financial ≥0 and ≥1.33 and ≥1.67 10%\nleverage, indicating the degree to which a <1.33 <1.67 or <0\ncompany has financed its operations with\nborrowed money versus wholly owned funds.\nDebt includes amounts due to related parties\nand shareholders.\nInterest coverage A ratio of earnings over interest expense, used >3.0 ≤3.0 and ≤2.0 20%\nratio to determine how easily a company can pay >2.0\ninterest on its outstanding debt. Earnings are\nbefore interest, tax, depreciation, amortization\nand various non-cash, one-time, irregular, and\nnon-recurring items.\nCash flow from A ratio of cash flows from operations over >35% ≤35% and ≤20% 10%\noperations to debt debt, which indicates how easily a company >20%\ncan repay its debt. Debt includes amounts due\nto related parties and shareholders.\nLicensee financial information submitted to the AER is used to calculate the value of each parameter. The\nvalue of each parameter is then normalized to a value between 0 and 100 based on the ranges defined in\ntable 2. Once normalized, the parameters are weighted and added together to produce the overall\nassessment of the licensee’s level of financial distress as low (<33.3), medium (≥33.3 and <66.7), and\nhigh (≥66.7 and ≤100).\nTwo data points have been added to the financial parameters table in the LCA, based on information from\na licensee’s annual Directive 067, Schedule 3 submission:\n• an \"Audited\" flag (Y or N) that indicates whether a third party has audited the licensee’s financial\nsubmission\n• a \"Revenue Scale\" to give context to the financial ratios and risk ratings concerning a licensee’s\nrevenue. The scale is log 10 of a licensee’s total revenue (rounded to zero decimal places); it ranges\nfrom 0 to 12 (0 represents low revenue, and 12 represents high revenue).\nFinancial information provided to the AER will be kept confidential for five years as stated in section\n12.152(2)(a) of the Oil and Gas Conservation Rules (OGCR) and section 16(2) of the Pipeline Rules.\nMagnitude of Estimated Liability\nA licensee’s magnitude of estimated liability includes the total estimated liability of all its infrastructure.\nDefinitions of the different types of liability are outlined in Directive 011.\nMagnitude of estimated liability is either low, medium, or high. The thresholds are as follows:\n• Low - less than $25 million Canadian dollars\n• Medium - equal to or greater than $25 million and less than $150 million Canadian dollars\n• High - equal to or greater than $150 million Canadian dollars\nLicensees are to use the OneStop Liability Assessment Report to understand their liabilities.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "schedule 3 of Directive 067",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-067",
+                  "target_designation": "Schedule 3"
+                },
+                {
+                  "raw_text": "section 12.152(2)(a) of the Oil and Gas Conservation Rules",
+                  "scope": "external",
+                  "target_instrument": "ab-ogcr-ar-151-1971",
+                  "target_designation": "12.152(2)(a)"
+                },
+                {
+                  "raw_text": "section 16(2) of the Pipeline Rules",
+                  "scope": "external",
+                  "target_instrument": "ab-pipeline-rules-ar-125-2023",
+                  "target_designation": "16(2)"
+                },
+                {
+                  "raw_text": "Directive 067",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-067",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "OGCR",
+                  "scope": "external",
+                  "target_instrument": "ab-ogcr-ar-151-1971",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Directive 011",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-011",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Schedule 3",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Schedule 3"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.2.1.2",
+              "designation": "2.1.2",
+              "heading": "Performance Group",
+              "text": "2.1.2 Performance Group\nAt the factor level, a licensee’s performance is assessed relative to licensees with similar business type,\nsize, and production portfolio-referred to as peer groups (section 2.1.2.1). The peer groups, along with a\nweighting for each parameter and a tier methodology (section 2.1.2.2), are used to assess the individual\nparameters within a performance group and for the LCA factor itself.\nPeer Group\nThe AER uses peer groups to classify all licensees according to three attributes: primary activity type,\nproduction level, and primary production type. Peer groups allow the comparison of licensees against\nother licensees with similar attributes.\nFirst, licensees are grouped by their primary business activity:\n• Pipelines refers to licensees that hold oil or gas AER-approved pipeline licences where more than\n50% of their infrastructure is pipelines.\n• Midstream licensees hold facility licences and may handle third-party volumes for a fee. Midstream\nactivities may include the operation of a gas storage scheme, custom processing facility, water or gas\ninjection or disposal well, gas gathering, transportation or compression scheme, marketing, or any\nother activity determined by the AER to be a midstream activity. A licensee is classified as midstream\nif more than 50% of its estimated liabilities are associated with facility licences.\n• Oilfield waste management licensees hold AER-approved waste management facilities where more\nthan 50% of estimated liabilities are associated with waste management approvals.\n• Producers are licensees holding well licences where the majority of their estimated liabilities are\nassociated with well licences. These wells may or may not be active.\nSecond, the producers peer groups are further defined by the size of company based on production levels\nand their primary production or commodity type (figure 1), which have been classified as follows:\n• Micro - less than one thousand barrels of crude oil equivalent per day (MBOE/D)\n• Junior - equal to or greater than 1 and less than 10 MBOE/D\n• Intermediate - equal to or greater than 10 and less than 50 MBOE/D\n• Large/Major - equal to or greater than 50 MBOE/D\nCommodity types include the following:\n• Dry gas\n• Liquid rich gas\n• Light-medium oil\n• Heavy oil/bitumen\n• Mixed\nA two-thirds threshold was used to gather licensees into a production-commodity group. For instance, if\ntwo-thirds of a licensee’s production is light-medium oil, then that company is labelled as such.\nCompanies that do not meet the threshold for a single product fall into the “mixed” group.\nA “dry gas” producer is defined as one whose production in the last 12 months consists of 66.66% or\ngreater natural gas, of which 30% or less is condensate production. Natural gas is defined as methane,\nethane, propane, butane, and pentane. Condensate gas is defined as ethane, propane, butane, and pentane.\nFor the purpose of the LCA, the AER has consolidated some groups together to establish group sizes that\ncan represent a reasonable distribution.\nFigure 1. Illustration of peer groups\nThe above characteristics are combined into this list of primary peer groups:\n• Producer - Micro - Oil • Producer - Junior - Mixed\n• Producer - Micro - Gas • Producer - Intermediate - Oil\n• Producer - Micro - Mixed • Producer - Intermediate - Gas\n• Producer - Junior - Oil • Producer - Intermediate - Mixed\n• Producer - Junior - Gas • Producer - Large/Major - Oil or Mixed\n• Midstream • Waste Management\n• Pipelines\nFor the midstream, waste management, and pipeline peer group, only a portion of the parameters defined\nin section 2.1 are applicable. The AER is working to develop applicable parameters. In the meantime,\nholistic assessments of licensees within the pipeline peer group will often require additional information\nfrom licensees, particularly when applying for licence transfers.\nFactor and Parameter Tier Methodology\nFor most individual parameters and for each factor within the performance group described in\nsection 2.1.2, licensees are tiered according to their performance relative to the top performer (which is\nranked at 100%) and the bottom performer (ranked at 0%) within the peer group. Each licensee will fall\ninto one of three tiers:\n• Tier 1 is for performers with a ranking of 75% or higher within the peer group’s performance range.\n• Tier 2 is for performers ranking below 75% and above 25% within the range.\n• Tier 3 is for performers ranking 25% or below within the range.\nAppendix 3 provides worked examples of tier ranking and handling of extreme data points (outliers).\nLicensees submit information to the AER on a recurring basis according to existing directives and\nrequirements, which is used to calculate the tiers.\nThe ranking for the following parameters is based on predefined thresholds, rather than a peer\ncomparison:\n• crossover timeline (see table 3)\n• administrative levy compliance (see table 6)\n• orphan fund levy compliance (see table 6)\nThe parameters and weights vary to reflect the differences in peer groups, as the relevance of some\nparameters depend on the business activity (defined in section 2.1.2.1). Parameters with higher weights\nare more informative of performance for that business activity and therefore have greater influence on the\nfinal tier level.\nWhere values cannot be calculated for one or more parameters that comprise a factor, the weightings of\nthe other parameters are scaled or prorated to compensate for the missing data.\nLicensees can see their own LCA data and where they rank relative to their peers. They can also see\nwhich other licensees are included in their peer group. However, detailed data for those peers is not\navailable.\nNew licensees will not have historical performance data, therefore, the LCA may identify them as more or\nless risky than they actually are. The AER will take this into consideration when conducting holistic\nlicensee assessments of new licensees.\nPerformance Group Parameters\nThe tables below describe the parameters used in the performance group. Most parameter calculations are\nbased on a 36-month performance window unless otherwise stated.\nRemaining Lifespan of Resources\nThis factor (table 3) evaluates the expected longevity of a licensee’s mineral resources and infrastructure,\nas well as the ability of current operations to fund required closure activities. A detailed explanation of\nhow the crossover timeline parameter is calculated can be found in appendix 1.\nTable 3. Remaining lifespan of resources: parameters and associated weightings\nWeights\nWaste\nParameter Description Producers Midstream Pipeline management\nProduction Annualized rate of change of 25% 0% 0% 0%\ntrend production over the previous 36\nmonths, subject to the availability of\ndata.\nInactive well Ratio of inactive wells to wells that 25% 30% 30% 30%\nratio have not been abandoned (both\nactive and inactive).\nMarginal well Ratio of wells producing 1.59 cubic 25% 0% 0% 0%\nratio metres of oil equivalent per day (10\nbarrels of oil equivalent per day) or\nless to active wells.\nInactive facility Ratio of inactive facilities to facilities 15% 70% 70% 65%\nratio that have not been abandoned (both\nactive and inactive).\nCrossover Estimate of the timeframe when the 10% 0% 0% 5%\ntimeline magnitude of inactive liability will\nexceed the forecasted operating cash\nflow from remaining proven,\ndeveloped reserves.*\nTier 1 (ranking 100%) = very far: >15\nyears\nTier 1 (ranking 80%) = far: ≥7 and\n<15 years\nTier 2 (ranking 50%) = medium: ≥3\nand <7 years\nTier 3 (ranking 0%) = near: <3 years\n* Operating cash flow is forecasted using ST-98 commodity prices and proprietary internal estimates of fixed and variable operating\nexpenses. The AER considers only proved, developed, producing, and non-producing reserves. The information is refreshed quarterly to\naccount for changes in price forecasts, and to improve the confidence in the forecasted decline rates based on the most recent production\nreporting available through Petrinex.\nOperations\nThis factor (table 4) evaluates a licensee’s commitment to safe and responsible operations. Currently, it is\nmeasured in terms of regulatory compliance, responsiveness to addressing noncompliances (e.g.,\nnoncompliance follow-up rate), and recent incidents (e.g., spills and releases).\nTable 4. Operations: parameters and associated weightings\nWeights\nWaste\nParameter Description Producers Midstream Pipeline management\nDirective 013 Ratio of medium- and high-risk 25% 0% 0% 0%\nnoncompliance wells with Directive 013\nrate noncompliance to medium- and\nhigh-risk inactive wells (excludes\nmedium-risk type 6 wells).\nField Ratio of late follow-ups to total 10% 20% 20% 25%\nnoncompliance follow-ups for field inspections and\nfollow-up rate waste management audits for the\nprevious 36 months.\n(Follow-ups require completion by a\nspecified deadline.)\nField Ratio of all unsatisfactory 15% 40% 30% 40%\nnoncompliance inspections and waste management\nrate audits to total inspections and waste\nmanagement audits in the Field\nInspection System (FIS) for the\nprevious 36 months.\nPipeline Number of pipeline incidents per 25% 15% 50% 15%\nincident rate average number of 10 kilometres of\noperating pipeline lengths, for the\nprevious 36 months.\nRelease and Number of release incidents to the 25% 25% 0% 20%\nspill rate average number of active wells and\nfacilities, excluding those with\nreclamation certificates or that are\nreclamation exempt, for the\nprevious 36 months.\nClosure\nThis factor (table 5) considers recent closure activities, closure spending, and the licensee’s inactive\nliability change. Inactive liability is the estimated liability associated with inactive and\nabandoned/decommissioned wells and facilities.\nTable 5. Closure: parameters and associated weightings\nWeights\nWaste\nParameter Description Producers Midstream Pipeline management\nClosure spending Ratio of licensee-reported 20% 10% 0% 20%\nrate eligible closure spending for a\ngiven calendar year to the\nlicensee’s inactive liability at the\ntime the quota for that year was\ndetermined.\nWeights\nWaste\nParameter Description Producers Midstream Pipeline management\nInactive liability Annualized rate of change of 20% 10% 0% 20%\ntrend inactive liability over the previous\n36 months.\nWell abandonment Ratio of total wells abandoned to 10% 10% 5% 15%\nrate (produced) average count of inactive wells,\nfor the previous 36 months (wells\nthat produced).\nWell abandonment Ratio of total wells abandoned to 5% 0% 0% 10%\nrate (non-produced) average count of inactive wells,\nfor the previous 36 months (wells\nthat never produced).\nWell reclamation Ratio of total wells reclaimed to 10% 10% 20% 15%\nrate (produced) average count of abandoned\nwells, for the previous 36 months\n(wells that produced).\nWell reclamation Ratio of total wells reclaimed to 5% 0% 0% 0%\nrate (non-produced) the average count of abandoned\nwells, for the previous 36 months\n(wells that never produced).\nFacility Ratio of total facilities 10% 25% 0% 0%\nabandonment rate abandoned to the average count\nof inactive facilities, for the\nprevious 36 months.\nFacility reclamation Ratio of total facilities reclaimed 10% 25% 0% 0%\nrate to average count of abandoned\nfacilities, for the previous 36\nmonths.\nPipeline Ratio of total pipeline segments 10% 10% 75% 20%\nabandonment rate abandoned to the average count\nof total pipeline segments, for\nthe previous 36 months.\nAdministration\nThis factor (table 6) considers a licensee’s compliance with AER fees and levies, as well as the status of\nany outstanding or overdue amounts owed to the Crown for mineral lease expiries.\nTable 6. Administration: parameters and associated weightings\nWeights\nWaste\nParameter Description Producers Midstream Pipeline management\nOrphan fund Status of invoices: 33% 33% 40% 50%\nlevy compliance* • Tier 1 (ranking 100%) =\nlicensee has no outstanding\nbalance and no penalty\ninvoices for late payment.\n• Tier 2 (ranking 74%) =\nlicensee has 1 late payment\ninvoice in the past 3 years.\nWeights\nWaste\nParameter Description Producers Midstream Pipeline management\n• Tier 2 (ranking 50%) =\nlicensee has 2 late payment\ninvoices in the past 3 years\nor is on a payment plan.\n• Tier 2 (ranking 26%) =\nlicensee has 3 late payment\ninvoices in the past 3 years.\n• Tier 3 (ranking 0%) =\nlicensee has an outstanding\nbalance.\n• Null (ranking Null) = licensee\nwas not issued any\ninvoice(s) for the levy.\nAdministrative Status of invoices: 33% 33% 60% 25%\nlevy compliance* • Tier 1 (ranking 100%) =\nlicensee has no outstanding\nbalance and no penalty\ninvoices for late payment.\n• Tier 2 (ranking 74%) =\nlicensee has 1 late payment\ninvoice in the past 3 years.\n• Tier 2 (ranking 50%) =\nlicensee has 2 late payment\ninvoices in the past 3 years\nor is on a payment plan.\n• Tier 2 (ranking 26%) =\nlicensee has 3 late payment\ninvoices in the past 3 years.\n• Tier 3 (ranking 0%) =\nlicensee has an outstanding\nbalance.\n• Null (ranking Null) = licensee\nwas not issued any\ninvoice(s) for the levy.\nMineral lease The number of wells on expired 33% 33% 0% 25%\nexpiries mineral leases requiring\nabandonment after the 12-month\ndeadline in the notice of\nnoncompliance.\n* Orphan fund levy compliance and administrative levy compliance are based on predefined thresholds rather than peer comparisons.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 013",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-013",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "section 2.1.2.1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.1.2.1"
+                },
+                {
+                  "raw_text": "section 2.1.2.2",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.1.2.2"
+                },
+                {
+                  "raw_text": "section 2.1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.1"
+                },
+                {
+                  "raw_text": "section 2.1.2",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.1.2"
+                },
+                {
+                  "raw_text": "Appendix 3",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 3"
+                },
+                {
+                  "raw_text": "appendix 1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "clause_id": "s.2.2",
+          "designation": "2.2",
+          "heading": "Licensee Profiles",
+          "text": "2.2 Licensee Profiles\nThe holistic licensee assessment is a key element in better understanding a licensee’s unique\ncharacteristics, circumstances, risks, and capability. Licensees with similar characteristics are grouped\ninto licensee profiles using the LCA intelligence and other relevant factors of the holistic licensee\nassessment as applicable. The primary information used in all profiles are level of financial distress,\nmagnitude of estimated liability, and remaining lifespan of resources. Based on the circumstances,\nadditional relevant information is used as appropriate. The profiles are currently identified as follows:\n• Financially capable - Licensees with low to medium levels of financial distress and tier 1 and tier 2 in\nremaining lifespan of resources\n• Financially distressed - Licensees with a high level of financial distress\n• Potential sustainability concerns - Licensees with low to medium levels of financial distress and tier 3\nin remaining lifespan of resources\nAdditional profiles may be identified to reflect licensees’ unique characteristics, circumstances, risks, and\ncapability.",
+          "definitions": [],
+          "cross_references": []
+        },
+        {
+          "clause_id": "s.2.3",
+          "designation": "2.3",
+          "heading": "Licensee Business Status",
+          "text": "2.3 Licensee Business Status\nThe licensee’s business status provides insight into a company’s stage of business, from applying for\nDirective 067 eligibility to no longer operating in Alberta. This business status for companies is similar to\nthe life-cycle status used to track the stages of infrastructure development, such as for wells or facilities.\nIn this manual, “company” means a corporation (Alberta or otherwise), an individual, a partnership, or\nother type of entity that currently or previously existed in Alberta. See appendix 4 for the business status\nused to monitor a licensee’s progression through the business stages.\nThe AER will use the business status to identify which licensees to include or exclude from the orphan\nfund levy (as described in Directive 011) and the closure quotas (as described in Directive 088).\nIn addition to the statuses listed above, the AER will also assign a sub status. See appendix 4 for\ndescriptions of the company status and sub status.",
+          "definitions": [
+            {
+              "term": "company",
+              "definition_text": "a corporation (Alberta or otherwise), an individual, a partnership, or"
+            }
+          ],
+          "cross_references": [
+            {
+              "raw_text": "Directive 067",
+              "scope": "external",
+              "target_instrument": "aer-directive-067",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 011",
+              "scope": "external",
+              "target_instrument": "aer-directive-011",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "appendix 4",
+              "scope": "internal",
+              "target_instrument": "aer-manual-023",
+              "target_designation": "Appendix 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clause_id": "s.3",
+      "designation": "3",
+      "heading": "Licensee Management Program",
+      "text": "3 Licensee Management Program\nThe Licensee Management Program assesses licensees who may be at risk of not meeting their regulatory\nand liability obligations. The desired outcomes are that licensees will\n• proactively conduct timely closure work and reduce liability,\n• maintain integrity of infrastructure and site, and\n• manage infrastructure to minimize the risk to the public and environment.\nThe Licensee Management Program uses licensee profiles to prioritize producer licensees (see\nsection 2.2). Prioritized licensees will be holistically assessed to identify risks that will need to be\nmitigated by the licensee.\nThe holistic licensee assessment is a key element in better understanding licensees and uses information\nas described in section 2. As the AER undertakes further scrutiny of the licensee, the AER may engage\nthe licensee to inform them that they are being assessed and to request supplemental information to\nsupport the assessment as required by Directive 088. Once the holistic licensee assessment is completed,\nthe AER will take appropriate regulatory actions to address the identified risks or concerns to support\nachieving the desired outcomes. The Licensee Management Program uses the Integrated Compliance\nAssurance Framework as a guide, described in Manual 013: Compliance and Enforcement Program.\nRegulatory actions can include the following:\n• education\n• limiting licensee eligibility in accordance with Directive 067\n• requiring closure plans in accordance with section 3.015 of the OGCR and 82.2 of the Pipeline Rules\n• compliance and enforcement tools (see section 6 of Manual 013)\n• security collection (see Directive 068)\n• reasonable care and measure (RCAM) orders (see section 26.2 of the Oil and Gas Conservation Act\n[OGCA] and 22.1 of the Pipeline Act)",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 3.015 of the OGCR",
+          "scope": "external",
+          "target_instrument": "ab-ogcr-ar-151-1971",
+          "target_designation": "3.015"
+        },
+        {
+          "raw_text": "section 6 of Manual 013",
+          "scope": "external",
+          "target_instrument": "aer-manual-013",
+          "target_designation": "6"
+        },
+        {
+          "raw_text": "section 26.2 of the Oil and Gas Conservation Act",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": "26.2"
+        },
+        {
+          "raw_text": "Directive 088",
+          "scope": "external",
+          "target_instrument": "aer-directive-088",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Manual 013",
+          "scope": "external",
+          "target_instrument": "aer-manual-013",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 067",
+          "scope": "external",
+          "target_instrument": "aer-directive-067",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Pipeline Rules",
+          "scope": "external",
+          "target_instrument": "ab-pipeline-rules-ar-125-2023",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 068",
+          "scope": "external",
+          "target_instrument": "aer-directive-068",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "OGCA",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Pipeline Act",
+          "scope": "external",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "section 2.2",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "2.2"
+        },
+        {
+          "raw_text": "section 2",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "2"
+        }
+      ]
+    },
+    {
+      "clause_id": "s.4",
+      "designation": "4",
+      "heading": "Inventory Reduction Program",
+      "text": "4 Inventory Reduction Program\nThe Inventory Reduction Program (IRP) consists of closure quotas, closure nomination, and directed\nclosure.\nClosure quotas are an obligation for licensees to abandon, remediate, and reclaim their oil and gas sites by\nsetting minimum required amounts of closure work, money to be spent on closure activities, or both. Each\nyear, the AER establishes a minimum annual amount of money to be spent on closure activities, referred\nto as the industry closure quota. Individual licensee quotas are derived from the industry closure quota.\nClosure nomination enables eligible requesters to request wells and facilities be closed that have been in\nan inactive or abandoned state for five or more years. (See appendix 5 for information on validating\nfacility operational life-cycle statuses.) Closure nomination complements closure quotas by prioritizing\neligible nominated sites for closure.\nDirected closure enables the AER, when required for specific licensees, licences, or sites, to prioritize or\naccelerate closure work. Under section 3.015 of the OGCR and section 78 of the Pipeline Rules, the AER\ncan direct the licensee to provide a closure plan for the closure of some or all of its wells, facilities, and\npipelines.\nTogether, these IRP components require industry to prioritize and proactively complete closure work to\nreduce liabilities.\nThe IRP requires licensees to demonstrate their progress towards closure. The program uses the term\n“closure milestone” when setting out expectations and processes. A closure milestone is the completion of\nclosure activities that progress infrastructure or a site to an “abandoned” or “reclamation-certified\" status,\nresulting in a change in licence status and the licensee’s estimated liability.\nReporting serves as an indicator of progress in closure activity, allowing the AER to monitor licensee\nprogress on closure activities. If a licensee fails to demonstrate progress, the AER has the authority under\nsection 3.015 of the OGCR to direct the priority and timing of closure activities.\nIRP components are not the only requirements that licensees must satisfy for the closure of a site.\nAlignment with other processes or requirements under different legislation and instruments may be\nneeded.\nThe licensee is responsible for ensuring that closure activities and timelines are coordinated across all\napplicable processes and requirements, including requesting changes to existing closure plans and\nalignment with other obligations.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 3.015 of the OGCR",
+          "scope": "external",
+          "target_instrument": "ab-ogcr-ar-151-1971",
+          "target_designation": "3.015"
+        },
+        {
+          "raw_text": "section 78 of the Pipeline Rules",
+          "scope": "external",
+          "target_instrument": "ab-pipeline-rules-ar-125-2023",
+          "target_designation": "78"
+        },
+        {
+          "raw_text": "OGCR",
+          "scope": "external",
+          "target_instrument": "ab-ogcr-ar-151-1971",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "appendix 5",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Appendix 5"
+        }
+      ],
+      "children": [
+        {
+          "clause_id": "s.4.1",
+          "designation": "4.1",
+          "heading": "Closure Quotas",
+          "text": "4.1 Closure Quotas\nLiability associated with inactive and abandoned wells and facilities is used to determine the licensee\nquota annually for each licensee. Licensees can view which infrastructure is included within OneStop.\nCurrently, waste management approvals are not included when determining the licensee quota.\nThe industry closure quota is based on inactive liability and historical closure performance and considers\nfactors such as commodity prices and service sector availability. The industry closure quota is available\non the AER’s website and updated annually.\nThe licensee quota will be determined by assigning licensees their proportionate share of the industry\nclosure quota (a licensee’s inactive estimated liability divided by the industry’s inactive estimated liability\nmultiplied by the annual industry closure quota on the date the inactive liability is determined).\nThe determination of the licensee quota from 2022 to 2025 was calculated using a two-rate approach,\nwhich included the licensee's proportion of the industry inactive liability and level of financial distress as\ndetermined by the LCA (see section 2.1.1). A lower spend rate was applied to licensees with a high level\nof financial distress, and a higher spend rate was applied to those not in financial distress.\nSend any questions related to closure quotas to InventoryReduction@aer.ca.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "section 2.1.1",
+              "scope": "internal",
+              "target_instrument": "aer-manual-023",
+              "target_designation": "2.1.1"
+            }
+          ],
+          "children": [
+            {
+              "clause_id": "s.4.1.1",
+              "designation": "4.1.1",
+              "heading": "Licensee Quota",
+              "text": "4.1.1 Licensee Quota\nEach year, licensees will be provided with their annual licensee quota in OneStop.\nLicensees with a licensee quota of $50 000 or less can choose to pay a security deposit in lieu of meeting\nthe licensee quota. Licensees are encouraged to conduct closure work to reduce their total liability. For\nmore details related to security, see section 6 of this manual and refer to Directive 068: Security Deposits\nand Directive 088.\nAfter the AER processes an amalgamation of licensees under Directive 067, the successor licensee will be\nprovided an updated quota, which will be the combined quotas of the separate licensees. The successor\ncan view the updated licensee quota in OneStop. A transaction of the licensee quota amounts will be\nrecorded for both entities. This will occur for the current year and the future year where the quota has\nbeen assigned, but the year has not yet started (e.g., from September through December). Amalgamated\nquotas will not be prorated and will include eligible spend submissions made by the amalgamated entity.\nAs such, the successor entity does not need to resubmit spending made by the amalgamated entity.\nFor more information on eligible costs that count towards licensee quotas, refer to appendix 2. For\nreporting requirements, refer to sections 4.1.5 and 4.2.9. See section 5 for details on how transfers affect\nlicensee quotas.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 068",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-068",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Directive 088",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-088",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Directive 067",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-067",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "section 6",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "6"
+                },
+                {
+                  "raw_text": "appendix 2",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 2"
+                },
+                {
+                  "raw_text": "section 5",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "5"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.1.2",
+              "designation": "4.1.2",
+              "heading": "Banked Spend",
+              "text": "4.1.2 Banked Spend\nBanked spend will be piloted for licensees from 2025 through 2028. In early 2028, the AER will evaluate\nthe banked spend approach and whether the IRP objectives are being achieved. The AER will then decide\nwhether to continue banked spend beyond 2028.\nLicensees exceeding their 2025, 2026, or 2027 licensee quota by at least 20% will have the excess eligible\nspending banked and applied between 2026 and 2028, if needed. Licensees are to be compliant with AER\nrequirements to have the excess eligible spend banked and applied.\nLicensees with unused banked spend who have not met their licensee quota do not need to contact the\nAER to request that it be applied. The AER will apply unused banked spend to a shortfall in the licensee’s\nclosure spending for the year.\nBanked spend does not apply to licensees with a $0 licensee quota. This includes licensees that received\nan exemption as a micro or junior dry gas producer.\nClosure spending submitted after the March 31 reporting deadline is ineligible for banking. Incorrectly\nsubmitted spending that is removed from a licensee’s eligible submitted spending will be removed from\nany banked spend. If removed spending brings the licensee’s spend exceedance below the 20% threshold,\nthe licensee will no longer be eligible for banked spend that year.",
+              "definitions": [],
+              "cross_references": []
+            },
+            {
+              "clause_id": "s.4.1.3",
+              "designation": "4.1.3",
+              "heading": "Area-Based Closure Approach",
+              "text": "4.1.3 Area-Based Closure Approach\nThe AER encourages collaboration among companies completing closure work in similar areas.\nParticipants can complete more closure work for the same closure budget by leveraging opportunities to\ncollaborate with other companies. The area-based closure (ABC) approach and mapping tool are provided\nto support this. The ABC mapping tool in OneStop is available to all licensees and oilfield service\ncompanies. Companies can use OneStop to\n• identify the areas and specific closure activities they are planning to execute, with estimated project\nstart timelines, and\n• provide companies with a map of current and future closure programs, potentially allowing them the\nability to share contractor services and reducing the overall unit cost.\nUsing the ABC mapping tool is not required; however, licensees and oilfield service providers are\nencouraged to use it to collaborate on closure projects. Licensees can submit and view “proposed” and\n“confirmed” ABC projects in OneStop.\n• Proposed ABC projects - These projects are submitted by licensees and identify areas where the\nlicensee is considering closure. These projects are earlier in the planning stage and may not have\nbudget allocated and may be delayed or cancelled. Licensees may submit project proposals up to a\nmaximum of five years out. This function provides a great opportunity for industry to collaborate\nmore effectively during the planning stages of a project before finalizing resources and budgets.\n• Confirmed ABC projects - These projects are submitted by licensees and identify areas where work is\nintended to start within the current or upcoming year. Proposed and confirmed ABC projects are\nsubmitted in OneStop under the Close tab.",
+              "definitions": [],
+              "cross_references": []
+            },
+            {
+              "clause_id": "s.4.1.4",
+              "designation": "4.1.4",
+              "heading": "Eligible Closure Spending",
+              "text": "4.1.4 Eligible Closure Spending\nAs defined within sections 1(1)(b), 1(1)(vv), and 1(1)(vv.12) of the OGCA and section 1(1)(b), 1(1)(w),\nand 1(1)(x.3) of the Pipeline Act, closure spending is considered the reasonable costs actually incurred in\nthe abandonment, remediation, and reclamation of a well, facility, or pipeline.\nFor the purposes of the IRP, only costs incurred for the following count towards a licensee quota:\n• closure of inactive and abandoned sites\n• closure activity on a well or facility that has been shut-in within the program year, is progressing\ntowards abandonment, and no production has been reported since the program year ended\n• abandonment and remediation of pipeline and pipeline installations that result in an abandoned status\nThe AER will verify the licence status when closure spending is submitted and again at the closure\nspending submission deadline. Licences with a verified “inactive” status on either of those dates will have\nthe respective closure spending applied to the licensee quota.\nCosts incurred to close a borrow pit created for wells or facilities may be reported against the associated\nwell or facility licences. Closure spending will count towards a licensee’s quota only if the wells or\nfacilities are inactive.\nThe following are examples of expenditures that do not count towards a licensee quota:\n• goods and services tax (GST)\n• flat-rate overhead (e.g., utilities, administrative support, supplies, and general business expenses)\nexceeding 3% of eligible expenditures\n• well and facility suspension\n• reactivation of wells, facilities, or pipelines\n• pipeline discontinuation as well as their associated installations\n• abandonment, remediation, or reclamation on active sites with ongoing reported production\n• surface casing vent flow testing that is not directly related to well abandonment\n• invoices for planned closure activity that has not yet occurred\n• operational activities at sites associated with an operational Environmental Protection and\nEnhancement Act approval\nThe AER will assess reported closure spending to determine whether a company is compliant in meeting\ntheir licensee quota, as well as using this information as the basis for future updates to the magnitude of\nestimated liability.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "OGCA",
+                  "scope": "external",
+                  "target_instrument": "ab-ogca-rsa-2000-o-6",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Pipeline Act",
+                  "scope": "external",
+                  "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Environmental Protection and Enhancement Act",
+                  "scope": "external",
+                  "target_instrument": "ab-epea",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "section 1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "1"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.1.5",
+              "designation": "4.1.5",
+              "heading": "Reporting Closure Spending",
+              "text": "4.1.5 Reporting Closure Spending\nThe licensee is to report all closure spending for the previous calendar year by March 31 of every year,\nunless otherwise specified by AER requirements or as directed by the AER. Only the licensee of record\ncan submit closure activity and spending, and it should submit all eligible closure spending incurred.\nFor transferred licences, once the transfer has been completed, the previous licensee will be unable to\nsubmit credit towards their closure spending for the transferred licences.\nClosure Spending Reporting Options and Considerations\nAll closure activity and closure spending are reported through OneStop. OneStop is also the interface to\nview licensee quotas and closure activity related to the Closure Spending.\nClosure spending and closure activity reporting are recorded by category (abandonment, environmental\nsite assessments, remediation, and reclamation) and by infrastructure type (well, facility, and pipeline and\nassociated installations).\nLicensees are expected to report all closure spending for a calendar year in OneStop, regardless of the\nsource of funding. There are several ways to report closure spending in OneStop:\n• Report spending for an individual well or facility licence under Close/Spending (not available for\npipelines).\n• Report closure spending for multiple well, facility, or pipeline licences at one time using the bulk\nupload function (see section 4.1.5.2).\n• Report closure spending either on an ongoing basis as costs are incurred or when a closure milestone\nis achieved.\n• Divide closure spending proportionally among applicable licences and appropriate activities for\nmultiple licenses associated with large closure projects (e.g., divide costs to build a winter access road\nthat are directly related to executing eligible closure activities on multiple sites).\n• Separate costs associated with a site-specific liability assessment (SSLA) into the appropriate spend\ncategories. For example, report the costs for a Phase 1 ESA under the “Environmental Site\nAssessment” category and “Phase 1 Completed” type. Report the cost of the SSLA report under the\n“Remediation” category and “Additional ESAs” type.\nThe Government of Alberta’s site rehabilitation program (SRP) provided funding for closure work to\noilfield service contractors. The program launched in April 2020 and closed in February 2023. The AER\ndeducted the total amount of the SRP funding from a licensee’s total closure spending reported. The\nlicensee-funded portion of the closure work counts towards a licensee quota.\nFor more information on eligible costs that count towards licensee quotas, refer to appendix 2. Closure\nspending reporting details are based on the current OneStop reporting structure and are subject to change.\nLicensees may report closure spending at any time during the calendar year and may make multiple\nsubmissions. However, the most recent submission supersedes any previous submissions that share the\nsame spend year, spend category, spend type, and licence number. If the most recent submission is\ndetermined to be ineligible, the superseded submission will not be reinstated. Licensees are advised to\nonly resubmit spend submissions when necessary.\nAny access costs required to complete closure (e.g., ice road construction to access inactive sites) should\nbe entered under the closure activity occurring at the site. For example, the costs (spending) for an ice\nroad constructed to access a well for closure should be added to the abandonment costs and submitted\nunder the Total Abandonment Completed spending type. Furthermore, costs for ice roads constructed in\nDecember for abandonment work that will be completed in the January - March timeframe should be\nreported in the calendar in which the abandonment work was completed. If ice roads were constructed to\nmultiple sites, the cost should be divided among the sites.\nWhen reporting costs related to well abandonments or reabandonments, licensees can either report the\ntotal aggregated cost (i.e., work completed) or report cost breakdowns by stages (work only partially\ncompleted).\nReporting spending by stages (partial reporting) is useful for licensees that wish to count closure spending\ntowards the current year’s licensee quota, but the closure milestone will not be completed until the\nfollowing year. However, once a licensee has reported closure spending as either partial or total, they\ncannot change the reporting type. For example, a licensee that made a partial report the previous year\ncannot report an aggregate total in the next year; reporting must continue using the applicable stages.\nFor a well that requires reabandonment, a new total reabandonment completed spend type can only be\nentered after adding a new reabandonment activity and end date.\nBulk Uploads\nLicensees can submit closure spending data using the bulk uploads feature in OneStop. The bulk upload\nfunctionality and associated required template can be found in OneStop (Bulk Uploads > Upload\nCategory: Closure Spending). Currently, the bulk upload feature is the only way to submit pipeline\nclosure spending.\nConsider the following when using bulk uploads:\n• The bulk upload template is in Excel (xlsx format) for ease of use. However, when uploading,\nOneStop only accepts these files in a comma-separated values (CSV) format.\n• Licensees are encouraged to refer to the Reference Guide tab in the bulk upload templates for further\nguidance.\n• The conversion to CSV should happen at the very end. Editing the CSV file after it has been created\nresults in “errored” statuses or incomplete submissions.\n• Each row in a bulk upload is a unique submission. OneStop will validate the bulk upload file one row\nat a time. If all the rows in the file pass validation and no errors are found, the upload status is\n“Complete.” If any rows have an error, the upload status is “errored.” A downloadable error file will\nbe generated indicating which rows were not accepted. The rows without errors will be successfully\nuploaded.\n• The AER recommends a maximum of 400 entries in a bulk upload file. Bulk upload files with more\nthan 400 entries are prone to timing out, and the submissions are not completed.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "section 4.1.5.2",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.1.5.2"
+                },
+                {
+                  "raw_text": "appendix 2",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "clause_id": "s.4.2",
+          "designation": "4.2",
+          "heading": "Closure Nomination",
+          "text": "4.2 Closure Nomination\nAs described in the OGCR, eligible requesters may nominate for closure oil and gas wells or facilities that\nare in an inactive or abandoned state for five or more years. The number of years a well or facility has\nbeen inactive is determined using the AER’s current licence data. Once nominated, licensees are required\nto prioritize these sites for closure. For more information regarding the definition of inactive wells and\nfacilities, refer to section 6.\nThe closure nomination process is not intended for addressing environmental or safety issues at a site. If\nsuch issues exist, requesters should call the AER’s Energy and Environmental Emergency 24-Hour\nResponse Line at 1-800-222-6514.\nThe closure nomination process is as follows:\n1. An eligible requester, as defined in section 3.016 of the OGCR, who has a well or facility on their\nland that has been in an inactive or abandoned state for five or more years, may submit a closure\nrequest using the closure nomination form on the AER website.\n2. The AER reviews the nomination to determine whether the requester and the site meet the eligibility\ncriteria.\n3. Once the AER reviews the licensee’s response regarding eligibility, the requester will be informed of\nthe outcome. The licensee is notified of the nomination by email and is given the opportunity to\nprovide relevant information regarding eligibility.\n4. Accepted nominations will be assigned a number and posted on the Closure Nomination Dashboard\non the AER website.\n5. If accepted, the licensee will be required to submit a closure plan for approval using the “CN\nLicensee Response Form” on OneStop and provide any supporting documents to\nClosure.Nomination@aer.ca, referencing the closure nomination number.\n6. The licensee must complete and report the closure work based on the defined timelines of the\napproved closure plan unless the AER approves changes to the plan.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "defined in section 3.016 of the OGCR",
+              "scope": "definition",
+              "target_instrument": "ab-ogcr-ar-151-1971",
+              "target_designation": "3.016"
+            },
+            {
+              "raw_text": "OGCR",
+              "scope": "external",
+              "target_instrument": "ab-ogcr-ar-151-1971",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "section 6",
+              "scope": "internal",
+              "target_instrument": "aer-manual-023",
+              "target_designation": "6"
+            }
+          ],
+          "children": [
+            {
+              "clause_id": "s.4.2.1",
+              "designation": "4.2.1",
+              "heading": "Eligible Requesters",
+              "text": "4.2.1 Eligible Requesters\nEligible requesters are recognized representatives who can be verified with documentation:\n• title holders for private lands, verified with a record of title for a landowner\n• a member of the council of a band as defined in the Indian Act for reserve lands, verified by a band\ncouncil resolution or letter\n• Métis settlement council members or chairperson for Métis settlements, verified by letter\n• the mayor or councillor of a municipality for municipally owned land, verified by letter\n• the holder of an overlapping disposition that has been issued under Part 3 of the Public Lands,\nAdministration Regulation, verified by a disposition number and disposition holder name\n• the minister responsible for the Public Lands Act, verified by a disposition number and disposition\nholder name\nA request for closure can be made using the closure nomination form on www.aer.ca. If an eligible\nrequester does not have internet access or requires assistance in completing the form, they can contact\ntheir nearest AER field centre or contact the AER Customer Contact Centre at 1-855-297-8311. The same\ninformation is required regardless of how the closure nomination is submitted.\nFollowing the AER’s review of the nomination (i.e., eligibility of the requester and site), the requester\nwill be notified of the result by email to the addresses provided in the request. Reasons will be provided if\nthe nomination does not meet the eligibility criteria.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Public Lands Act",
+                  "scope": "external",
+                  "target_instrument": "ab-public-lands-act",
+                  "target_designation": ""
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.2.2",
+              "designation": "4.2.2",
+              "heading": "Eligible Sites",
+              "text": "4.2.2 Eligible Sites\nThe AER will verify the eligibility of the nominated well or facility based on the available data. The AER\nwill consider the following criteria when verifying a nominated site:\n• infrastructure type\n• licence state and duration of inactivity or abandonment (five years or more)\n• well or facility location\n• no active reclamation certificate application exists\n• the site does not have a “reclamation-certified” status\n• site status is not “reclamation-exempt”\n• requester has certified the accuracy of the request\nThe licensee will receive the details of the nomination and will have the opportunity to provide additional\ninformation. Licensees can confirm the life-cycle status of their assets using the following (appendix 5\nprovides information on validating facility operational life-cycle statuses):\n• The inactive well licence list on the Directive 013: Suspension Requirements for Wells webpage.\n• A list of all inactive facilities is available in OneStop.\nThe AER may consider the following as evidence relevant to the eligibility of a well or facility:\n• facility records\n• production records\n• any other information the AER considers relevant in the circumstances\nThe AER will review the licensee’s response and verify site eligibility. The AER may request further\ninformation from the requester, licensee, or other parties to complete the review. The AER will post\nverified requests for closure to its publicly available Closure Nomination Dashboard, where the assigned\nnomination number, the status of the closure nomination, closure plan details, and the progress of closure\nactivities are available.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 013",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-013",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "appendix 5",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 5"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.2.3",
+              "designation": "4.2.3",
+              "heading": "Withdrawing Closure Nominations",
+              "text": "4.2.3 Withdrawing Closure Nominations\nOnly the eligible requester can withdraw the closure nomination. The eligible requester can email\nClosure.Nomination@aer.ca with a request to withdraw the nomination, citing the nomination number.\nThe eligible requester should also notify the licensee of the withdrawal request. The AER will remove the\nclosure nomination from the Closure Nomination Dashboard after withdrawal is confirmed.",
+              "definitions": [],
+              "cross_references": []
+            },
+            {
+              "clause_id": "s.4.2.4",
+              "designation": "4.2.4",
+              "heading": "Completing the “CN Licensee Response Form”",
+              "text": "4.2.4 Completing the “CN Licensee Response Form”\nThe “CN Licensee Response Form,” available on OneStop, is used by a licensee to respond to a closure\nnomination. Completing the form is a required step in the closure nomination process. The form provides\nthe AER with information on how the licensee intends to proceed with closure activities for the\nnominated site. This submission is not an application, and public notice is not required.\nUpon receiving the email notification of an eligible closure nomination from the AER, the licensee must\ncomplete and submit the form within 90 days. If a licensee has evidence that a well or facility nominated\nfor closure does not meet the eligibility criteria, the licensee must submit the completed form, along with\nsupporting evidence of ineligibility, to Closure.Nomination@aer.ca within 30 days of notification (see\nsection 4.2.1 and 4.2.2).\nUsing the “CN Licensee Response Form,” a licensee may select one of the following closure plan\noptions:\n• Baseline closure plan (default approved plan): Timelines are set based on the date of closure plan\napproval and the maximum allowable times set out in tables 1 and 2 of Directive 088 (section\n4.2.5.1).\n• Non-baseline closure plan: The AER will review the licensee’s requested closure activity timelines.\nThe licensee must provide supporting evidence for the proposed timelines (section 4.2.5.2).\n• Proposal to defer a closure plan: The licensee must provide supporting evidence for a deferral and\nan estimated start date for closure activities (section 4.2.6).\n• Changes to existing approved closure plan: This includes changing timelines for non-baseline\nclosure plan or changing closure plan options (section 4.2.7).\n• Closure timelines already in place: Timelines were set due to other regulatory requirements\n(section 4.2.8).\nOnce the closure plan option has been selected, the licensee identifies which closure activities have been\ncompleted for the site and which closure activity is required next. Closure activities identified as\ncompleted will be excluded from the approved closure plan.\nIf a licensee selects any option other than a baseline closure plan, additional details and supporting\ndocuments may be required to justify the selected option. The AER will review the “CN Licensee\nResponse Form” and any supporting documents submitted and will render a decision.\nSubmit any questions or supporting documents to Closure.Nomination@aer.ca and reference the closure\nnomination number in the subject line.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 088",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-088",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "section 4.2.1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.1"
+                },
+                {
+                  "raw_text": "section 4.2.5.1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.5.1"
+                },
+                {
+                  "raw_text": "section 4.2.5.2",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.5.2"
+                },
+                {
+                  "raw_text": "section 4.2.6",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.6"
+                },
+                {
+                  "raw_text": "section 4.2.7",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.7"
+                },
+                {
+                  "raw_text": "section 4.2.8",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.8"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.2.5",
+              "designation": "4.2.5",
+              "heading": "Closure Plans",
+              "text": "4.2.5 Closure Plans\nEach closure activity and its associated timeline will only be included in an approved closure plan if the\nAER receives information via the “CN Licensee Response Form” or closure activity reporting that closure\nwork is required at the eligible nominated site.\nIf any closure activities (e.g., abandonment) have been completed before nomination, the next applicable\nclosure activity will be the starting point for the approved closure plan.\nClosure plans, including plan updates, will be posted on the Closure Nomination Dashboard.\nSee appendix 6 for examples of how closure activity deadline dates are set.\nBaseline Closure Plans\nThe baseline closure plan is the default approved plan unless the AER approves an alternative. The AER\nwill apply the timelines for closure activities required for the site based on the information provided by\nthe licensee on “CN Licensee Response Form.” Deadline dates will be based on the necessary closure\nactivities outlined in tables 1 and 2 of Directive 088, with the total timeline determined by the closure\nactivities applicable to each site.\nIf OneStop reporting identifies that a closure activity (such as a Phase 2 ESA or remediation) is needed\nbut not initially included in the approved baseline closure plan, refer to section 4.2.6.3 for how the closure\nplan will be updated.\nNon-Baseline Closure Plans\nNon-baseline closure plans are intended for situations where the complexities or challenges of completing\nclosure activities are likely to prevent a licensee from meeting baseline timelines. The following are\nexamples of when a non-baseline closure plan may be appropriate:\n• Well re-entry: Abandoned well licences that, upon further evaluation, require re-entry and\nreabandonment (reabandonment would not otherwise be included in a baseline closure plan).\n• Extended well abandonment timelines: Resolution of well integrity issues, such as surface casing\nvent flow or gas migration, may exceed the maximum two-year timeframe allowable for a baseline\nclosure plan.\n• Complex site conditions: Abandoning a facility site with numerous infrastructure and components\nmay exceed the scope and allowable timelines for a baseline closure plan.\n• Extended remediation timelines: Remediation is expected to exceed the maximum two-year\ntimeframe allowable for a baseline closure plan.\n• Extended reclamation timelines: Establishing vegetation is expected to exceed the maximum\ntimeframes allowable for a baseline closure plan.\nWhen selecting a non-baseline closure plan, the licensee must provide additional information supporting\nthe selection. The following are examples of information that should be included:\n• a description of complexity or location challenges\n• a description of other on-site infrastructure affecting closure activity\n• contamination management reports (OneStop Record of Site Condition submission ID)\n• a Remedial Action Plan (OneStop Record of Site Condition submission ID)\n• a Risk Management Plan (OneStop Record of Site Condition submission ID)\n• the latest report on surface casing vent flow or gas migration\n• reference to related order (e.g., order number)\n• private or ABC plan existence\nThe AER may also consider the following factors when assessing non-baseline closure plans:\n• the nature and complexity of issues associated with the well or facility\n• the proposed closure activity and associated timeframes\n• the results of the holistic licensee assessment\n• existing closure activity-related orders for licensee, well, or facility\n• number of wells and facilities nominated for closure\n• any other factor identified by the AER (e.g., an SSLA)\nIf OneStop reporting identifies that a closure activity (such as Phase 2 ESA or remediation) is needed but\nnot initially included in the approved non-baseline closure plan, refer to section 4.2.5.3 below for how the\nclosure plan will be updated.\nFurthermore, if a non-baseline closure plan is approved, additional terms and conditions or reporting may\nbe required to demonstrate closure progress.\nClosure Plan Changes Based on OneStop Reporting\nWhere OneStop reporting (see table 7) indicates that a closure activity not included in the approved\nclosure plan is now required for the site, the approved closure plan will be updated to include the\nadditional closure activity with deadline dates based on the timelines in table 2 of Directive 088. The\nfollowing are examples of closure plan changes:\n• Phase 1 ESA reporting, reported before the closure activity deadline date, indicates that a Phase 2\nESA is required.\n• Phase 2 ESA reporting, reported before the closure activity deadline date, indicates that remediation\nis required.\n• Revegetation Initiated reporting indicates the identification of land use and the selection of a\nrevegetation practice that allows additional time to complete the reclamation certificate or equivalent.\nClosure activities and their associated timelines added to an approved closure plan based on OneStop\nreporting will use the initial closure plan approval date when updating closure activity deadline dates,\nregardless of when the previous activity was reported. The closure activity deadline dates will remain\nunchanged for subsequent closure activities if an activity is completed and reported earlier than the\nrequired deadline date. If a licensee cannot meet the table 2 (Directive 088) timelines in its approved\nclosure plan, the licensee may apply for a non-baseline closure plan (see section 4.2.7).\nSee appendix 6 for examples of how closure activity deadline dates are set.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 088",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-088",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "appendix 6",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 6"
+                },
+                {
+                  "raw_text": "section 4.2.6.3",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.6.3"
+                },
+                {
+                  "raw_text": "section 4.2.5.3",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.5.3"
+                },
+                {
+                  "raw_text": "section 4.2.7",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "4.2.7"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.2.6",
+              "designation": "4.2.6",
+              "heading": "Proposal to Defer the Closure Plan",
+              "text": "4.2.6 Proposal to Defer the Closure Plan\nIt may be appropriate in some cases to defer the submission of a closure plan, for example:\n• the nominated well or facility is attached to an active site (e.g., a well is on a site that is actively used\nfor another activity)\n• the well or facility is being transitioned to another purpose, such as development of another resource\n(e.g., geothermal development, monitoring site, etc.)\nWhen selecting the proposal to defer option on the “CN Licensee Response Form,” the licensee must\nprovide supporting information to justify deferring the closure plan. The following are examples of\nsupporting information to be included:\n• repurpose or reactivation plans, or the application number for a well or facility transitioning to other\npurposes and measurable actions\n• notice of disclosure or an application number associated with the transition for a licence that is\ntransitioning or is affected by another decision in progress\n• description of activities and licence numbers of licences preventing closure of the nominated well or\nfacility if it is associated with other active infrastructure\n• date and description of exemption\n• reclamation certificate or letter of closure number and date if one exists for the licence\nThe AER may consider the following factors when assessing a proposal to defer the closure plan:\n• the results of the holistic licensee assessment\n• current licence status (e.g., abandoned) and condition of the site\n• age of the well or facility and proposed alternate activity\n• existing closure activity-related orders for the licensee or the site\n• any other factor identified by the AER\nThe AER may deny the selection of the proposal to defer the closure plan.\nA proposal to defer the closure plan may be approved with additional terms or conditions, which may\ninclude a request to update information from time to time.\nSee appendix 6 for an example of updating a proposal to defer a closure plan.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "appendix 6",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 6"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.2.7",
+              "designation": "4.2.7",
+              "heading": "Licensee-Requested Changes to Existing Closure Plan or Proposal to Defer the Closure",
+              "text": "4.2.7 Licensee-Requested Changes to Existing Closure Plan or Proposal to Defer the Closure\nPlan\nA licensee may request a change to an approved closure plan or a proposal to defer closure by submitting\na new “CN Licensee Response Form.” The AER will review the change request and assess the\njustification and effects on the completion of closure activities. The closure activity deadline dates in the\napproved closure plan will continue in effect until the AER decides on the proposed change. The AER\nwill indicate in its decision whether the closure activity deadlines are based on the initial closure plan\napproval date or are modified based on the closure plan approval date for the change.\nAER decisions on closure plans and proposals to defer closure plans are made based on the licence and\nsite information available at the time the licensee submits the “CN Licensee Response Form.” If there is a\nchange to either the information provided by the licensee or to circumstances that the AER may have\nconsidered in its decision to approve a closure plan or deferral proposal, the licensee must submit a\nrequest for change.\nSee appendix 6 for an example of updating a proposal to defer a closure plan.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "appendix 6",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 6"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.4.2.8",
+              "designation": "4.2.8",
+              "heading": "Closure Plan Exemptions and Cross-Jurisdictional Nominations",
+              "text": "4.2.8 Closure Plan Exemptions and Cross-Jurisdictional Nominations\nThere may be cases where the AER has verified a closure nomination but determines that no closure plan\nis required. These cases will be identified on the Closure Nomination Dashboard. Examples include the\nfollowing:\n• The licence is designated as orphaned, and the Orphan Well Association is completing the closure of\nthe site.\n• The licensee is insolvent, but a known working interest participant has received a closure order\nrequiring closure to be addressed.\n• The licensee is undergoing licensee management intervention that includes closure requirements for\nthe timing of closure.\n• The site is on First Nation reserve land, where multiple regulators may be involved. For example, the\nAER enforces abandonment timelines, and Indian Oil and Gas Canada has regulatory oversight for\nthe closure activities.",
+              "definitions": [],
+              "cross_references": []
+            },
+            {
+              "clause_id": "s.4.2.9",
+              "designation": "4.2.9",
+              "heading": "Closure Activities and Reporting Closure Nomination",
+              "text": "4.2.9 Closure Activities and Reporting Closure Nomination\nApproved closure plans will specify the closure activities to be completed by the deadline dates.\nReporting on closure activity progress demonstrates that the closure activity deadline dates are being\nachieved.\nThe licensee must report the completion of each closure activity by the activity deadline date in the\napproved closure plans, unless an earlier reporting deadline is set by other AER requirements or directed\nby the AER. The closure activity reporting deadline date is the last day of the calendar quarter in which\nthe closure activity is to be completed and reported (March 31, June 30, September 30, December 31);\nexcept for reporting for the reclamation certificate or equivalent closure activity, where the deadline date\nis December 31. See Appendix 6 for examples of how closure activity deadline dates are set.\nThe licensee must plan and execute closure activities to meet the deadline dates and demonstrate\ncompliance with the reporting methods described in table 7. The AER encourages proactive reporting to\nensure sufficient time to address any issues with the reporting. Only the licensee of record can report on\nthe completion of closure activities.\nTable 3 in Directive 088 lists the closure activity reporting requirements for closure nomination, while\ntable 7 below provides details on the closure activity descriptions and reporting methods. Other regulatory\nrequirements may prescribe additional reports and submissions (e.g., record of site condition, release\nreporting); the licensee is responsible for complying with all other reporting requirements.\nTable 7. Reporting closure activity\nClosure\nactivity Description Reporting methods\nAbandonment Completing abandonment in accordance with Well licence: Submit well abandonment\napplicable requirements (e.g., Directive 020 for in OneStop under\nwells and Directive 011 for facilities). “Close>Abandonment>Wells” to\nNote: indicate the date of original\nabandonment or reabandonment.\n• Wells reporting is required to be submitted\nwithin 30 days of completing cutting and capping Facility licence: Submit facility\nof the well as per Directive 020. abandonment in OneStop under\n“Close>Abandonment>Facilities” to\n• Facility reporting is required to be submitted\nindicate the equipment removal\nwithin 30 days of completing the facility\ndeadline date.\nabandonment as per Directive 011.\nEquipment Completion of the permanent dismantlement of Submit a progressive reclamation report\nremoval the site in a manner that ensures the site is in a in OneStop under\npermanently safe and secure condition. “Close>Reclamation>Progressive\nEquipment removal is the removal of all on-site Reclamation” which indicates\ninfrastructure not associated with a separate equipment removal is complete.\nlicence (e.g., a pipeline licence), which includes: The progressive reclamation\n• any equipment (licensed or unlicensed), such submission date will be used to monitor\nas aboveground or underground storage tanks, on completion of the closure activity.\nlease piping, and support piles; and\n• leaving buried portions of surface equipment\nin place only when\no removal is not practical,\no it is permitted by regulation, and\no it is rendered permanently safe and secure.\nPhase 1 ESA Preliminary assessment completed to assess the Submit a Phase 1 ESA in OneStop\npotential for any operations, activities, or events to under “Close>Environmental Site\nhave resulted in contamination on a site as per Assessment>New ESA Phase 1.\nthe Environmental Site Assessment Standard. The Phase 1 ESA is required to indicate\nIf the reported Phase 1 ESA results submitted whether a Phase 2 ESA is needed in\nbefore the activity deadline date indicate a Phase the “Result of the Phase 1” field.\n2 ESA is required for the site, the Phase 2 ESA The “Phase 1 ESA Completed Date”\nclosure activity will be added to the closure plan. submission is used to monitor\ncompletion of the closure activity.\nPhase 2 ESA Completion of a Phase 2 ESA to establish the Submit a Phase 2 ESA in OneStop\npresence or absence of released substances as under “Close>Environmental Site\nper the Environmental Site Assessment Standard. Assessment>New Phase 2/3.”\nIf the most recent Phase 2 ESA results submitted The Phase 2 ESA that is reported\nbefore the activity deadline date indicate that site closest to the closure activity deadline\nremediation is required, the remediation activity date is required to indicate whether\nwill be added to the site closure plan. remediation is needed in the “Result of\nPhase 2/3” field.\nThis Phase 2 ESA submission date will\nbe used to monitor completion of the\nclosure activity.\nClosure\nactivity Description Reporting methods\nRemediation Completion of remediation and demonstration that Submission and acceptance of the\ncontamination has been addressed in accordance RoSC in OneStop is under\nwith the Remediation Regulation. \"Close>Submission>Record of Site\nThe record of site condition (RoSC) confirms that Condition.\"\nremediation guidelines have been met and no • Intent of Submission: “Regulatory\nfurther remediation is required. or Administrative Closure of\nContamination”\n• Submission Type: “Contamination\nReview for Reclamation”\nThe RoSC submission date will be used\nto monitor completion of the closure\nactivity.\nRevegetation Completion of replacement of soils and Submission of a CARL in OneStop\ninitiated completion of revegetation initiation activities under “Close>Submission>Conditional\n(seeding, planting, natural recovery). Adjustment of Reclamation Liability.”\nIf the Conditional Adjustment of Reclamation The CARL submission is required to\nLiability (CARL) submission indicates the indicate the “Criteria Applied” and\nselection of a revegetation practice that allows for Reseeding/Planting Practices Used”\nadditional time to complete the reclamation within the “Site Characterization” field.\ncertificate or equivalent closure activity for the The “Revegetation Initiated Date” will be\nsite, the additional time will be added to the site used to monitor completion of the\nclosure plan. closure activity.\nReclamation Submission of an application that demonstrates An application for reclamation certificate\ncertificate or the site meets the applicable reclamation criteria has been submitted and approved in\nequivalent for the intended end land use and the subsequent OneStop under\nreceived issuance of a reclamation certificate or equivalent “Close>Reclamation>New\nfor the site. Reclamation.”\nIf a certificate of equivalence is issued\nby another governing body, it is the\nresponsibility of the licensee to provide\nthe information to the AER.\nThe date on which the licence status\nchanges to “Reclamation Certified” will\nbe used to monitor completion of the\nclosure activity.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 088",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-088",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Directive 020",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-020",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Directive 011",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-011",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Appendix 6",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "clause_id": "s.4.3",
+          "designation": "4.3",
+          "heading": "Directed Closure",
+          "text": "4.3 Directed Closure\nUnder section 3.015 of the OGCR and section 78 of the Pipeline Rules, the AER can request that a\nlicensee provide a closure plan for the closure of some or all of its wells, facilities, and pipelines. When\nrequesting a closure plan, the AER will specify the information required. The closure plan may include\n• closure activities and closure timelines,\n• the priority of closure for specific wells, facilities, and pipelines,\n• required reporting, and\n• any other requirements to support the closure work.\nWhen directing timing and the priority of closure work, the AER will specify requirements in the\ndirection provided to the licensee. For example, directed closure complements closure nomination, and in\ncertain cases, the AER may direct closure of eligible nominated sites. This could include requiring a\nlicensee to complete closure of a site using baseline closure plan timelines outlined in tables 1 and 2 in\nDirective 088.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "section 3.015 of the OGCR",
+              "scope": "external",
+              "target_instrument": "ab-ogcr-ar-151-1971",
+              "target_designation": "3.015"
+            },
+            {
+              "raw_text": "section 78 of the Pipeline Rules",
+              "scope": "external",
+              "target_instrument": "ab-pipeline-rules-ar-125-2023",
+              "target_designation": "78"
+            },
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            }
+          ]
+        },
+        {
+          "clause_id": "s.4.4",
+          "designation": "4.4",
+          "heading": "Compliance",
+          "text": "4.4 Compliance\nLicensees that do not meet their licensee quota and closure nomination requirements, including meeting\nthe reporting deadline, are noncompliant. Licensees that do not select or provide closure plans and\nsupporting information for nominated wells or facilities and do not meet the associated timelines and\nreporting requirements are noncompliant. The AER encourages early reporting to ensure adequate time is\nallowed to account for any potential reporting issues. To ensure that regulatory requirements are being\nmet, the AER undertakes performance evaluations and will assess those licensees holistically to determine\nappropriate compliance assurance activities.\nEach year, the AER determines a licensee’s compliance with its licensee quota. Starting in 2026,\ncompliance with the licensee quota will be determined using either a rolling three-year period or a single\ncalendar year.\nLicensees with an average licensee quota of $200 000 or less over the preceding three years will have\ntheir compliance assessed on a rolling three-year period. The AER will compare a licensee’s cumulative\nlicensee quota to its cumulative eligible reported spending for the current year and the two previous years.\nFor example, the 2025 licensee quota year will assess the three-year period from 2023 to 2025. If a\nlicensee’s cumulative eligible reported spending (including security paid either in lieu of or because of\ncompliance) is equal to or greater than its cumulative licensee quota, it is considered compliant. If the\nlicensee’s cumulative eligible reported spending is less than their cumulative licensee quota, they are\nconsidered noncompliant, and the AER will assess appropriate compliance actions.\nIf a licensee has a shortfall in their three-year cumulative licensee-funded spending and a security deposit\nhas been collected for this noncompliance, the AER may allocate the security deposit to one or more\nyears within that three-year period.\nThe AER’s compliance and enforcement activities are guided by the Integrated Compliance Assurance\nFramework and Manual 013. For more information, see the Compliance Assurance Program. The AER’s\nresponse to IRP-related noncompliances may include the following:\n• Application of security requirements as per Directive 068.\n• Direct the timing and priority of closure activities.\n• Require additional reporting on closure progress.\n• Require any other activities or reporting that the AER considers necessary.\nBased on the activities that are occurring at a site and a review of site status on the Closure Nomination\nDashboard, if an eligible requester thinks that a licensee is likely to fail to meet its approved closure plan,\nthey can notify the AER by reporting complaints to the AER’s Energy and Environmental Emergency\n24-Hour Response Line at 1-800-222-6514.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "Manual 013",
+              "scope": "external",
+              "target_instrument": "aer-manual-013",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 068",
+              "scope": "external",
+              "target_instrument": "aer-directive-068",
+              "target_designation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clause_id": "s.5",
+      "designation": "5",
+      "heading": "Licence Transfers",
+      "text": "5 Licence Transfers",
+      "definitions": [],
+      "cross_references": [],
+      "children": [
+        {
+          "clause_id": "s.5.1",
+          "designation": "5.1",
+          "heading": "Applications",
+          "text": "5.1 Applications\nThere are two types of licence transfer applications that can be submitted to the AER:\n• Applications to transfer licences between licensees are submitted by both parties through the\ndesignated information submission system.\n• Applications to transfer licences that are part of a company that is under the care of the Orphan Well\nAssociation or where the current licensee is unable to initiate a transfer application may be facilitated\nby the AER in a process referred to as a regulator-directed transfer (RDT). Contact\nDirective088Transfers@aer.ca to initiate an RDT application.\nDirective 088 identifies the licence statuses eligible for inclusion in a licence transfer application.\nPreviously, reclamation-certified and reclamation-exempt licences could not be included in a transfer\napplication. However, the AER may now apply its discretion to require licensees to include the transfer of\nreclamation-certified and reclamation-exempt licences that are part of an insolvency proceeding,\ncorporate cleanout, or white map sales transaction, for example. The AER encourages licensees to contact\nthe AER to discuss their specific circumstances with respect to reclamation-certified and\nreclamation-exempt licences.\nOnce registered in the designated information submission system, a licence transfer application is posted\non the Public Notice of Application tool. A decision on the application will not be issued until the period\nfor filing a statement of concern, as specified in the public notice of application, has lapsed.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            }
+          ]
+        },
+        {
+          "clause_id": "s.5.2",
+          "designation": "5.2",
+          "heading": "Holistic Licensee Assessment of Transfer Applications",
+          "text": "5.2 Holistic Licensee Assessment of Transfer Applications\nA holistic licensee assessment will be performed on the licensees involved in a transfer application, as\ndescribed in Directive 088.\nThe AER encourages licensees to consider their situation in light of the holistic licensee assessment, both\npre- and post-transfer application of the transferor and transferee, so they understand how the application\nwill be assessed. When required to understand the unique circumstances of their situation, the AER will\ncontact the transferor and transferee to clarify the holistic licensee assessment result.\nBefore submitting a licence transfer application, licensees are encouraged to request a preapplication\nmeeting with the AER by emailing Directive088Transfers@aer.ca. The intent of these meetings is to answer\nany process-related questions or clarify application requirements before submission. Statutory decisions will\nnot be made at preapplication meetings; the preapplication meetings are strictly intended for furthering\nunderstanding of the licence transfer application process.\nThe following factors may trigger further scrutiny of the licensees and application:\n• Directive 067, section 4.5, “Unreasonable Risk Factors”\n• key LCA factors (see section 2.1 for further description)\n− financial health - medium or high assessed level of financial distress\n− magnitude of estimated liability - medium or high estimated total magnitude of liability pre- or\npost-transfer\n− remaining lifespan of resources -tier 2 or 3 assessment pre- or post-transfer\n• licensee is new to holding eligibility as per Directive 067, and there is no financial or operational\nhistory to support the holistic assessment of the licensee\n• other factors determined by the AER, where further scrutiny of the licensee’s post-transfer holistic\nassessment identifies a significant risk, including, for example, the following:\n− compliance performance of each licensee\n− site-specific risks\n− administrative sanctions, as described in section 6.5 of Manual 013\n− statements of concern submitted on a transfer application\n− multiple transfer applications or multiple parties involved in the transfer\n− repeated transfer of licences\n− repeated transfer applications between the same or related parties\n− compliance under the Public Lands Administration Regulations\n− new licensees or licensees with limited history/data\n− new applications or resubmission related to previous transfer decisions\n− submission of a new application related to a previous application\n− reclamation-certified and reclamation-exempt licences\n− transfer with the intent to repurpose wells or sites for alternative use (e.g., helium, lithium,\ngeothermal, etc.)\n− transfer of a licence where site conditions have indicated that the estimated liability is\nsignificantly higher than the regional estimated liability\n− overall scope and scale of transaction (e.g., a large change in inventory)\nAfter reviewing the above factors, the AER will decide whether the application is approved, approved\nwith conditions, or denied. Conditions of approval may include a security deposit.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "section 6.5 of Manual 013",
+              "scope": "external",
+              "target_instrument": "aer-manual-013",
+              "target_designation": "6.5"
+            },
+            {
+              "raw_text": "Directive 067, section 4.5",
+              "scope": "external",
+              "target_instrument": "aer-directive-067",
+              "target_designation": "4.5"
+            },
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 067",
+              "scope": "external",
+              "target_instrument": "aer-directive-067",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "section 2.1",
+              "scope": "internal",
+              "target_instrument": "aer-manual-023",
+              "target_designation": "2.1"
+            }
+          ]
+        },
+        {
+          "clause_id": "s.5.3",
+          "designation": "5.3",
+          "heading": "Supplemental Information Requests",
+          "text": "5.3 Supplemental Information Requests\nApplicants may be prompted to provide additional information to support the transfer application review\nand decision as described in Directive 088. These requests may include information like the following:\n• transferor and transferee corporate history\n− director and officer information\n− field and administrative compliance\n• inventory management plans that include current AER licences and licences included in the transfer\ntransaction\n• operational plans and strategies for the asset and synergies with existing assets\n• an updated SSLA\n• progress on contaminated sites with locations and details\n• financial statements under Directive 067\n• reserves and net present value analysis for the licensee’s existing assets plus the assets within the\ntransfer application; any other supporting information, such as\n− a reserves report (third-party report to be provided when available)\n− lease operating statements\n• additional financial information, which may include items such as transaction purchase price and\nsource of financing\nFailure to provide the requested supplemental information may result in the application being considered\nincomplete and consequently closed.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 067",
+              "scope": "external",
+              "target_instrument": "aer-directive-067",
+              "target_designation": ""
+            }
+          ]
+        },
+        {
+          "clause_id": "s.5.4",
+          "designation": "5.4",
+          "heading": "Transfers and the Licensee Quota",
+          "text": "5.4 Transfers and the Licensee Quota\nThe AER evaluates licensee quota adjustments based on the inactive liability associated with the\ntransferred licences at the time the licensee quota was determined (i.e., September of the previous year).\nOnly transferred licences that contributed to a licensee’s quota will result in an adjustment.\nLicensees without a licensee quota for the current spend year (e.g., received an exemption) may receive a\nlicensee quota because of a licence transfer. The licence transferor would have its licensee quota adjusted.\nConversely, where a licensee without a licensee quota (i.e., spend set at zero or no inactive licences at the\ntime spend was set) transfers inactive licences to another licensee, no licensee quota adjustment would be\nrequired because of the transfer. For example, if a licensee were granted an exemption from the licensee\nquota or if licences included in the transfer were active at the time the spend was determined, there would\nbe no closure quota to transfer. The amount of licensee quota added to the transferee will equal that\nremoved from the transferor.\nThe AER will prorate the amount of licensee quota adjusted between the parties based on the date of\nlicence transfer approval (i.e., when the transferee becomes the licensee of record). For transfers that\noccur before the end of the current spend year (e.g., September to December 2026) and after the following\nyear's licensee quota has been set (e.g., 2027), the adjustment will include the prorated amount of the\ncurrent spend year (2026) and the full amount of the following spend year (2027) for the inactive liability\nof the transferred licences. The adjusted licensee quota will be available in OneStop when the transferee\nbecomes the licensee of record.\nParties should assess the effects of the licensee quota before transferring licences. The transferor, as the\ncurrent licensee of record, should ensure that comprehensive licensee quota data for the licences included\nin the transfer application is provided to the transferee, so they can understand the obligations being\nassumed.\nLicence transferors cannot submit closure spending after a licence has been transferred to another party.",
+          "definitions": [],
+          "cross_references": []
+        },
+        {
+          "clause_id": "s.5.5",
+          "designation": "5.5",
+          "heading": "Transfers of Oilfield Waste Management Facilities and Oilfield Waste",
+          "text": "5.5 Transfers of Oilfield Waste Management Facilities and Oilfield Waste\nManagement Components Associated with a Well or Facility Licence\nTo align with the new Liability Management Framework, transfers of oilfield waste management facilities\n(OWMFs) will now be assessed as part of a licence transfer application and undergo a holistic licensee\nassessment, as described in Directive 088. However, the designated information submission system used\nfor licence transfer applications is not currently tailored for OWMF approval transfers. Until changes can\nbe made, applicants are to follow the instructions below.\nIf an OWMF is to be transferred along with other licences, follow the process described in section 5 of\nDirective 088, specifically requirement 25(a). Should the transfer application get approved, the associated\nOWMF approval will be updated.\nTo transfer an OWMF approval alone (i.e., no well, facility, or pipeline licences are being transferred),\nfollow the process described in section 5 of Directive 088, specifically requirement 25(b). When\nsubmitting the transfer, applicants are to include the following:\n• the standalone Transfer Application Declaration from appendix 1 of Directive 088, available in the\nforms section of the website (the attachment of the transfer declaration will be taken as consent to the\ndeclaration)\n• an SSLA in accordance with Directive 001 and Directive 011\n• a list of waste management facilities requested for transfer\nIf the transfer is approved, the respective approvals will be amended following standard AER processes.\nIf there is an oilfield waste management component (as defined in Directive 058: Oilfield Waste\nManagement Requirements for the Upstream Petroleum Industry) associated with a licence transfer\napplication, applicants need to email Directive088Transfers@aer.ca upon submission of the application\nand identify which specific facility or well licences have oilfield waste management components\nassociated with them.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "section 5 of Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": "5"
+            },
+            {
+              "raw_text": "appendix 1 of Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": "Appendix 1"
+            },
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 001",
+              "scope": "external",
+              "target_instrument": "aer-directive-001",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 011",
+              "scope": "external",
+              "target_instrument": "aer-directive-011",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 058",
+              "scope": "external",
+              "target_instrument": "aer-directive-058",
+              "target_designation": ""
+            }
+          ]
+        },
+        {
+          "clause_id": "s.5.6",
+          "designation": "5.6",
+          "heading": "Transfers Affecting Closure Nomination",
+          "text": "5.6 Transfers Affecting Closure Nomination\nIf a well or facility nominated for closure is part of a transfer application or amalgamation, the selected\nclosure plan option and approved closure plan, including timelines, will transfer with the well or facility\nlicences. The transferee or amalgamation successor is responsible for being aware of any closure-\nnominated wells and facilities that come into their possession. Check the Closure Nomination Dashboard\nfor closure-nominated wells and facilities.",
+          "definitions": [],
+          "cross_references": []
+        },
+        {
+          "clause_id": "s.5.7",
+          "designation": "5.7",
+          "heading": "Transfer Application Decision",
+          "text": "5.7 Transfer Application Decision\nApplication decision timelines are provided in the AER Estimated Application Processing Timelines\ndocument found on the AER’s website. Applicants can use the integrated application registry (IAR) query\ntool to check on the status of applications registered with the AER, including licence transfers\n(see table 8).\nTable 8. IAR codes for transfer application status\nIAR status code Definition\nLic_Trans_Deficient Application flagged for additional review\nAwtg_Business_Apprvl Application review completed, pending AER system approval\nDisposition_Issued Application approved and disposition of approval letter has been sent by\nAER’s system\nApplication_Denied Application has been closed/denied\nClosed_Withdrawn Application processed as withdrawn in AER’s system\nA licence transfer application may be closed as incomplete, approved, approved with conditions, or\ndenied. For applications approved with conditions, conditions may include the following:\n• submission of financial statements at specified intervals\n• commitment to reactivate wells within a specified timeframe\n• commitment to improve compliance performance\n• security deposits\n• additional oversight and reporting\n• other specific application conditions determined appropriate by the AER",
+          "definitions": [],
+          "cross_references": []
+        }
+      ]
+    },
+    {
+      "clause_id": "s.6",
+      "designation": "6",
+      "heading": "Security",
+      "text": "6 Security\nAs the AER works to implement the new liability management framework in phases, the security\ncollection approach will also be updated in phases. The initial phase in 2021 resulted in improvements\nwithin Directive 088, applying the holistic licensee assessment to the Licensee Management Program,\nIRP, and transfer applications. Transitional details around this next phase are outlined in Directive 068.\nThe AER will continue to rely on the authorities in Directive 068 and the OGCR to require security when\nrequired to offset the estimated costs of carrying out activities necessary to ensure the protection of the\npublic and the environment and to address regulatory and liability obligations, including closure.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 088",
+          "scope": "external",
+          "target_instrument": "aer-directive-088",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 068",
+          "scope": "external",
+          "target_instrument": "aer-directive-068",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "OGCR",
+          "scope": "external",
+          "target_instrument": "ab-ogcr-ar-151-1971",
+          "target_designation": ""
+        }
+      ],
+      "children": [
+        {
+          "clause_id": "s.6.1",
+          "designation": "6.1",
+          "heading": "Security Determination and Calculation",
+          "text": "6.1 Security Determination and Calculation\nUnder Part 1.1 of the OGCR, the AER has broad authority to require security deposits across the energy\ndevelopment life cycle to offset the estimated costs of carrying out activities necessary to ensure the\nprotection of the public and the environment.\nWhen it is determined that security is required, the amount may be any combination of the following:\n• value of liability under Directive 011\n− marginal wells (defined in Directive 011)\n− inactive wells (defined in Directive 013)\n− inactive facilities (defined in Directive 011)\n• value of Directive 001 site-specific liability\n• future cash flows based on the reserves and economic analysis\n• any other amount that AER considers appropriate in the circumstances",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "Part 1.1 of the OGCR",
+              "scope": "external",
+              "target_instrument": "ab-ogcr-ar-151-1971",
+              "target_designation": "Part 1.1"
+            },
+            {
+              "raw_text": "Directive 011",
+              "scope": "external",
+              "target_instrument": "aer-directive-011",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 013",
+              "scope": "external",
+              "target_instrument": "aer-directive-013",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 001",
+              "scope": "external",
+              "target_instrument": "aer-directive-001",
+              "target_designation": ""
+            }
+          ],
+          "children": [
+            {
+              "clause_id": "s.6.1.1",
+              "designation": "6.1.1",
+              "heading": "Inventory Reduction Program",
+              "text": "6.1.1 Inventory Reduction Program\nWhen determining security under the IRP, the following factors are the most important:\n• rate of closure activities\n• compliance with licensee quotas\nBeyond the security calculation items listed in section 6.1, the AER will consider the outstanding amount\nof closure spending required to meet its licensee quota.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "section 6.1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "6.1"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.6.1.2",
+              "designation": "6.1.2",
+              "heading": "Transfer Security",
+              "text": "6.1.2 Transfer Security\nA transfer application will trigger a holistic assessment of the transferor and transferee, considering their\ncurrent and post-transfer situations. This includes the licences transferred as well as those remaining with\nthe licensee. Section 5.2 indicates when further scrutiny of the application is required, which will result in\nsecurity as a condition of approval. Security deposits may be requested from either or both the transferor\nand the transferee. A License Transfer Security Estimator is available to estimate the security that may be\nrequired when transferring oil and gas infrastructure.\nWhen determining the amount of security to collect, the AER considers the licensee’s level of financial\ndistress according to the most recent annual financial submission required under Directive 067 and the\ncrossover timeline post-transfer (refer to section 2.1.2.4). The result is a range of security, determined as a\npercentage of the licensee’s inactive and marginal liability from licences within the transfer application.\nPartial or interim financial submissions will not be considered. The licensee can submit a complete and\nupdated annual financial submission via Schedule 3 to the AER as part of the assessment for security\nwhen a transfer application has been received. When security is being determined for a waste\nmanagement facility transfer with an SSLA, the total magnitude of estimated liability will be used.\nWithin each security range, a licensee can have the amount of security escalated or de-escalated based on\nthe following LCA factors:\n• inactive well ratio (compared to the industry average)-this factor does not apply to the security\ncalculation of an oilfield waste management facility\n• field noncompliance rate (compared to the industry average)\n• closure factor (compared to peer ranking)\n• orphan fund levy compliance\n• administration levy compliance\nThe AER may consider additional LCA factors if deemed appropriate.\nLicensees can view this information through the OneStop Liability Assessment Report. A licensee\npurchasing assets (transferee) will need to obtain this information from the licensee selling assets\n(transferor) to understand the potential security requirement based on the licences included within the\napplication.\nWhen submitting a transfer application, licensees may submit a reserves report prepared within the last 12\nmonths by a qualified petroleum engineer in accordance with reserves definitions, standards, and\nprocedures contained in the Canadian Oil and Gas Evaluation Handbook. Licensees are encouraged to\nprovide this information in a timely manner so it can be considered as part of the application-this means\nwithin five business days of the application and included with each transfer application or bundle\nsubmitted at the same time. The AER cannot guarantee that information submitted after five days will be\nconsidered, as there may not be sufficient time remaining in the review process.\nThe AER will consider the information within the reserves report when determining the post-transfer\ncrossover timeline. The reserves report may include the licences currently held by the licensee and licences\nincluded within the transfer applications and should be submitted to Directive088Transfers@aer.ca.\nTables 9 and 10 are provided to give transferors and transferees a sense of what security will be required.\nHowever, the AER retains its discretion to determine the appropriate security amount considering the\nspecific risks and circumstances of the licensee and the application. Table 9 is for “producer” licensees\nonly, and table 10 is for “midstream, pipelines, and oilfield waste management” licensees (defined in\nsection 2.1.2.1).\nTable 9. Range of security that may be required at time of transfer based on level of financial\ndistress and crossover timeline for “producer” licensees\nLevel of financial distress\nCrossover timeline Low (%) Medium (%) High (%)\nVery Far ≥15 years 0-9 20-35\nFar ≥7 and <15 years 0-9 20-35 51-63\nMedium ≥3 and <7 years 20-35 51-63 71-79\nNear <3 years 51-63 71-79 97-100\nTable 10. Range of security that may be required at time of transfer based on level of financial\ndistress for “midstream, pipelines, and oilfield waste management” licensees\nLevel of financial distress\nPeer group Low (%) Medium (%) High (%)\nMidstream, pipelines, and waste 0-9 20-35 51-63\nmanagement\nNew licensees, as defined in Directive 067, are considered to have a low level of financial distress and\nwill pay the highest percentage of security in tables 9 and 10, according to their post-transfer crossover\ntimeline (e.g., a new licensee that is a “producer” with a crossover timeline of medium ≥3 and <7 years,\nwill provide a security deposit of 35%).\nA new licensee should have a business status and sub status of “New-NA,” “Active-New,” or “Dormant -\nNever Licensed” (see section 2.3 and appendix 4).\nAs new data and industry performance information become available, it will be incorporated into the\nsecurity model, potentially resulting in revisions of the security ranges.",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 067",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-067",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Section 5.2",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "5.2"
+                },
+                {
+                  "raw_text": "section 2.1.2.4",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.1.2.4"
+                },
+                {
+                  "raw_text": "Schedule 3",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Schedule 3"
+                },
+                {
+                  "raw_text": "section 2.1.2.1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.1.2.1"
+                },
+                {
+                  "raw_text": "section 2.3",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.3"
+                },
+                {
+                  "raw_text": "appendix 4",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Appendix 4"
+                }
+              ]
+            },
+            {
+              "clause_id": "s.6.1.3",
+              "designation": "6.1.3",
+              "heading": "Oilfield Waste Management Facility Security - Excluding Oilfield Landfills",
+              "text": "6.1.3 Oilfield Waste Management Facility Security - Excluding Oilfield Landfills\nA holistic assessment of the applicant or approval holder will be conducted for applications for a new\noilfield waste management facility or amendments to an existing facility involving a site-specific liability\nincrease of 20% or two million dollars.\nWhen determining the amount of security to collect, the AER considers the licensee’s level of financial\ndistress according to the most recent annual financial submission required under Directive 067. Partial or\ninterim financial submissions will not be considered. The licensee can submit a complete and updated\nannual financial submission via Schedule 3 to the AER as part of the assessment for security when an\noilfield waste management facility application has been received. If the applicant is a producer licensee,\nthe applicant’s crossover timeline is also considered.\nThe result is a range of security, determined as a percentage of the licensee’s total magnitude of estimated\nliability for the facility. The required security amount may be escalated or de-escalated based on the\nfollowing LCA factors:\n• post-inactive liability ratio (compared to oilfield waste management facility licensees)\n• field noncompliance rate (compared to the industry average)\n• closure factor (compared to peer rankings)\n• orphan fund levy compliance\n• administration levy compliance\nTables 11 and 12 are provided to give licensees a sense of the thresholds. However, the AER retains its\ndiscretion to determine the appropriate security amount considering the specific risks and circumstances\nof the licensee and the application. Table 11 is for “producer” licensees only, and table 12 is for oilfield\nwaste management licensees (defined in section 2.1.2.1).\nTable 11. Range of security that may be required before approval of an application or amendment based on\nlevel of financial distress and crossover timeline for “producer” licensees\nLevel of financial distress\nCrossover timeline Low (%) Medium (%) High (%)\nVery Far ≥15 years 0-12 24-43\nFar ≥7 and <15 years 0-12 24-43 51-64\nMedium ≥3 and <7 years 24-43 51-64 71-80\nNear <3 years 51-64 71-80 97-100\nTable 12. Range of security that may be required before approval of an application or amendment based on\nlevel of financial distress for “oilfield waste management” licensees\nLevel of financial distress\nPeer groups Low (%) Medium (%) High (%)\nWaste management 0-12 24-43 51-64",
+              "definitions": [],
+              "cross_references": [
+                {
+                  "raw_text": "Directive 067",
+                  "scope": "external",
+                  "target_instrument": "aer-directive-067",
+                  "target_designation": ""
+                },
+                {
+                  "raw_text": "Schedule 3",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "Schedule 3"
+                },
+                {
+                  "raw_text": "section 2.1.2.1",
+                  "scope": "internal",
+                  "target_instrument": "aer-manual-023",
+                  "target_designation": "2.1.2.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "clause_id": "s.6.2",
+          "designation": "6.2",
+          "heading": "Refund of Security Deposits",
+          "text": "6.2 Refund of Security Deposits\nSection 7 of Directive 068 outlines the requirements for refunding security deposits, including that a\nlicensee must be compliant with all AER requirements to be eligible. Specifically, when a refund request\nis made for security collected under Directive 088, a holistic assessment of the licensee requesting the\nsecurity refund will be triggered.\nNew licensees, as defined within Directive 067, are ineligible for a security refund. A licensee must\noperate for at least one year and have provided the AER with a full fiscal year of financial information\nbefore the AER will consider a refund request from a licensee. Information on how the AER will assess\nrequests for refund is provided below.\nInventory Reduction Program Security Refunds\nWhere the AER has collected security for a licensee quota shortfall in a previous year, the licensee is\neligible for a full refund if it spends an equivalent amount or more on eligible closure activities in a\nsubsequent year.\nWhere a licensee exceeds their licensee quota in subsequent years, but the expenditure does not exceed\nthe total quota shortfall previously collected as security, they may be eligible for a partial refund of their\nshortfall in the amount of the excess.\nLicensees who no longer hold licences that were included in the calculation of their licensee quota (i.e.,\nthey no longer have a licensee quota) and who have previously paid security for a shortfall may be\neligible for a full refund.\nTransfer Security Refunds\nWhen determining whether a licensee is eligible for a full or partial refund, the AER considers a\nlicensee’s level of financial distress according to the average financial risk score from the last three\nconsecutive annual financial submissions and the crossover timeline. If only one to two consecutive years\nof financial submissions are available for a licensee (i.e., a new licensee), the AER will average the risk\nscore for the available annual submissions.\nDepending on the crossover timeline and level of financial distress, the AER will determine what\npercentage of the licensee’s entire inactive and marginal estimated liability must be retained by the AER.\nWhen calculating a potential refund for a waste management facility with an SSLA, the total magnitude\nof estimated liability will be used. Tables 13 and 14 are provided to give licensees a sense of the\nthresholds; however, the AER retains its discretion to determine the appropriate security refund amount\nconsidering the specific risks and circumstances of the licensee. Table 13 is for “producer” licensees only,\nand table 14 is for “midstream, pipelines, and oilfield waste management” licensees (defined above in\nsection 2.1.2.1).\nTable 13. Range of security (expressed as a percentage of inactive and marginal liability) that may be\nretained based on level of financial distress and crossover timeline for “producer” licensees\nLevel of financial distress (three-year average)\nCrossover timeline Low (%) Medium (%) High (%)\nVery Far ≥15 years 0-12 24-43\nFar ≥7 and <15 years 0-12 24-43 51-64\nMedium ≥3 and <7 years 24-43 51-64 71-80\nNear <3 years 51-64 71-80 97-100\nTable 14. Range of security that may be retained based on level of financial distress for “midstream,\npipelines, and oilfield waste management” licensees\nLevel of financial distress\nPeer group Low (%) Medium (%) High (%)\nMidstream, pipelines, and waste 0-12 24-43 51-64\nmanagement\nIf the refund results in the AER holding less security than the determined percentage, then no security\nmay be refunded.\nIf the refund results in the AER holding more security than the determined percentage, then, based on\nspecific risks and circumstances, all or part of the refund may be granted.\nThis approach may change as new data becomes available and the liability management framework and\nsecurity framework evolve.",
+          "definitions": [],
+          "cross_references": [
+            {
+              "raw_text": "Section 7 of Directive 068",
+              "scope": "external",
+              "target_instrument": "aer-directive-068",
+              "target_designation": "7"
+            },
+            {
+              "raw_text": "Directive 088",
+              "scope": "external",
+              "target_instrument": "aer-directive-088",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "Directive 067",
+              "scope": "external",
+              "target_instrument": "aer-directive-067",
+              "target_designation": ""
+            },
+            {
+              "raw_text": "section 2.1.2.1",
+              "scope": "internal",
+              "target_instrument": "aer-manual-023",
+              "target_designation": "2.1.2.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "clause_id": "s.7",
+      "designation": "7",
+      "heading": "Ceased Operations",
+      "text": "7 Ceased Operations\nRegardless of the reason for ceasing operations, licensees remain responsible for ensuring compliance\nwith all AER requirements. These regulatory requirements include the following:\n• providing continued reasonable care and measures of all AER-licensed properties in alignment with\nsection 26.2 of the OGCA, and section 22.1 of the Pipeline Act\n• ensuring that an emergency number remains posted and active for all AER-licensed properties and\ninitiating an immediate response when called, in accordance with section 5 of Directive 071\n• maintaining reasonable and appropriate insurance for all AER-licensed properties in accordance with\nsection 4.2 of Directive 067 and notifying the AER immediately of any reduction or cancellation of\ninsurance in accordance with section 5 of Directive 067\n• ensuring all AER-licensed properties are rendered in a safe state acceptable to the AER by the time the\ncompany will cease operations by properly suspending the licences in accordance with Directive 013,\nincluding ensuring that all wells and facilities are shut in, sealed, locked, and chained and\ndepressurizing, removing, and properly disposing of fluids from any equipment and containment\ndevices\n• maintaining an official email address that is frequently monitored for regular communications with\nthe AER on regulatory matters, and updating the AER’s records for corporate and emergency contact\ninformation in accordance with section 5 of Directive 067\n• notifying the AER immediately if they are ceasing operations or if they initiate or are subject to\nliquidation, dissolution, or insolvency proceedings as per section 5 of Directive 067\n• maintaining registration in, and responding to inquiries from, Utility Safety Partners, in accordance\nwith section 44 of the Pipeline Rules\n• maintaining records of AER-licensed properties in accordance with AER requirements\n• either obtaining approval from the AER to transfer licences, approvals, and permits to an eligible\nparty in accordance with Directive 067, Directive 088, the OGCR, and the Pipeline Rules or\ncompleting abandonment in accordance with under section 27 of the OGCA, section 23 of the\nPipeline Act, and Directive 020, and completing reclamation of all sites in accordance with\nsection 137 of the Environmental Protection and Enhancement Act\n• posting applicable security upon request in accordance with the OGCR and Directive 068 for\nliabilities remaining on AER-licensed properties that have not been transferred to eligible parties and\nhave not achieved reclamation certification\nFailure to comply with AER requirements may result in additional regulatory actions, as contemplated in\nnoncompliance, AER staff consider the factual circumstances of a noncompliance and the severity of its\nactual or potential impacts. The compliance history of the regulated party is taken into consideration, as\nwell as how to achieve the best environmental, public safety, and operational outcomes. In some cases,\nthe AER uses additional tools when previous compliance and enforcement tools have been ineffective.\nShould a licensee be indebted to the AER for any costs, levy, fee, penalty, security, or other amount, the\nAER has a lien in respect of the licensee’s debt on the licensee’s interest in any wells, facilities and\npipelines, and land or interests in land, including mines and minerals, equipment, and petroleum\nsubstances. The AER’s lien has priority over all other liens, charges, rights of set-off, mortgages, and\nother security interests pursuant to section 103 of the OGCA.\nThe AER expects licensees who are ceasing operations to take responsible actions to facilitate an orderly\nwind-down of operations, including the following:\n• updating its working interest participant records for all AER-licensed properties in anticipation of\npotential closure actions, which would trigger requirements for working interest participant records to\nbe up to date\n• retaining and preparing well files, copies of corporate emergency response plan (ERP) and any\noperation-specific ERPs, landowner contact files, and other records to share, upon request, should\nthere be parties assigned responsibilities and require such records to safely conduct reasonable care\nand measures and closure activities\nThe AER encourages any licensee considering ceasing operations or entering into insolvency proceedings\nto contact the AER via the designated information submission system and engage their working interest\nparticipants in their plans for ceasing operations.\nThe decision to cease operations may trigger regulatory obligations for working interest participants. AER\ndirection to working interest participants may include providing reasonable care and measures and\ncompleting abandonment and reclamation. Working interest participants are responsible for paying their\nproportionate share of reasonable care and measures, suspension, abandonment, and reclamation costs.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 26.2 of the OGCA",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": "26.2"
+        },
+        {
+          "raw_text": "section 22.1 of the Pipeline Act",
+          "scope": "external",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "22.1"
+        },
+        {
+          "raw_text": "section 5 of Directive 071",
+          "scope": "external",
+          "target_instrument": "aer-directive-071",
+          "target_designation": "5"
+        },
+        {
+          "raw_text": "section 4.2 of Directive 067",
+          "scope": "external",
+          "target_instrument": "aer-directive-067",
+          "target_designation": "4.2"
+        },
+        {
+          "raw_text": "section 5 of Directive 067",
+          "scope": "external",
+          "target_instrument": "aer-directive-067",
+          "target_designation": "5"
+        },
+        {
+          "raw_text": "section 44 of the Pipeline Rules",
+          "scope": "external",
+          "target_instrument": "ab-pipeline-rules-ar-125-2023",
+          "target_designation": "44"
+        },
+        {
+          "raw_text": "section 27 of the OGCA",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": "27"
+        },
+        {
+          "raw_text": "section 23 of the Pipeline Act",
+          "scope": "external",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "23"
+        },
+        {
+          "raw_text": "section 137 of the Environmental Protection and Enhancement Act",
+          "scope": "external",
+          "target_instrument": "ab-epea",
+          "target_designation": "137"
+        },
+        {
+          "raw_text": "section 103 of the OGCA",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": "103"
+        },
+        {
+          "raw_text": "Directive 013",
+          "scope": "external",
+          "target_instrument": "aer-directive-013",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 067",
+          "scope": "external",
+          "target_instrument": "aer-directive-067",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 088",
+          "scope": "external",
+          "target_instrument": "aer-directive-088",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "OGCR",
+          "scope": "external",
+          "target_instrument": "ab-ogcr-ar-151-1971",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Pipeline Rules",
+          "scope": "external",
+          "target_instrument": "ab-pipeline-rules-ar-125-2023",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 020",
+          "scope": "external",
+          "target_instrument": "aer-directive-020",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 068",
+          "scope": "external",
+          "target_instrument": "aer-directive-068",
+          "target_designation": ""
+        }
+      ]
+    },
+    {
+      "clause_id": "app.1",
+      "designation": "Appendix 1",
+      "heading": "Crossover Timeline Parameter Explanation",
+      "text": "Appendix 1 Crossover Timeline Parameter Explanation\nThe crossover timeline parameter estimates the sum of future revenues from all the licensee’s licensed\nconventional wells and the anticipated estimated inactive and abandoned well liability as it changes over\nthe years. These are modelled using Petrinex production data to estimate the well decline curves. The\npoint at which the future undiscounted cash that the company can theoretically generate is equal to the\nestimated inactive and abandoned liability is the crossover point.\nThe crossover timeline parameter is calculated dynamically for a licensee from the sum of all\nconventional well licences issued to a licensee and takes account of both forecast production changes and\nwell life-cycle status changes over time. Working interest participant information is not factored into this\nparameter. The crossover timeline is recalculated daily and so reflects the impacts of well transfers once\nthey have been completed.\nTo illustrate, in the figure below, the blue line is the estimated cost to fully close and reclaim all a\nlicensee’s wells. The orange line is the total operating cash flow at the end of the year from all active\nconventional well licences held by the licensee, taking into account production decline estimates derived\nfrom historical production levels. The point where the lines cross is the crossover timeline.\nWhen a reserves report is provided by a licensee in connection with an application, the AER will\nrecalculate the crossover timeline for the sole purpose of assessing the application and making that\nspecific decision. (We only use “proved developed producing” and “proved developed non-producing”\nreserves.) The LCA parameter of the crossover timeline is not updated as a result of this re-evaluation.\nReserves data provided to the AER is kept confidential as stated in the Oil and Gas Conservation Rules.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Oil and Gas Conservation Rules",
+          "scope": "external",
+          "target_instrument": "ab-ogcr-ar-151-1971",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Appendix 1",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Appendix 1"
+        }
+      ]
+    },
+    {
+      "clause_id": "app.2",
+      "designation": "Appendix 2",
+      "heading": "Closure Spending Reporting Details",
+      "text": "Appendix 2 Closure Spending Reporting Details\nTable 15. Reportable closure spending - well and facility abandonment\nCategory Type Description\nWells\nPartial well abandonment All zonal Cost incurred for zonal abandonment of all completed zones in a well being\nabandonments abandoned.\ncompleted\nRemedial operations Cost incurred to conduct remedial cementing operations in the wellbore. This\ncompleted includes casing repairs, fishing operations, groundwater protection, and porous zone\nisolation.\nSCVF/GM repair in Cost incurred to conduct surface casing vent flow and gas migration (SCVF/GM)\nprogress repair attempts during the abandonment of a well. Applicable costs include testing,\nsource determination, and repair. This spending can be reported annually until the\nSCVF/GM incident is repaired.\nCut and cap completed Cost incurred to cut and cap the wellbore. This spending can be reported only once\nper licence and in the same year as the reported “Original Surface Abandonment\nDate” on the OneStop “Well Abandonment” page.\nTotal well abandonment Total abandonment Cost incurred to fully abandon the wellbore (downhole and surface). This includes the\ncompleted cost of zonal abandonment, remedial operations (if any), SCVF/GM repair (if any),\nand cut and cap. This spending can be reported only once per licence. Well\nabandonment spending can only be reported when the corresponding AER licence\nstatus is “abandoned.” For more information on well abandonments and reporting\nrequirements, refer to Directive 020.\nPartial re-entry and Remedial operations Cost incurred to conduct remedial cementing operations in the wellbore. This\nreabandonment completed includes casing repairs, fishing operations, groundwater protection, and porous zone\nisolation. This spending can be reported only once per licence.\nSCVF/GM repair in Cost incurred to conduct SCVF/GM repair attempts during the abandonment of a\nprogress well. Applicable costs include testing, source determination, and repair. This\nspending can be reported annually until the SCVF/GM incident is repaired.\nCut and cap completed Cost incurred to cut and cap the wellbore. This spending can be reported only once\nper licence and in the same year as the reported “Re-Abandonment Date” on the\nOneStop “Well Abandonment” page.\nDownhole plug repair Cost incurred to conduct total zonal abandonment of the zones that required the\ncompleted existing downhole abandonment plug to be repaired.\nCategory Type Description\nTotal well re-entry and Total reabandonment Cost incurred to reabandon the wellbore (downhole and surface). This includes the\nreabandonment completed cost of zonal abandonment, remedial operations (if any), SCVF/GM repair (if any),\nand cut and cap. Well reabandonment spending can only be reported when the\ncorresponding AER licence status is “abandoned.” For more information on well\nabandonments and reporting requirements, refer to Directive 020.\nSurface equipment removal Unlicensed surface Cost incurred for the removal of unlicensed surface equipment from the well site.\nspend (well site) equipment removal Report the surface equipment removal date on the OneStop “Progressive\nReclamation” page after all equipment has been removed from the well site.\nFacilities\nProgressive facility Abandonment in Cost incurred for facility abandonment operations in progress for the year specified.\nabandonment progress This expense can be submitted for each year there was abandonment work occurring\nuntil the year of the reported “Equipment Removal Completion Date” on the OneStop\n“Facility Abandonment” page. If subsurface infrastructure will be removed during\nremediation/reclamation, the expenses can be reported under the “progressive\nreclamation” spending type.\nTotal facility abandonment Total abandonment Cost incurred for the full abandonment of the facility. This expense can only be\ncompleted provided once for the facility licence and in the same year as the reported “Equipment\nRemoval Completion Date” on the OneStop “Facility Abandonment” page. If\nsubsurface infrastructure will be removed during remediation/reclamation, the\nexpenses can be reported under “progressive reclamation” spending type.\nTable 16. Reportable closure spending - well and facility remediation and reclamation\nCategory Type Description\nEnvironmental site Phase 1 completed Cost incurred for the Phase 1 ESA work. Spending for additional Phase 1 ESAs\nassessment (ESA) can be submitted under the “Remediation” category, “Additional Site\nAssessments” type. Submit the Phase 1 ESA report via the OneStop Phase 1\nESA module before reporting this spend.\nInitial Phase 2 ESA Cost incurred for the initial Phase 2 ESA. Spending for additional Phase 2 ESAs\ncompleted can be submitted under the “Remediation” category, “Additional Site\nAssessments” type. Submit the Phase 2 ESA report via the OneStop RoSC\nmodule before reporting this spend.\nCategory Type Description\nRemediation Remedial action plan Cost incurred for the completion of the remedial action plan. Spending for\ncompleted additional remedial action plans can be submitted under the “Additional Site\nAssessments” spending type. Submit the remedial action plan via the OneStop\nRoSC module before reporting this spend.\nRisk management plan Cost incurred for the completion of the risk management plan is reported under\ncompleted this spending type. This spending can be reported only once per licence.\nSpending for additional risk management plans can be submitted under the\n“Additional Site Assessments” spending type. Submit the risk management plan\nvia the OneStop RoSC module before reporting this spend.\nAdditional ESAs Cost incurred for additional ESAs for the year specified. Includes additional work\nsuch as reports, supplemental Phase 1 ESAs, Phase 2 ESAs, remedial action\nplans, and risk management plans. This spending can be reported annually until\nremediation is complete. Submit the relevant report and RoSC related to ESAs or\ncontamination management activities conducted in the activity year via OneStop.\nRemediation in progress Cost incurred for remediation activities (e.g., dig and dump, in situ treatment, ex\nsitu treatment, etc.) for the year specified. This spending can be reported annually\nuntil remediation is complete. Submit the relevant report and RoSC related to\nESAs or contamination management activities conducted in the activity year to the\nRoSC in OneStop.\nMonitoring & Cost incurred for remediation monitoring and maintenance (e.g., groundwater\nmaintenance in progress monitoring to confirm plume migration) for the year specified. Submit the relevant\nreport and RoSC related to ESAs or contamination management activities\nconducted in the activity year to the RoSC in OneStop.\nProgressive reclamation Reclamation in progress Cost incurred for reclamation activities for the year specified. Includes all pre-\nreclamation assessment, replacement of soils, soil decompaction, and\nrevegetation. This spending can be reported annually until reclamation is\ncomplete.\nMonitoring & Cost incurred for reclamation monitoring and maintenance for the year specified.\nmaintenance in progress Includes site condition and vegetation growth assessments, weed control, detailed\nsite assessments, and reclamation certificate application preparation. This\nspending can be reported annually until a reclamation certificate is issued.\nAll subsurface Cost incurred for removing unlicensed subsurface infrastructure on site. Report\ninfrastructure removal the subsurface equipment removal date on the OneStop “Progressive\ncompleted Reclamation” page after all subsurface infrastructure has been removed.\nTable 17. Reportable closure spending - pipelines and pipeline installation abandonment and remediation\nCategory Type Description\nAbandonment Pipeline line Cost incurred for the abandonment of the line/segment. Pipeline line abandonment spending can only be reported\nabandonment when the corresponding AER licence status is “abandoned” or “removed.” For more information on pipeline licence\ncompleted amendment applications, refer to Directive 056.\nPipeline installation Cost incurred for the abandonment of the pipeline installation. Pipeline installation abandonment spending can only\nabandonment be reported when the corresponding AER licence status is “abandoned” or “removed.” For more information on\ncompleted pipeline licence amendment applications, refer to Directive 056.\nRemediation Risk management Cost incurred for the completion of the risk management plan Spending for additional risk management plans can be\nplan completed submitted under the “Additional site assessments” spending type. Submit the relevant report and RoSC related to\nESAs or contamination management activities conducted in the activity year to the RoSC in OneStop.\nAdditional site Cost incurred for additional site assessments for the year specified. Includes additional site assessments such as\nassessments Phase 1 ESAs, Phase 2 ESAs, remedial action plans, and supplemental risk management plans. This spending can\nbe reported annually until remediation is complete. Submit the relevant report and RoSC related to ESAs or\ncontamination management activities conducted in the activity year to the RoSC in OneStop.\nMonitoring & Cost incurred for remediation monitoring and maintenance for the year specified. This includes ongoing groundwater\nmaintenance in monitoring and costs associated with maintenance of a remedial program. This spending can be reported annually\nprogress until remediation is complete. Submit the relevant report and RoSC related to ESAs or contamination management\nactivities conducted in the activity year to the RoSC in OneStop.\nPipeline remediation Cost incurred for remediation activities for the year specified. This spending can be reported annually until\nremediation is complete. Submit the relevant report and RoSC related to ESAs or contamination management\nactivities conducted in the activity year to the RoSC in OneStop.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 020",
+          "scope": "external",
+          "target_instrument": "aer-directive-020",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 056",
+          "scope": "external",
+          "target_instrument": "aer-directive-056",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Appendix 2",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Appendix 2"
+        }
+      ]
+    },
+    {
+      "clause_id": "app.3",
+      "designation": "Appendix 3",
+      "heading": "Tier Ranking in the Licensee Capability Assessment",
+      "text": "Appendix 3 Tier Ranking in the Licensee Capability Assessment\nIntroduction\nA major design principle of the licensee capability assessment (LCA) is ranking the performance of a\nlicensee or approval holder against other similar (peer) companies. This is done because companies of a\nsimilar production level, operating in similar markets, face the same challenges both economically and\noperationally and can reasonably be compared against each other. This approach offers an improved\nunderstanding of a licensee’s performance as opposed to a simple comparison against a broadly based\n“industry average.”\nWhile all licensees in a peer group could be struggling in absolute terms for any particular parameter,\nthere is still a relative level of performance to consider. It is possible to be the worst of the worst or the\nbest of the best. So, it is important to consider both the parameter value (absolute performance) and the\ntier ranking (relative performance) of the parameter.\nParameter-Level Tier Rank Calculation\nA parameter value’s tier rank shows where that value fits within the range of values achieved in the peer\ngroup. The formula used is shown below.\nThe table below shows both the range of values possible for each variably tier-ranked parameter and the\ndirectionality of the values.\nTable 18. Parameter value range and direction\nHigh score is better Low score is better\nParameter name Value range Parameter name Value range\nProduction Trend unbounded Inactive Well Ratio ≥0\nClosure Spend Rate ≥0 Marginal Well Ratio ≥0\nWell Abandonment Rate ≥0 Inactive Facility Ratio ≥0\n(Produced)\nWell Abandonment Rate ≥0 Directive 013 Noncompliance Rate ≥0\n(Non-produced)\nWell Reclamation Rate ≥0 Field Noncompliance ≥0\n(Produced) Follow-up Rate\nWell Reclamation Rate ≥0 Field Noncompliance Rate ≥0\n(Non-produced)\nFacility Abandonment Rate ≥0 Pipeline Incident Rate ≥0\nFacility Reclamation Rate ≥0 Release & Spills Rate ≥0\nPipeline Abandonment Rate ≥0 Inactive Liability Trend unbounded\nMineral Lease Expiries ≥0\nExample 1\nParameter production trend\nPeer group best value 0.2779 (strong growth)\nLicensee value 0.0416 (limited growth)\nPeer group worst value −0.0348 (small decline)\nRank 0.2779−0.0416\n1 − 0.2779−(−0.0348) = 0.2443\nTier <0.25, so tier 3\nExample 2\nParameter field noncompliance rate\nPeer group best value 8.08% (few noncompliances, approx. 1 in 12)\nLicensee value 15.42%\nPeer group worst value 35.29% (poor compliance record, approx. 1 in 3)\nRank 0.0808−0.1542\n1 − 0.0808−0.3529 = 0.7302\nTier >0.25 but <0.75, so tier 2\nHandling Extreme Data points (Outliers)\nAs described above, parameter ranking is dependent on the range between the highest and lowest\nparameter values in the peer group. An extreme value (outlier) at either end of the dataset can widen this\nrange, potentially skewing the ranking results.\nOutlier values distort the typical normal distribution bell curve. A normal distribution is symmetrical\naround the mean value, so the following is true:\n𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚 − 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚 = 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚 − 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚\nWhich means that a skew ratio can be calculated as follows:\n𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚 − 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚\n𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠 𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟 =\n𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚 − 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚\nWhere this ratio is >1, there is a high-value outlier; when the ratio is <1, there is a low-value outlier.\nWe mitigate the impact of the outlier by calculating a new maximum or minimum value such that there is\na skew ratio of 1, and using this as a new ceiling or floor in the tier ranking calculation:\n𝑉𝑉𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛 = (𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚 − 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚 ) + 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚\n𝑉𝑉𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛 = (𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚 − 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚 ) + 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚\nScenario A: No Outlier\nParameter closure spend rate\nPeer group best value 12.68%\nPeer group mean value 7.07%\nPeer group worst value 1.45%\nTier boundaries 4.26%, 9.87%\nIn this case, the licensee with a closure spend rate of 12.68% (higher than the licensee quota) is the best\nperformer and obtains a tier 1 ranking.\nScenario B: With an extreme high-value outlier\nParameter closure spend rate\nPeer group best value 84.35%\nPeer group mean value 8.65%\nPeer group worst value 1.45%\nTier boundaries 22.18%, 63.62%\nIn this case, the licensee with a closure spend rate of 12.68% is not the best performer; the outlier value\nshifts the tier rank boundaries and the peer group mean value. Now the licensee who has achieved a\nclosure spend rate of 12.68%, comfortably over the licensee quota, only obtains a tier 3 ranking.\nScenario C: Extreme high-value outlier corrected\nIn scenario B above, the skew ratio is calculated as follows:\n0.8435 − 0.0865\n𝑠𝑠𝑠𝑠𝑠𝑠𝑠𝑠 𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟 = = 10.51 (an extreme high − value outlier)\n0.0865 − 0.0145\nWe mitigate the impact of the high-value outlier by calculating a new maximum value such that there is a\nskew ratio of 1, and using this as a new ceiling in the tier ranking calculation:\n𝑉𝑉𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛 = (𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚 − 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚 ) + 𝑉𝑉𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚\nIn scenario B above, the new max value would be as follows:\n𝑉𝑉𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛𝑛 = (0.0865 − 0.0145) + 0.0865 = 0.1585 (15.85%)\nThis new value is then used in the ranking formula.\nParameter closure spend rate\nPeer group best value 84.35%\nPeer group mean value 8.65%\nPeer group worst value 1.45%\nTier boundaries 22.18%, 63.62%\nSkew ratio 10.51\nNew peer group best value 15.85%\nCorrected boundaries 5.05%, 12.25%\nThe licensee with the outlier value of 84.35% (higher than the new max. value) is ranked as tier 1 (100%).\nThe licensee with a closure spend rate of 12.68%, which was previously and inappropriately in tier 3, is\nnow ranked as tier 1 (77.95%).\nFactor Roll-Up\nThe parameter tier ranking per cent and the associated parameter weight are used to calculate the rolled-\nup factor value. The factor ranking is then calculated using the best and worst factor values in the peer\ngroup, and the licensee factor value, in the same way as the parameter ranking. Below is a full example.\nParameter Weight Parameter Parameter Tier Rollup Contribution\nValue Ranking\nClosure Factor\nClosure Spend Rate 20% 6.88% 11% Tier 3 0.0220\nInactive Liability Trend 20% 0.0111 95% Tier 1 0.1900\nWell Abandonment Rate (Produced) 10% 27.94% 20% Tier 3 0.0200\nWell Abandonment Rate (Non-produced) 5% 8.92% 5% Tier 3 0.0025\nWell Reclamation Rate (Produced) 10% 13.00% 32% Tier 2 0.0320\nWell Reclamation Rate (Non-produced) 5% 25.77% 55% Tier 2 0.0275\nFacility Abandonment Rate 10% 27.37% 66% Tier 2 0.0660\nFacility Reclamation Rate 10% 3.84% 17% Tier 3 0.0170\nPipeline Abandonment Rate 10% 11.43% 30% Tier 2 0.0300\nFactor Value 0.4070\nPeer Group Best Factor Value 0.6148\nPeer Group Worst Factor Value 0.0216\n0.6148 - 0.4070\nFactor Rank 1- = 0.6497\n0.6148 - 0.0216\n64.97% Tier 2",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 013",
+          "scope": "external",
+          "target_instrument": "aer-directive-013",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Appendix 3",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Appendix 3"
+        }
+      ]
+    },
+    {
+      "clause_id": "app.4",
+      "designation": "Appendix 4",
+      "heading": "Licensee Business Status",
+      "text": "Appendix 4 Licensee Business Status\nThe AER will use the following statuses to monitor a licensee’s progression through the business stages:\n• Applicant (a company that has applied for a business associate [BA] code under Directive 067)\n• New (an eligible company assigned a BA code but has never held any licences)\n• Active (a company that holds a licence with associated liability)\n• Dormant (a company that held a licence with no associated liability)\n• Insolvent\n• Defunct (a company that no longer exists)\n• N/A (not applicable)\n• Not E&P, Midstream, Producer Pipeline, or Waste\nTable 19. Licensee business status and sub status definitions\nApplicability\nOrphan Closure\nStatus description Status Sub status Sub status description fund levy quota\nCompany* has a BA Applicant Schedule 3 Company has provided a Excluded Excluded\ncode and an open only completed Schedule 3, but no\napplication for D067 other D067 forms or an eligibility\neligibility. application have been received.\nIn progress An application for D067 eligibility Excluded Excluded\nhas been received by the AER\nand is under review.\nDenied Company’s application for Excluded Excluded\neligibility under D067 has been\ndenied.\nCompany has received New N/A - Excluded Excluded\nD067 eligibility but has\nnot acquired any\nlicences. (After 36\nmonths, if they still hold\nno licences, they\nbecome “Dormant -\nNever licensed.”)\nCompany is solvent Active New Company holds active licences Included Included\nand holds licences but has not submitted financial\nthat are not fully statements for a full fiscal year\nclosed or have that is entirely after the date of\nassigned liability. the first licence or approval.\nLimited data Company holds active licences Included Included\nbut has less than 36 months of\noperational data, or there is\ninsufficient data to properly\nassess performance.\nFull data Company holds licences and Included Included\nhas more than 36 consecutive\nmonths of performance data.\nApplicability\nOrphan Closure\nStatus description Status Sub status Sub status description fund levy quota\nUnknown Company holds licences, but the Included Included\ndate the company first held a\nlicence is missing, making the\ncorrect sub status assignment\nimpossible.\nCompany is solvent Dormant No closure Company holds licences but no Excluded Excluded\nbut holds no licences outstanding remaining assigned liability. All\nor only licences that licences have been brought to\nare fully closed with full closure (i.e., “RecCertified” or\nno remaining “RecExempt”).\nassigned liability.\nNever Company did not obtain licences Excluded Excluded\nlicensed within 36 months of receiving\nD067 eligibility.\nNo licences Company no longer holds Excluded Excluded\nlicences.\nUnknown Company has missing data, or Excluded Excluded\ndata correction is required.\nCompany is in Insolvent Closure Company holds licences and Excluded Excluded\ninsolvency† or has required there is assigned liability or\nceased operations. closure required.\nNo closure Company holds licences but no Excluded Excluded\noutstanding remaining assigned liability. All\nlicences have been brought to\nfull closure (i.e., “RecCertified” or\n“RecExempt”).\nCompany has a Defunct Amalgamated Company no longer exists, as it Excluded Excluded\ncorporate registry has been amalgamated with\nstatus of dissolved, another company with a BA\nstruck,‡ or code (the surviving company).\namalgamate; it no\nlonger has D067\neligibility.\nClosure Company holds licences and Excluded Excluded\nrequired has assigned liability, or closure\nis required.\nNo closure Company no longer holds Excluded Excluded\noutstanding licences, nor is any closure\nrequired.\nCompany has a BA N/A - - Excluded Excluded\ncode but not D067\neligibility or holds\nlicences (e.g.,\nconsultants and\nservice providers).\nCompany has a BA, Not - - Excluded Excluded\nD067 eligibility, and it upstream\nholds licences but is oil and gas\nnot categorized as an\nexploration and\nproduction (E&P),\nmidstream, producer\npipeline, or waste\ncompany.\nBA = business associate code\nD067 = Directive 067: Eligibility Requirements for Acquiring and Holding Energy Licences and Approvals\n* Company, as used here, means a corporation (Alberta or otherwise), an individual, partnership, or other type of entity that currently or\npreviously existed in Alberta. A company could be considered an applicant or a licensee.\n† Insolvency: Company is in court-involved receivership or bankruptcy proceedings, or it has ceased to operate. This status excludes\ncompanies in restructuring with a status of “Companies’ Creditors Arrangement Act Protection” or “Notice of Intent Proposal Filing” (these\nlicensees remain in “Active” business status until restructuring is completed and are flagged separately as “Special Notification” in the LCA.\n‡ Struck: A company’s business status is changed to “defunct” once it is struck for at least 12 months on the corporate registry status.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 067",
+          "scope": "external",
+          "target_instrument": "aer-directive-067",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Appendix 4",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Appendix 4"
+        },
+        {
+          "raw_text": "Schedule 3",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Schedule 3"
+        }
+      ]
+    },
+    {
+      "clause_id": "app.5",
+      "designation": "Appendix 5",
+      "heading": "Validating Facility Operational Life-Cycle Statuses",
+      "text": "Appendix 5 Validating Facility Operational Life-Cycle Statuses\nIt is the licensee’s responsibility to validate the operational life-cycle status of their facilities. Where the\nauthorization life-cycle status of a facility is “unknown,” the AER considers the facility inactive and\nincludes its liability in the licensee’s assessed inactive liability.\nLicensees are permitted to “link” a nonproduction reporting facility to the first downstream production\nreporting facility to which it delivers product. A nonproduction reporting facility can only be linked to\none production reporting facility at a time, while a reporting facility may have more than one\nnonproduction reporting facility linked to it. If a company has active facilities (such as multiwell\nbatteries) where the AER has assigned the life-cycle status as “inactive,” they can complete the facility\nlinking template (available on the Directive 011 landing page) and submit it to FacilityLifeCycle@aer.ca.\nAfter review and validation, the life-cycle status will be updated in our system.\nThe AER uses inactive liability to determine a licensee quota. The licensee quota will not be adjusted\nonce set. Licensees are encouraged to review and update their facility linking information so that their\nliabilities are accurately reflected in the licensee quota calculation. This may involve a licensee reviewing\ntheir licensed facility data in OneStop, requesting that the AER cancel the licence of a facility that was\nnot constructed, or requesting that the AER update the link between a Petrinex reporting facility ID and\nan AER facility licence.\n• Reviewing licensee facility data in OneStop: The OneStop Liability Assessment Report identifies\nthe operational life-cycle status of your company’s facilities. If you have questions about this report,\nplease contact us at FacilityLifeCycle@aer.ca.\n• Cancelling a facility licence: See questions 7 and 8 of the Directive 056: Energy Development\nApplications and Schedules - Facility Applications FAQs.\n• Changing the link between a Petrinex reporting facility ID and an AER licence: See the\n“Changing a Facility Licence Link” tip in the Petrinex User Resource Centre.\n• Updating the licence-to-licence link for compressors and satellites: In DDS, see Notifications >\nLicence.\nOneStop also contains flowcharts that outline the process used to determine facility operational life-cycle\nstatus. The flowcharts can now be found under the Liability Assessment Report on the Glossary tab.\nFor further information regarding the facility operational life-cycle project, please contact\nFacilityLifeCycle@aer.ca.",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 011",
+          "scope": "external",
+          "target_instrument": "aer-directive-011",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 056",
+          "scope": "external",
+          "target_instrument": "aer-directive-056",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Appendix 5",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Appendix 5"
+        }
+      ]
+    },
+    {
+      "clause_id": "app.6",
+      "designation": "Appendix 6",
+      "heading": "Closure Nomination Scenarios",
+      "text": "Appendix 6 Closure Nomination Scenarios\nThe following scenarios are provided to assist licensees in understanding the submission information for\nthe closure nomination process (see section 4.2), which is subject to Alberta Energy Regulator (AER)\nreview, including audit and compliance assurance activities.\nClosure plan timelines will be based on\n• the type of closure plan approved,\n• the approval date of the closure plan,\n• the closure activities required for the site, and\n• the maximum allowable time to complete each activity.\nTime for each closure activity will only be added to an approved closure plan when OneStop reporting\nindicates that the activity is required for the site. Closure activity reporting details are provided in table 7.\nA baseline closure plan has a defined maximum allowable time to complete each closure activity outlined\nin tables 1 and 2 of Directive 088. The AER will assign a closure activity deadline date by which the\nactivity is to be completed and reported (see section 4.2.9).\nLicensees are reminded that if site contamination is identified during closure activities, other regulatory\nrequirements-outside of the approved closure plans and the closure nomination process-may prescribe\nadditional reporting (e.g., release reporting, Remediation Regulation, etc.). The licensee is responsible for\nensuring compliance with all requirements.\nLicensees can send questions relating to their nominated site to Closure.Nomination@aer.ca, referencing\nthe closure nomination number in the subject line.\nScenario 1: Baseline Closure Plan - Licence Not Abandoned\nDescription\n• An eligible well has been nominated. The well is not abandoned; the well licence status is\n“suspended.”\n• The licensee expects it can complete the required closure activities within the timelines defined for a\nbaseline closure plan and submits a “CN Licensee Response Form” within 90 days of notification of\nthe nomination.\n• Based on table 1 of Directive 088 and a baseline closure plan approval date of January 2, 2025, the\napproved closure plan timeline is five years, with five years remaining for the licensee to complete all\nthe approved closure activities. The table below sets out the approved closure activity deadline dates\nand the maximum allowable timelines approved for each closure activity.\nClosure plan approval date: January 2, 2025\nMost recent updated closure plan approval date: not applicable\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Current activity March 31, 2027\nEquipment removal Current activity March 31, 2027\nPhase 1 ESA Current activity March 31, 2027\nPhase 2 ESA Not included in current closure plan Not applicable\nRemediation Not included in current closure plan Not applicable\nRevegetation initiated Included in current closure plan March 31, 2029\nReclamation certificate or Included in current closure plan December 31, 2030\nequivalent\nScenario 2: Baseline Closure Plan - Licence Abandoned: Adding All Closure Activities\nto an Existing Baseline Closure Plan\nDescription\n• An eligible well has been nominated. The well licence status is “abandoned,” in accordance with\nDirective 020.\n• Equipment removal is not complete.\n• The licensee expects it can complete the required closure activities within the timelines for a baseline\nclosure plan and submits a “CN Licensee Response Form” within 90 days of notification of the\nnomination.\nInitial Baseline Closure Plan\n• Based on table 1 of Directive 088 and a baseline closure plan approval date of April 1, 2025, the\napproved closure plan timeline is four years, with four years remaining for the licensee to complete\nall the approved closure activities. The table below sets out the approved closure activity deadline\ndates and the maximum allowable timelines for each closure activity.\nClosure plan approval date: April 1, 2025\nMost recent updated closure plan approval date: not applicable\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Current activity June 30, 2026\nPhase 1 ESA Current activity June 30, 2026\nPhase 2 ESA Not included in current closure Not applicable\nplan\nRemediation Not included in current closure Not applicable\nplan\nRevegetation initiated Included in current closure plan June 30, 2028\nReclamation certificate or Included in current closure plan December 31, 2029\nequivalent\nAdding Closure Activities to the Existing Baseline Closure Plan: Phase 2 ESA\n• The licensee completes equipment removal and a Phase 1 ESA. The Phase 1 ESA report is submitted\nto OneStop on February 15, 2026, and indicates potential contamination and that a Phase 2 ESA is\nrequired for the site. The Phase 2 ESA closure activity and associated timeline are subsequently\nadded to the closure plan. The licensee is confident that the required closure activities can be\ncompleted within the baseline timelines; the closure plan remains as baseline.\n• Based on the Phase 1 ESA report, table 2 of Directive 088, and the original approval date of\nApril1, 2025, the updated approved closure plan timeline is five years, with four years remaining for\nthe licensee to complete all the approved closure activities (see table below).\nClosure plan approval date: April 1, 2025\nClosure activity Most recent updated closure plan approval date: February 15, 2026\nClosure activity\nActivity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete June 30, 2026\nPhase 1 ESA Reported as complete June 30, 2026\nPhase 2 ESA Current activity June 30, 2027\nRemediation Not included in current closure Not applicable\nplan\nRevegetation initiated Included in current closure plan June 30, 2029\nReclamation Included in current closure plan December 31, 2030\ncertificate or\nequivalent\nAdding Closure Activities to the Existing Baseline Closure Plan: Remediation\n• The licensee completes the Phase 2 ESA. A Phase 2 ESA is reported in OneStop on December 20,\n2026, and indicates remediation is required for the site. The remediation closure activity and\nassociated timeline have been added to the closure plan. The licensee is confident that the required\nclosure activities can be completed within the baseline timelines; the closure plan remains as baseline.\n• Based on the Phase 2 ESA report, table 2 of Directive 088, and the original approval date of\nApril 1, 2025, the updated approved closure plan timeline is seven years, with four years remaining\nfor the licensee to complete all the approved closure activities (see table below).\nClosure plan approval date: April 1, 2025\nMost recent updated closure plan approval date: December 20, 2026\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete June 30, 2026\nPhase 1 ESA Reported as complete June 30, 2026\nPhase 2 ESA Reported as complete June 30, 2027\nRemediation Current activity June 30, 2029\nRevegetation initiated Included in current closure plan June 30, 2031\nReclamation certificate or Included in current closure plan December 31, 2032\nequivalent\nAdding Closure Activities to the Existing Baseline Closure Plan: Reclamation Certificate or\nEquivalent\n• The licensee initiates site revegetation. A CARL (Conditional Adjustment of Reclamation Liability)\nform is submitted to OneStop on July 15, 2030, and indicates the site will be assessed to forested\nreclamation criteria, with a revegetation practice of planted. The planted (forested) timelines are\nsubsequently added to the closure plan. The licensee is confident that the required closure activities\ncan be completed within the baseline timelines; the closure plan remains as baseline.\n• Based on the CARL form submission, table 2 of Directive 088, and the original approval date of\nApril 1, 2025, the updated approved closure plan timeline is nine years, with four years remaining for\nthe licensee to complete all the approved closure activities (see table below).\nClosure plan approval date: April 1, 2025\nMost recent updated closure plan approval date: July 15, 2030\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete June 30, 2026\nPhase 1 ESA Reported as complete June 30, 2026\nPhase 2 ESA Reported as complete June 30, 2027\nRemediation Reported as complete June 30, 2029\nRevegetation initiated Reported as complete June 30, 2033\nReclamation certificate or Current activity December 31, 2034\nequivalent\nScenario 3: Changing an Existing Baseline Closure Plan to a Non-Baseline Closure\nPlan\nDescription\n• An eligible facility has been nominated. The facility licence status is “abandoned.”\n• The licensee expects it can complete the required closure activities within the timelines for a baseline\nclosure plan and submits a “CN Licensee Response Form” within 90 days of notification of the\nnomination, indicating that abandonment, equipment removal, and the Phase 1 ESA closure activities\nhave been completed and that a Phase 2 ESA is required for the site.\nInitial Baseline Closure Plan\n• Based on the licensee’s response, the eligible facility nomination is in the Phase 2 ESA closure\nactivity.\n• Based on table 1 of Directive 088 and a baseline closure plan approval date of July 30, 2025, the\napproved closure plan timeline is four years, with four years remaining for the licensee to complete\nall the approved closure activities. The table below sets out the approved closure activity deadline\ndates and the maximum allowable timelines for each closure activity.\nClosure plan approval date: July 30, 2025\nMost recent updated closure plan approval date: not applicable\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete Not applicable\nPhase 1 ESA Reported as complete Not applicable\nPhase 2 ESA Current activity September 30, 2026\nRemediation Not included in current closure plan Not applicable\nRevegetation initiated Included in current closure plan September 30, 2028\nReclamation certificate or Included in current closure plan December 31, 2029\nequivalent\nChanging a Baseline Closure Plan to a Non-Baseline Closure Plan\n• The Phase 2 ESA identifies contamination and the need for further assessment. The licensee no\nlonger expects the Phase 2 ESA can be completed by the approved closure activity deadline dates.\n• On May 30, 2026 (before the September 30, 2026, Phase 2 ESA closure activity deadline date), the\nlicensee submits a request to the AER on the “CN Licensee Response Form” seeking approval to\nchange the approved baseline closure plan to a non-baseline closure plan. The licensee also emails\nsupporting documents to closure.nomination@aer.ca, referencing the closure nomination number in\nthe subject line, with clear reasoning to justify the need for two additional years (three years in total)\nto complete the Phase 2 ESA.\n• The AER deems the request valid and approves it on June 15, 2026. Based on the new “CN Licensee\nResponse Form” and the original approval date of July 30, 2025, the updated approved closure plan\ntimeline is six years, with five years remaining for the licensee to complete all the approved closure\nactivities (see table below).\nClosure plan approval date: July 30, 2025\nMost recent updated closure plan approval date: June 15, 2026\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete Not applicable\nPhase 1 ESA Reported as complete Not applicable\nPhase 2 ESA Current activity September 30, 2028\nRemediation Not included in current closure plan Not applicable\nRevegetation initiated Included in current closure plan September 30, 2030\nReclamation certificate or Included in current closure plan December 31, 2031\nequivalent\n• The licensee completes delineation of the contamination and submits the Phase 2 ESAs and RoSCs\n(records of site condition) as its investigation progresses.\n• A Phase 2 ESA is reported in OneStop on September 15, 2028; the Phase 2 ESA that was submitted\nclosest to the closure activity deadline date indicates remediation is required for the site. The\nremediation closure activity and associated timeline have been added to the closure plan.\n• Based on tables 1 and 2 of Directive 088 and an original approval date of July 30, 2025, the updated\napproved closure activity timeline is eight years, with five years remaining for the licensee to\ncomplete all the approved closure activities (see table below).\nClosure plan approval date: July 30, 2025\nMost recent updated closure plan approval date: September 15, 2028\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete Not applicable\nPhase 1 ESA Reported as complete Not applicable\nPhase 2 ESA Reported as complete September 30, 2028\nRemediation Current activity September 30, 2030\nRevegetation initiated Included in current closure plan September 30, 2032\nReclamation certificate or Included in current closure plan December 31, 2033\nequivalent\nChanging Table 2 Closure Activities Added to the Non-Baseline Closure Plan Based on OneStop\nReporting\n• Remedial work has indicated that contamination is more complex than expected, and the licensee no\nlonger expects it can complete the remediation by the approved closure activity deadline date.\n• On February 1, 2029 (before the September 30, 2030, remediation closure activity deadline date), the\nlicensee submits a request to the AER on the “CN Licensee Response Form” seeking approval to\nchange the approved baseline closure plan to a non-baseline closure plan. The licensee emails\nsupporting documents to closure.nomination@aer.ca, referencing the closure nomination number in\nthe subject line, with clear reasoning to justify the need for two additional years (four years in total) to\ncomplete remediation.\n• The AER deems the request valid and approves it on February 15, 2029. Based on the new “CN\nLicensee Response Form” and the original approval date of July 30, 2025, the updated approved\nclosure plan timeline is ten years, with six years remaining for the licensee to complete all the\napproved closure activities (see table below).\nClosure plan approval date: July 30, 2025\nMost recent updated closure plan approval date: February 15, 2029\nClosure activity\nActivity status\nClosure activity deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete Not applicable\nPhase 1 ESA Reported as complete Not applicable\nPhase 2 ESA Reported as complete September 30, 2028\nRemediation Current activity September 30, 2032\nRevegetation initiated Included in current closure plan September 30, 2034\nReclamation certificate or Included in current closure plan December 31, 2035\nequivalent\nScenario 4: Reclamation Closure Activity Required Only\nDescription\n• An eligible well has been nominated. The well licence status is “abandoned.”\n• The licensee expects it can obtain a reclamation certificate and complete the required closure\nactivities within the timelines for a baseline closure plan and submits a “CN Licensee Response\nForm” within 90 days of notification of the nomination, indicating that abandonment, equipment\nremoval, the Phase I ESA (which did not indicate the need for a Phase 2 ESA), and the “revegetation\ninitiated” closure activities have been completed.\n• Based on table 1 of Directive 088 and an approval date of November 20, 2025, the approved closure\nplan timeline is one year, with one year remaining for the licensee to complete all the approved\nclosure activities. The table below sets out the approved closure activity deadline dates and the\nmaximum allowable timelines.\nClosure plan approval date: November 20, 2025\nMost recent updated closure plan approval date: not applicable\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Reported as complete Not applicable\nEquipment removal Reported as complete Not applicable\nPhase 1 ESA Reported as complete Not applicable\nPhase 2 ESA Not included in current closure plan Not applicable\nRemediation Not included in current closure plan Not applicable\nRevegetation initiated Reported as complete Not applicable\nReclamation certificate or Included in current closure plan December 31, 2026\nequivalent\nScenario 5: First Nations Reserve Sites under Indian Oil and Gas Canada Jurisdiction\nDescription\n• An eligible well has been nominated. The well licence status is “suspended.”\n• The licensee submits a “CN Licensee Response Form” within 90 days of notification of the\nnomination. The licensee confirms it will complete abandonment and equipment removal within the\ntimeline defined in table 1 of Directive 088.\n• Indian Oil and Gas Canada (IOGC) has oversight of closure activities beyond abandonment and\nequipment removal, which are carried out in accordance with the Indian Oil and Gas Regulations.\nThe AER will oversee the remaining closure activities and their deadline dates (maximum allowable\ntimelines) based on table 1 of Directive 088 and a closure plan approval date of September 20, 2025.\nThe baseline closure plan timeline is two years, with two years remaining for the licensee to complete\nall closure activities regulated under closure nomination (see table below).\nClosure plan approval date: September 20, 2025\nMost recent updated closure plan approval date: not applicable\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Current activity September 30, 2027\nEquipment removal Current activity September 30, 2027\nPhase 1 ESA Closure under IOGC Determined by IOGC\nPhase 2 ESA Closure under IOGC Determined by IOGC\nRemediation Closure under IOGC Determined by IOGC\nRevegetation initiated Closure under IOGC Determined by IOGC\nReclamation certificate or Closure under IOGC Determined by IOGC\nequivalent\n• The licensee completes the closure activities and obtains a reclamation inspection pass letter from the\nIOGC. The licensee emails the letter to closure.nomination@aer.ca, referencing the closure\nnomination number in the subject line, to confirm completion of the closure activities. The AER\nupdates the Closure Nomination Dashboard accordingly.\nScenario 6: No Licensee Response within 90 Days of Closure Nomination - Directed\nClosure\nDescription\n• An eligible well has been nominated. The well licence status is “suspended.”\n• The AER verifies the nomination as eligible and approves it on June 1, 2025.\n• The licensee does not submit the “CN Licensee Response Form” within the 90-day deadline and is\nnoncompliant with the requirement to submit a closure plan.\n• The AER will direct the licensee to meet the requirements of a baseline closure plan and closure\nactivity timelines.\n• On August 31, 2025 (91 days after notification of nomination), the AER notifies the licensee that it\nmust meet the baseline closure plan and closure activity timelines for the nominated site. Based on\ntable 1 of Directive 088 and a baseline closure plan approval date of August 31, 2025, the approved\nclosure plan timeline is five years, with five years remaining for the licensee to complete all the\napproved closure activities. The table below sets out the approved closure activity deadline dates and\nthe maximum allowable timelines are shown in the table below.\nClosure plan approval date: August 31, 2025\nMost recent updated closure plan approval date: not applicable\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Current activity March 31, 2027\nEquipment removal Current activity March 31, 2027\nPhase 1 ESA Current activity March 31, 2027\nPhase 2 ESA Not included in current closure plan Not applicable\nRemediation Not included in current closure plan Not applicable\nRevegetation initiated Included in current closure plan March 31, 2029\nReclamation certificate or Included in current closure plan December 31, 2030\nequivalent\nScenario 7: Proposal to Defer the Closure Plan\nDescription\n• An eligible well has been nominated. The well licence status is “suspended.”\n• The AER determines that both the well and the requester meet the eligibility criteria and notifies the\nlicensee of the nomination.\n• The licensee knows that it cannot complete the required closure activities because the nominated well\nis on a site with an active facility. The licensee submits the “CN Licensee Response Form” within 90\ndays of notification of nomination, indicating the option to defer the closure plan and that closure is\nexpected to begin in 20 years. The licensee includes the facility licence number for reference and a\ndescription of the activities or other infrastructure that is preventing closure of the nominated well.\nThe licensee emails any additional information to support deferral to closure.nomination@aer.ca,\nreferencing the closure nomination number in the subject line.\n• The AER approves the deferral and responds to the licensee, providing applicable terms and\nconditions of closure. The approval to defer is issued on August 31, 2025 (see table below).\nClosure plan approval date: August 31, 2025\nMost recent updated closure plan approval date: not applicable\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Deferred Not applicable\nEquipment removal Deferred Not applicable\nPhase 1 ESA Deferred Not applicable\nPhase 2 ESA Deferred Not applicable\nRemediation Deferred Not applicable\nRevegetation initiated Deferred Not applicable\nReclamation certificate or Deferred Not applicable\nequivalent\n• Five years later, the licensee reports facility abandonment in OneStop. The circumstances for the well\neligible for closure nomination have changed. The licensee submits an updated “CN Licensee\nResponse Form,” selecting the baseline closure option with timelines appropriate for well closure.\n• Based on table 1 of Directive 088 and a baseline closure plan approval date of October 24, 2030, the\napproved closure plan timeline is five years, with five years remaining for the licensee to complete all\nthe approved closure activities. The table below sets out the approved baseline closure plan closure\nactivity deadline dates and the maximum allowable timelines approved.\nClosure plan approval date: August 31, 2025\nMost recent updated closure plan approval date: October 24, 2030\nClosure activity\nClosure activity Activity status deadline date\nAbandonment Current activity December 31,2032\nEquipment removal Current activity December 31,2032\nPhase 1 ESA Current activity December 31,2032\nPhase 2 ESA Not included in current closure plan Not applicable\nRemediation Not included in current closure plan Not applicable\nRevegetation initiated Included in current closure plan December 31,2034\nReclamation certificate or Included in current closure plan December 31,2035\nequivalent",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Directive 088",
+          "scope": "external",
+          "target_instrument": "aer-directive-088",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Directive 020",
+          "scope": "external",
+          "target_instrument": "aer-directive-020",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Appendix 6",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "Appendix 6"
+        },
+        {
+          "raw_text": "section 4.2",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "4.2"
+        },
+        {
+          "raw_text": "section 4.2.9",
+          "scope": "internal",
+          "target_instrument": "aer-manual-023",
+          "target_designation": "4.2.9"
+        }
+      ]
+    }
+  ]
+}

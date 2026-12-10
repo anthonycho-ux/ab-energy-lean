@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {
+    "asset_type": "battery",
+    "region": "general_alberta",
+    "installed_date": "2024-06-01",
+    "flare_vent_m3_per_day": 350,
+    "h2s_mol_per_kmol": 0.5,
+    "flare_ignition_type": "none",
+    "has_glycol_dehydrator": false,
+    "dehydrator_controlled": false
+  },
+  "aer_status": {
+    "outcome": "PASS",
+    "citations": ["AER Directive 060 s. 8.1"],
+    "failing_clauses": []
+  },
+  "federal_status": {
+    "outcome": "PASS",
+    "citations": ["SOR/2025-280 s. 26"],
+    "failing_clauses": []
+  },
+  "equivalency_conflict": {
+    "has_conflict": false,
+    "summary": "No conflict on evaluated_date 2026-12-10 for legacy facility under 500 m3/day."
+  },
+  "reporting_routes": [
+    {
+      "system": "Petrinex",
+      "directive": "Directive 007 & Directive 060",
+      "cadence": "monthly",
+      "reason": "Monthly volumetric flare and vent disposition reporting."
+    },
+    {
+      "system": "OneStop",
+      "directive": "Directive 060 s. 8.10",
+      "cadence": "annual",
+      "reason": "Annual methane emissions and FEMP submission."
+    }
+  ],
+  "proof_trace": [
+    {
+      "rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT",
+      "instrument": "AER Directive 060 (Mar 2026)",
+      "section": "8.1",
+      "satisfied": true,
+      "note": "Routine vent volume <= 500 m3/day (15,000 m3/month OVG cap).",
+      "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"
+    }
+  ]
+}

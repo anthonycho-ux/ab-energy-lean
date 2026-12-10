@@ -1,0 +1,43 @@
+name: Verify Lean Proofs, Corpus IR & Web Parity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan & pinned Lean 4 toolchain
+        run: |
+          curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Set up Python & Node.js
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python verification dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install jsonschema beautifulsoup4 lxml requests reportlab pypdf
+
+      - name: Check zero sorry and zero axiom in lean/
+        run: |
+          if grep -rnw --exclude-dir=.lake -E "sorry|axiom" lean/; then
+            echo "Found forbidden sorry or axiom in lean/"
+            exit 1
+          fi
+
+      - name: Run full verification pipeline (make all + web parity)
+        run: |
+          make all
+          cd web && npm test

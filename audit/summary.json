@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0.0",
+  "instrument_count": 10,
+  "total_sections": 1393,
+  "total_definitions": 360,
+  "total_cross_references": 1448,
+  "external_out_of_corpus_refs": 421,
+  "total_faults": 65,
+  "faults_by_kind": {
+    "dangling_cross_instrument_ref": 3,
+    "dangling_internal_ref": 42,
+    "stale_superseded_instrument": 20
+  },
+  "faults_by_instrument": {
+    "ab-ogca-rsa-2000-o-6": 1,
+    "ab-ogcr-ar-151-1971": 3,
+    "ab-pipeline-rules-ar-125-2023": 2,
+    "aer-directive-056": 9,
+    "aer-directive-060": 4,
+    "aer-directive-088": 2,
+    "aer-manual-012": 34,
+    "aer-manual-023": 10
+  },
+  "instruments": {
+    "ab-ogca-rsa-2000-o-6": {
+      "title": "Oil and Gas Conservation Act, RSA 2000, c O-6",
+      "issuer": "AB_KINGS_PRINTER",
+      "instrument_type": "act",
+      "effective_date": "2026-05-14",
+      "source_url": "https://kings-printer.alberta.ca/1266.cfm?page=O06.cfm&leg_type=Acts&isbncln=9780779862719&display=html",
+      "source_sha256": "7ef77f69f2dc7d270c32d9da6fa99eacfeb2b36fb654ebfd6bf07e2ca52de896",
+      "section_count": 118,
+      "definition_count": 67,
+      "cross_reference_count": 85,
+      "fault_count": 1
+    },
+    "ab-ogcr-ar-151-1971": {
+      "title": "Oil and Gas Conservation Rules, AR 151/1971",
+      "issuer": "AB_KINGS_PRINTER",
+      "instrument_type": "regulation",
+      "effective_date": "2026-11-04",
+      "source_url": "https://kings-printer.alberta.ca/1266.cfm?page=1971_151.cfm&leg_type=Regs&isbncln=9780779865482&display=html",
+      "source_sha256": "99f4f0d33e7d4a620d0e4ed1addb4909252a69944d32d6497241741b2889b757",
+      "section_count": 334,
+      "definition_count": 79,
+      "cross_reference_count": 247,
+      "fault_count": 3
+    },
+    "ab-pipeline-act-rsa-2000-p-15": {
+      "title": "Pipeline Act, RSA 2000, c P-15",
+      "issuer": "AB_KINGS_PRINTER",
+      "instrument_type": "act",
+      "effective_date": "2026-05-14",
+      "source_url": "https://kings-printer.alberta.ca/1266.cfm?page=P15.cfm&leg_type=Acts&isbncln=9780779862733&display=html",
+      "source_sha256": "954bc4c32295fd9b5d97931b8ff603b1be5f6b363a686f01b30770f88150fa32",
+      "section_count": 57,
+      "definition_count": 33,
+      "cross_reference_count": 25,
+      "fault_count": 0
+    },
+    "ab-pipeline-rules-ar-125-2023": {
+      "title": "Pipeline Rules, AR 125/2023",
+      "issuer": "AB_KINGS_PRINTER",
+      "instrument_type": "regulation",
+      "effective_date": "2026-10-30",
+      "source_url": "https://kings-printer.alberta.ca/1266.cfm?page=2023_125.cfm&leg_type=Regs&isbncln=9780779865406&display=html",
+      "source_sha256": "3330b589b8abde2d47a2758a8ead85e4bf48eafb52247ed58458a85d834c2e5f",
+      "section_count": 96,
+      "definition_count": 52,
+      "cross_reference_count": 109,
+      "fault_count": 2
+    },
+    "aer-directive-056": {
+      "title": "AER Directive 056: Energy Development Applications and Schedules",
+      "issuer": "AER",
+      "instrument_type": "directive",
+      "effective_date": "2026-10-01",
+      "source_url": "https://static.aer.ca/prd/documents/directives/directive-056.pdf",
+      "source_sha256": "22db6144f87fdf02dee472cdc6dd710845bd857f7006c2eb21cc71999fe733a2",
+      "section_count": 294,
+      "definition_count": 76,
+      "cross_reference_count": 260,
+      "fault_count": 9
+    },
+    "aer-directive-060": {
+      "title": "AER Directive 060: Upstream Petroleum Industry Flaring, Incinerating, and Venting",
+      "issuer": "AER",
+      "instrument_type": "directive",
+      "effective_date": "2026-03-27",
+      "source_url": "https://static.aer.ca/prd/documents/directives/Directive060.pdf",
+      "source_sha256": "7eb972f7ea0776e0aa045547ec36093b55aa8e732d1065dc59666657f4fe32f0",
+      "section_count": 116,
+      "definition_count": 37,
+      "cross_reference_count": 173,
+      "fault_count": 4
+    },
+    "aer-directive-084": {
+      "title": "AER Directive 084: Requirements for Hydrocarbon Emission Controls and Gas Conservation in the Peace River Area",
+      "issuer": "AER",
+      "instrument_type": "directive",
+      "effective_date": "2018-09-11",
+      "source_url": "https://static.aer.ca/prd/documents/directives/Directive084.pdf",
+      "source_sha256": "c833d0319236a66c2d2bd59402813591c2988789d3b4eade9a66d6665d953900",
+      "section_count": 46,
+      "definition_count": 14,
+      "cross_reference_count": 20,
+      "fault_count": 0
+    },
+    "aer-directive-088": {
+      "title": "AER Directive 088: Licensee Life-Cycle Management",
+      "issuer": "AER",
+      "instrument_type": "directive",
+      "effective_date": "2026-10-08",
+      "source_url": "https://static.aer.ca/prd/documents/directives/Directive088.pdf",
+      "source_sha256": "a27296bf4d1358105f75cde6eb1a5e6897b6dc84ca08cf8ac76d9727a298288b",
+      "section_count": 17,
+      "definition_count": 0,
+      "cross_reference_count": 41,
+      "fault_count": 2
+    },
+    "aer-manual-012": {
+      "title": "AER Manual 012: Energy Development Applications: Procedures and Schedules",
+      "issuer": "AER",
+      "instrument_type": "manual",
+      "effective_date": "2026-10-01",
+      "source_url": "https://static.aer.ca/prd/documents/manuals/Manual012.pdf",
+      "source_sha256": "9d8e798d10934bf36219b0e5279485005a8e45a9a5cce8b64523bfc7551e7c0c",
+      "section_count": 267,
+      "definition_count": 1,
+      "cross_reference_count": 335,
+      "fault_count": 34
+    },
+    "aer-manual-023": {
+      "title": "AER Manual 023: Licensee Life-Cycle Management",
+      "issuer": "AER",
+      "instrument_type": "manual",
+      "effective_date": "2026-11-01",
+      "source_url": "https://static.aer.ca/prd/documents/manuals/Manual023.pdf",
+      "source_sha256": "ad699add5d2fc1cf8e4c04e8d07980ff724edb5d07437a6bec25b1f4b8247c78",
+      "section_count": 48,
+      "definition_count": 1,
+      "cross_reference_count": 153,
+      "fault_count": 10
+    }
+  }
+}

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "scenario_01",
+    "label": "General Alberta · 2026 · Legacy Sweet Battery (350 m³/d vent)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "battery", "region": "general_alberta", "installed_date": "2022-06-01", "flare_vent_m3_per_day": 350, "h2s_mol_per_kmol": 0.5, "flare_ignition_type": "none", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (PASS) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2026-12-10."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Routine vent volume <= 500 m3/day fits pre-2030 Directive 060 OVG cap (subject to Federal CEPA check).", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_02",
+    "label": "Peace River D084 Override · 2026 · Sweet Battery (350 m³/d vent)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "battery", "region": "peace_river", "installed_date": "2022-06-01", "flare_vent_m3_per_day": 350, "h2s_mol_per_kmol": 0.5, "flare_ignition_type": "none", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "FAIL", "citations": ["AER Directive 084 s. 2.1 & s. 3.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": ["D084-S3.1-PEACE-RIVER-NO-ROUTINE-VENT"]},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": true, "summary": "Equivalency divergence: Federal CEPA SOR/2025-280 passes while AER fails (D084-S3.1-PEACE-RIVER-NO-ROUTINE-VENT)."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}, {"system": "OneStop", "directive": "Directive 084", "cadence": "monthly", "reason": "Peace River Area monthly LDAR/leak & venting upload plus annual conservation performance survey."}],
+  "proof_trace": [
+    {"rule_id": "D084-S3.1-PEACE-RIVER-NO-ROUTINE-VENT", "instrument": "AER Directive 084", "section": "s. 2.1 & s. 3.1 (https://static.aer.ca/prd/documents/directives/Directive084.pdf)", "satisfied": false, "note": "Peace River Area override: Directive 084 prohibits routine venting; solution gas must be conserved or combusted.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_03",
+    "label": "Peace River D084 · 2026 · Continuous Flare (350 m³/d)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "battery", "region": "peace_river", "installed_date": "2022-06-01", "flare_vent_m3_per_day": 350, "h2s_mol_per_kmol": 0.5, "flare_ignition_type": "continuous", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 084 s. 2.1 & s. 3.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (PASS) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2026-12-10."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}, {"system": "OneStop", "directive": "Directive 084", "cadence": "monthly", "reason": "Peace River Area monthly LDAR/leak & venting upload plus annual conservation performance survey."}],
+  "proof_trace": [
+    {"rule_id": "D084-S3.1-PEACE-RIVER-NO-ROUTINE-VENT", "instrument": "AER Directive 084", "section": "s. 2.1 & s. 3.1 (https://static.aer.ca/prd/documents/directives/Directive084.pdf)", "satisfied": true, "note": "Peace River Area routine venting ban satisfied (no unlit/uncontrolled routine venting).", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_04",
+    "label": "General Alberta · 2026 · OVG Vent Limit Exceeded (650 m³/d)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "well", "region": "general_alberta", "installed_date": "2023-03-15", "flare_vent_m3_per_day": 650, "h2s_mol_per_kmol": 0, "flare_ignition_type": "none", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "FAIL", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": ["D060-S8.1-OVG-ROUTINE-VENT-LIMIT"]},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": true, "summary": "Equivalency divergence: Federal CEPA SOR/2025-280 passes while AER fails (D060-S8.1-OVG-ROUTINE-VENT-LIMIT)."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": false, "note": "Routine vent volume exceeds 500 m3/day (15,000 m3/month Overall Vent Gas cap).", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_05",
+    "label": "General Alberta · 2026 · >900 m³/d Flare Unattested (Conditional)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "compressor_station", "region": "general_alberta", "installed_date": "2021-09-01", "flare_vent_m3_per_day": 1200, "h2s_mol_per_kmol": 1, "flare_ignition_type": "continuous", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "CONDITIONAL", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": ["D060-S2.5-SOLUTION-GAS-CONSERVATION"]},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (CONDITIONAL) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2026-12-10."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": false, "note": "Volume > 900 m3/day requires documented economic conservation evaluation & 500 m resident notification (HumanAttestation pending).", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_06",
+    "label": "General Alberta · 2026 · >900 m³/d Flare Attested (Pass)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "compressor_station", "region": "general_alberta", "installed_date": "2021-09-01", "flare_vent_m3_per_day": 1200, "h2s_mol_per_kmol": 1, "flare_ignition_type": "continuous", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (PASS) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2026-12-10."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Volume > 900 m3/day; human attestation confirms economic conservation & 500 m resident setback compliance.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_07",
+    "label": "General Alberta · 2026 · Sour Gas (15 mol/kmol) Manual Ignition (Fail)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "gas_plant_s10", "region": "general_alberta", "installed_date": "2020-04-01", "flare_vent_m3_per_day": 400, "h2s_mol_per_kmol": 15, "flare_ignition_type": "manual", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "FAIL", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": ["D060-S3.3-SOUR-GAS-COMBUSTION"]},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": true, "summary": "Equivalency divergence: Federal CEPA SOR/2025-280 passes while AER fails (D060-S3.3-SOUR-GAS-COMBUSTION)."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": false, "note": "H2S >= 10 mol/kmol (1% sour gas) with active flow requires automatic or continuous ignition; manual/none is prohibited.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_08",
+    "label": "General Alberta · 2026 · Sour Gas (15 mol/kmol) Auto Ignition (Pass)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2026-12-10",
+  "input": {"asset_type": "gas_plant_s10", "region": "general_alberta", "installed_date": "2020-04-01", "flare_vent_m3_per_day": 400, "h2s_mol_per_kmol": 15, "flare_ignition_type": "automatic", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (PASS) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2026-12-10."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Sour gas (>= 10 mol/kmol H2S) ignition requirement satisfied.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_09",
+    "label": "2028 Equivalency Conflict · New Facility Routine Venting (300 m³/d)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2028-06-01",
+  "input": {"asset_type": "battery", "region": "general_alberta", "installed_date": "2028-02-01", "flare_vent_m3_per_day": 300, "h2s_mol_per_kmol": 0.5, "flare_ignition_type": "none", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "FAIL", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": ["FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT"]},
+  "equivalency_conflict": {"has_conflict": true, "summary": "Equivalency conflict: AER permits operation (PASS) while Federal CEPA SOR/2025-280 fails (FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT)."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Routine vent volume <= 500 m3/day fits pre-2030 Directive 060 OVG cap (subject to Federal CEPA check).", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": false, "note": "Federal SOR/2025-280: facilities starting operations on/after 2028-01-01 are prohibited from routine hydrocarbon venting.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_10",
+    "label": "2028 Aligned · Pre-2028 Legacy Facility Venting (300 m³/d)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2028-06-01",
+  "input": {"asset_type": "battery", "region": "general_alberta", "installed_date": "2026-05-01", "flare_vent_m3_per_day": 300, "h2s_mol_per_kmol": 0.5, "flare_ignition_type": "none", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (PASS) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2028-06-01."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, incinerating, and vent disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Routine vent volume <= 500 m3/day fits pre-2030 Directive 060 OVG cap (subject to Federal CEPA check).", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_11",
+    "label": "2030 Equivalency Conflict · Legacy Facility Routine Venting (300 m³/d)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2030-06-01",
+  "input": {"asset_type": "well", "region": "general_alberta", "installed_date": "2024-01-15", "flare_vent_m3_per_day": 300, "h2s_mol_per_kmol": 0.2, "flare_ignition_type": "none", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "FAIL", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": ["FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN"]},
+  "equivalency_conflict": {"has_conflict": true, "summary": "Equivalency conflict: AER permits operation (PASS) while Federal CEPA SOR/2025-280 fails (FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN)."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, vent, and post-2030 unlit flare gas disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Routine vent volume <= 500 m3/day fits pre-2030 Directive 060 OVG cap (subject to Federal CEPA check).", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Legacy pre-2030 installation satisfies s. 7.1.2 ignition grandfathering, subject to biweekly flare-stack fugitive screening & monthly unlit flare reporting.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": false, "note": "Federal SOR/2025-280: effective 2030-01-01, routine methane venting is prohibited for ALL facilities regardless of vintage.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_12",
+    "label": "2030 AER D060 Fail · New Facility Manual Ignition (400 m³/d)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2030-06-01",
+  "input": {"asset_type": "battery", "region": "general_alberta", "installed_date": "2030-02-01", "flare_vent_m3_per_day": 400, "h2s_mol_per_kmol": 0.5, "flare_ignition_type": "manual", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "FAIL", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": ["D060-2030-S7.1.2-AUTO-IGNITION"]},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": true, "summary": "Equivalency divergence: Federal CEPA SOR/2025-280 passes while AER fails (D060-2030-S7.1.2-AUTO-IGNITION)."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, vent, and post-2030 unlit flare gas disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": false, "note": "Post-2030-01-01 installation: continuous or automatic flare ignition is mandatory; biweekly fugitive flare screening also applies unless continuous.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_13",
+    "label": "2030 AER + Federal Pass · New Facility Automatic Ignition (400 m³/d)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2030-06-01",
+  "input": {"asset_type": "battery", "region": "general_alberta", "installed_date": "2030-02-01", "flare_vent_m3_per_day": 400, "h2s_mol_per_kmol": 0.5, "flare_ignition_type": "automatic", "has_glycol_dehydrator": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (PASS) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2030-06-01."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, vent, and post-2030 unlit flare gas disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Legacy pre-2030 installation satisfies s. 7.1.2 ignition grandfathering, subject to biweekly flare-stack fugitive screening & monthly unlit flare reporting.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_14",
+    "label": "2030 Equivalency Conflict · Legacy Uncontrolled Glycol Dehydrator",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2030-06-01",
+  "input": {"asset_type": "gas_plant_s10", "region": "general_alberta", "installed_date": "2025-03-01", "flare_vent_m3_per_day": 250, "h2s_mol_per_kmol": 1, "flare_ignition_type": "continuous", "has_glycol_dehydrator": true, "dehydrator_controlled": false},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)", "AER Directive 060 s. 8.4 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "FAIL", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)", "CEPA SOR/2025-280 s. 34 (2030)"], "failing_clauses": ["FED-SOR-2025-280-S34-2030-DEHYDRATOR-CONTROL"]},
+  "equivalency_conflict": {"has_conflict": true, "summary": "Equivalency conflict: AER permits operation (PASS) while Federal CEPA SOR/2025-280 fails (FED-SOR-2025-280-S34-2030-DEHYDRATOR-CONTROL)."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, vent, and post-2030 unlit flare gas disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}, {"system": "OneStop", "directive": "Directive 039 & Directive 060", "cadence": "annual", "reason": "Annual glycol dehydrator benzene and methane emission control inventory."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "D060-2030-S8.4-GLYCOL-DEHYDRATOR", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 8.4 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Pre-2030 glycol dehydrator exempt from 2030 AER new-unit control gate (Directive 039 benzene reporting still applies).", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S34-2030-DEHYDRATOR-CONTROL", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 34 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": false, "note": "Federal SOR/2025-280 s. 34: effective 2030-01-01, uncontrolled glycol dehydrators are prohibited across all vintages.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_15",
+    "label": "2030 Aligned Fail · New Uncontrolled Glycol Dehydrator",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2030-06-01",
+  "input": {"asset_type": "pipeline_installation", "region": "general_alberta", "installed_date": "2030-03-01", "flare_vent_m3_per_day": 250, "h2s_mol_per_kmol": 1, "flare_ignition_type": "continuous", "has_glycol_dehydrator": true, "dehydrator_controlled": false},
+  "aer_status": {"outcome": "FAIL", "citations": ["AER Directive 060 s. 8.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)", "AER Directive 060 s. 8.4 (2030)"], "failing_clauses": ["D060-2030-S8.4-GLYCOL-DEHYDRATOR"]},
+  "federal_status": {"outcome": "FAIL", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)", "CEPA SOR/2025-280 s. 34 (2030)"], "failing_clauses": ["FED-SOR-2025-280-S34-2030-DEHYDRATOR-CONTROL"]},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (FAIL) and Federal CEPA SOR/2025-280 (FAIL) are aligned on 2030-06-01."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, vent, and post-2030 unlit flare gas disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}, {"system": "OneStop", "directive": "Directive 039 & Directive 060", "cadence": "annual", "reason": "Annual glycol dehydrator benzene and methane emission control inventory."}],
+  "proof_trace": [
+    {"rule_id": "D060-S8.1-OVG-ROUTINE-VENT-LIMIT", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 8.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 s. 8.1 OVG routine vent limit satisfied.", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Flare/vent volume <= 900 m3/day; mandatory economic conservation evaluation threshold not exceeded.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "H2S < 10 mol/kmol; sour-gas continuous/auto ignition escalation not triggered.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "D060-2030-S8.4-GLYCOL-DEHYDRATOR", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 8.4 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": false, "note": "Post-2030-01-01 glycol dehydrator requires methane emission capture/control.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S34-2030-DEHYDRATOR-CONTROL", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 34 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": false, "note": "Federal SOR/2025-280 s. 34: effective 2030-01-01, uncontrolled glycol dehydrators are prohibited across all vintages.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  },
+  {
+    "id": "scenario_16",
+    "label": "2030 Peace River + Controlled Dehydrator (Full 4 Reporting Routes)",
+    "verdict": {
+  "schema_version": "1.0.0",
+  "evaluated_date": "2030-06-01",
+  "input": {"asset_type": "compressor_station", "region": "peace_river", "installed_date": "2030-04-01", "flare_vent_m3_per_day": 1100, "h2s_mol_per_kmol": 12, "flare_ignition_type": "continuous", "has_glycol_dehydrator": true, "dehydrator_controlled": true},
+  "aer_status": {"outcome": "PASS", "citations": ["AER Directive 084 s. 2.1 & s. 3.1", "AER Directive 060 s. 2.5 & s. 3.5", "AER Directive 060 s. 3.3 & s. 7.1", "AER Directive 060 s. 7.1.2 (2030)", "AER Directive 060 s. 8.4 (2030)"], "failing_clauses": []},
+  "federal_status": {"outcome": "PASS", "citations": ["CEPA SOR/2025-280 s. 26 (2028)", "CEPA SOR/2025-280 s. 30 (2030)", "CEPA SOR/2025-280 s. 34 (2030)"], "failing_clauses": []},
+  "equivalency_conflict": {"has_conflict": false, "summary": "AER (PASS) and Federal CEPA SOR/2025-280 (PASS) are aligned on 2030-06-01."},
+  "reporting_routes": [{"system": "Petrinex", "directive": "Directive 007 & Directive 060", "cadence": "monthly", "reason": "Monthly volumetric flare, vent, and post-2030 unlit flare gas disposition reporting."}, {"system": "OneStop", "directive": "Directive 060 (s. 8.10)", "cadence": "annual", "reason": "Annual methane emissions inventory and Fugitive Emissions Management Program (FEMP) summary."}, {"system": "OneStop", "directive": "Directive 084", "cadence": "monthly", "reason": "Peace River Area monthly LDAR/leak & venting upload plus annual conservation performance survey."}, {"system": "OneStop", "directive": "Directive 039 & Directive 060", "cadence": "annual", "reason": "Annual glycol dehydrator benzene and methane emission control inventory."}],
+  "proof_trace": [
+    {"rule_id": "D084-S3.1-PEACE-RIVER-NO-ROUTINE-VENT", "instrument": "AER Directive 084", "section": "s. 2.1 & s. 3.1 (https://static.aer.ca/prd/documents/directives/Directive084.pdf)", "satisfied": true, "note": "Peace River Area routine venting ban satisfied (no unlit/uncontrolled routine venting).", "lean_theorem": "AbEnergy.Theorems.peace_river_strictly_stricter_than_general"},
+    {"rule_id": "D060-S2.5-SOLUTION-GAS-CONSERVATION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 2.5 & s. 3.5 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Volume > 900 m3/day; human attestation confirms economic conservation & 500 m resident setback compliance.", "lean_theorem": "AbEnergy.Theorems.conservation_threshold_conditional_when_unattested"},
+    {"rule_id": "D060-S3.3-SOUR-GAS-COMBUSTION", "instrument": "AER Directive 060 (Mar 2026)", "section": "s. 3.3 & s. 7.1 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Sour gas (>= 10 mol/kmol H2S) ignition requirement satisfied.", "lean_theorem": "AbEnergy.Theorems.sour_gas_rejects_manual_ignition"},
+    {"rule_id": "D060-2030-S7.1.2-AUTO-IGNITION", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 7.1.2 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Directive 060 Jan 1, 2030 automatic/continuous ignition gate satisfied.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "D060-2030-S8.4-GLYCOL-DEHYDRATOR", "instrument": "AER Directive 060 (Mar 2026 / Bulletin 2026-12)", "section": "s. 8.4 (https://static.aer.ca/prd/documents/directives/Directive060.pdf)", "satisfied": true, "note": "Post-2030 glycol dehydrator has engineered methane/benzene emission control.", "lean_theorem": "AbEnergy.Theorems.d060_2030_manual_ignition_rejected"},
+    {"rule_id": "FED-SOR-2025-280-S26-2028-NEW-FACILITY-ZERO-VENT", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 26 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2028 new-facility zero-venting gate satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2028_new_facility_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S30-2030-ROUTINE-VENT-BAN", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 30 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal 2030 all-facility routine venting ban satisfied.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"},
+    {"rule_id": "FED-SOR-2025-280-S34-2030-DEHYDRATOR-CONTROL", "instrument": "Federal Enhanced Methane Regs (CEPA SOR/2025-280)", "section": "s. 34 (https://canadagazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors280-eng.html)", "satisfied": true, "note": "Federal SOR/2025-280 s. 34: glycol dehydrator emission control confirmed.", "lean_theorem": "AbEnergy.Theorems.federal_2030_legacy_venting_equivalency_conflict"}
+  ]
+}
+  }
+]

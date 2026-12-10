@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ab-energy-lean.local/schema/verdict.schema.json",
+  "title": "Directive 060 and Federal Methane Pre-Flight Verdict",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "evaluated_date",
+    "input",
+    "aer_status",
+    "federal_status",
+    "equivalency_conflict",
+    "reporting_routes",
+    "proof_trace"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "evaluated_date": { "type": "string", "format": "date" },
+    "input": {
+      "type": "object",
+      "required": [
+        "asset_type",
+        "region",
+        "installed_date",
+        "flare_vent_m3_per_day",
+        "h2s_mol_per_kmol",
+        "flare_ignition_type",
+        "has_glycol_dehydrator"
+      ],
+      "properties": {
+        "asset_type": {
+          "type": "string",
+          "enum": ["well", "battery", "compressor_station", "gas_plant_s10", "pipeline_installation"]
+        },
+        "region": {
+          "type": "string",
+          "enum": ["general_alberta", "peace_river"]
+        },
+        "installed_date": { "type": "string", "format": "date" },
+        "flare_vent_m3_per_day": { "type": "number", "minimum": 0 },
+        "h2s_mol_per_kmol": { "type": "number", "minimum": 0 },
+        "flare_ignition_type": {
+          "type": "string",
+          "enum": ["manual", "automatic", "continuous", "none"]
+        },
+        "has_glycol_dehydrator": { "type": "boolean" },
+        "dehydrator_controlled": { "type": "boolean" }
+      }
+    },
+    "aer_status": { "$ref": "#/$defs/JurisdictionVerdict" },
+    "federal_status": { "$ref": "#/$defs/JurisdictionVerdict" },
+    "equivalency_conflict": {
+      "type": "object",
+      "required": ["has_conflict", "summary"],
+      "properties": {
+        "has_conflict": { "type": "boolean" },
+        "summary": { "type": "string" }
+      }
+    },
+    "reporting_routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["system", "directive", "cadence", "reason"],
+        "properties": {
+          "system": { "type": "string", "enum": ["Petrinex", "OneStop"] },
+          "directive": { "type": "string" },
+          "cadence": { "type": "string", "enum": ["monthly", "annual", "event"] },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "proof_trace": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule_id", "instrument", "section", "satisfied", "note"],
+        "properties": {
+          "rule_id": { "type": "string" },
+          "instrument": { "type": "string" },
+          "section": { "type": "string" },
+          "satisfied": { "type": "boolean" },
+          "note": { "type": "string" },
+          "lean_theorem": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "JurisdictionVerdict": {
+      "type": "object",
+      "required": ["outcome", "citations", "failing_clauses"],
+      "properties": {
+        "outcome": { "type": "string", "enum": ["PASS", "FAIL", "CONDITIONAL"] },
+        "citations": { "type": "array", "items": { "type": "string" } },
+        "failing_clauses": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

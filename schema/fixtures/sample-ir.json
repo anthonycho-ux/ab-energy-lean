@@ -1,0 +1,32 @@
+{
+  "instrument_id": "sample-aer-directive-060",
+  "title": "Sample Fixture — AER Directive 060",
+  "issuer": "AER",
+  "instrument_type": "directive",
+  "effective_date": "2026-03-16",
+  "source_url": "https://static.aer.ca/prd/documents/directives/Directive060.pdf",
+  "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "enabling_authority": "Oil and Gas Conservation Act, RSA 2000, c O-6",
+  "sections": [
+    {
+      "clause_id": "s.8.1",
+      "designation": "8.1",
+      "heading": "Overall Vent Gas (OVG) Limit",
+      "text": "Sample fixture for Phase 1 schema validation.",
+      "definitions": [
+        {
+          "term": "routine venting",
+          "definition_text": "Continuous or intermittent venting during normal operations."
+        }
+      ],
+      "cross_references": [
+        {
+          "raw_text": "Section 2.5",
+          "scope": "internal",
+          "target_instrument": "sample-aer-directive-060",
+          "target_designation": "2.5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alberta Energy Rules-as-Code — Directive 060 &amp; Big-5 Lean 4 Audit</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>Alberta Energy Rules-as-Code</h1>
+        <p class="subtitle">Lean 4.36.0 Formal Kernel (AER Directive 060 / 084 + CEPA SOR/2025-280) &amp; Big-5 Cross-Reference Audit</p>
+      </div>
+      <nav class="nav-tabs" aria-label="Primary Views">
+        <button id="tab-checker" class="tab-btn active" type="button">Pre-Flight Checker</button>
+        <button id="tab-audit" class="tab-btn" type="button">Big-5 Audit Browser</button>
+        <a class="tab-link" href="./linkedin-carousel.pdf" target="_blank" rel="noopener">7-Slide PDF Pack</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-checker" class="view">
+      <div class="preset-bar">
+        <label for="preset-select">Verified Lean CLI Scenarios (16):</label>
+        <select id="preset-select"></select>
+      </div>
+
+      <div class="layout-grid">
+        <form id="preflight-form" class="panel inputs-panel" autocomplete="off">
+          <h2>4-Input Pre-Flight Parameters</h2>
+
+          <fieldset class="input-group">
+            <legend>1. Asset &amp; Vintage</legend>
+            <div class="field">
+              <label for="asset_type">Asset Type</label>
+              <select id="asset_type" name="asset_type">
+                <option value="battery">Battery</option>
+                <option value="well">Well</option>
+                <option value="compressor_station">Compressor Station</option>
+                <option value="gas_plant_s10">Gas Plant (s. 10)</option>
+                <option value="pipeline_installation">Pipeline Installation</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="installed_date">Installed / Operational Date</label>
+              <input id="installed_date" name="installed_date" type="date" value="2022-06-01" required />
+            </div>
+          </fieldset>
+
+          <fieldset class="input-group">
+            <legend>2. Location &amp; Regional Override</legend>
+            <div class="field">
+              <label for="region">Alberta Region</label>
+              <select id="region" name="region">
+                <option value="general_alberta">General Alberta (Directive 060)</option>
+                <option value="peace_river">Peace River Area (Directive 084 Override)</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="input-group">
+            <legend>3. Operating Specifications</legend>
+            <div class="field-row">
+              <div class="field">
+                <label for="flare_vent_m3_per_day">Flare / Vent (m³/day)</label>
+                <input id="flare_vent_m3_per_day" name="flare_vent_m3_per_day" type="number" min="0" step="0.1" value="350" required />
+              </div>
+              <div class="field">
+                <label for="h2s_mol_per_kmol">H2S (mol/kmol)</label>
+                <input id="h2s_mol_per_kmol" name="h2s_mol_per_kmol" type="number" min="0" step="0.1" value="0.5" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="flare_ignition_type">Flare Ignition Type</label>
+              <select id="flare_ignition_type" name="flare_ignition_type">
+                <option value="none">None (Routine Venting)</option>
+                <option value="manual">Manual Ignition</option>
+                <option value="automatic">Automatic Ignition</option>
+                <option value="continuous">Continuous Pilot / Electronic</option>
+              </select>
+            </div>
+            <div class="field checkbox-row">
+              <label><input id="has_glycol_dehydrator" type="checkbox" /> Has Glycol Dehydrator</label>
+            </div>
+            <div class="field" id="dehydrator-control-wrap" hidden>
+              <label for="dehydrator_controlled">Dehydrator Emission Control</label>
+              <select id="dehydrator_controlled" name="dehydrator_controlled">
+                <option value="true">Controlled (VRU / Combustion / Zero-Vent)</option>
+                <option value="false">Uncontrolled Still Vapour</option>
+                <option value="none">Unspecified (Pending Verification)</option>
+              </select>
+            </div>
+            <div class="field checkbox-row">
+              <label><input id="conservation_attested" type="checkbox" /> Human Attestation: Conservation Eval &amp; 500m Resident Notice</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="input-group">
+            <legend>4. Target Compliance Date</legend>
+            <div class="date-presets">
+              <button type="button" class="date-btn" data-date="2026-12-10">2026 Baseline</button>
+              <button type="button" class="date-btn" data-date="2028-06-01">2028 CEPA New-Site</button>
+              <button type="button" class="date-btn" data-date="2030-06-01">2030 Phase-In</button>
+            </div>
+            <div class="field">
+              <label for="evaluated_date">Evaluated Date</label>
+              <input id="evaluated_date" name="evaluated_date" type="date" value="2026-12-10" required />
+            </div>
+          </fieldset>
+        </form>
+
+        <div class="results-col">
+          <div class="verdict-pair">
+            <div class="panel verdict-card" id="aer-card">
+              <div class="card-head">
+                <h3>AER Verdict</h3>
+                <strong id="aer-outcome" class="outcome-text">PASS</strong>
+              </div>
+              <p class="card-meta" id="aer-citations"></p>
+              <ul class="clause-list" id="aer-failing"></ul>
+            </div>
+
+            <div class="panel verdict-card" id="fed-card">
+              <div class="card-head">
+                <h3>Federal CEPA SOR/2025-280</h3>
+                <strong id="fed-outcome" class="outcome-text">PASS</strong>
+              </div>
+              <p class="card-meta" id="fed-citations"></p>
+              <ul class="clause-list" id="fed-failing"></ul>
+            </div>
+          </div>
+
+          <div class="panel conflict-panel" id="conflict-panel">
+            <div class="conflict-head">
+              <h3 id="conflict-title">Equivalency Status</h3>
+              <button id="open-trace-btn" class="primary-btn" type="button">Inspect Lean Proof Trace</button>
+            </div>
+            <p id="conflict-summary"></p>
+          </div>
+
+          <div class="panel">
+            <h3>Deterministic Reporting Routes (Petrinex &amp; OneStop)</h3>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th>Directive</th>
+                  <th>Cadence</th>
+                  <th>Statutory Trigger</th>
+                </tr>
+              </thead>
+              <tbody id="routes-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-audit" class="view" hidden>
+      <div class="panel summary-strip" id="audit-summary-strip"></div>
+
+      <div class="panel audit-controls">
+        <div class="field">
+          <label for="audit-search">Search Faults</label>
+          <input id="audit-search" type="search" placeholder="Filter by clause, reference, or excerpt..." />
+        </div>
+        <div class="field">
+          <label for="audit-instrument">Instrument</label>
+          <select id="audit-instrument">
+            <option value="">All 10 Instruments</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="audit-kind">Fault Kind</label>
+          <select id="audit-kind">
+            <option value="">All Fault Kinds</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="panel table-wrap">
+        <table class="data-table" id="audit-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Kind</th>
+              <th>Source Clause</th>
+              <th>Raw Citation</th>
+              <th>Target</th>
+              <th>Evidence &amp; Official Source</th>
+            </tr>
+          </thead>
+          <tbody id="audit-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <aside id="trace-drawer" class="drawer" hidden aria-label="Lean Proof Trace Drawer">
+    <div class="drawer-header">
+      <h2>Lean 4 Proof Trace &amp; Schema JSON</h2>
+      <button id="close-trace-btn" class="tab-btn" type="button">Close</button>
+    </div>
+    <div class="drawer-body">
+      <p class="card-meta">Every rule clause links to a zero-sorry Lean 4 theorem in <code>AbEnergy.Theorems</code> and its official regulator source.</p>
+      <div id="trace-steps"></div>
+      <h3>Raw <code>verdict.schema.json</code> Output</h3>
+      <pre id="trace-json" class="json-pre"></pre>
+    </div>
+  </aside>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

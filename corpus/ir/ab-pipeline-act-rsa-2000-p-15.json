@@ -1,0 +1,772 @@
+{
+  "instrument_id": "ab-pipeline-act-rsa-2000-p-15",
+  "title": "Pipeline Act, RSA 2000, c P-15",
+  "issuer": "AB_KINGS_PRINTER",
+  "instrument_type": "act",
+  "effective_date": "2026-05-14",
+  "source_url": "https://kings-printer.alberta.ca/1266.cfm?page=P15.cfm&leg_type=Acts&isbncln=9780779862733&display=html",
+  "source_sha256": "954bc4c32295fd9b5d97931b8ff603b1be5f6b363a686f01b30770f88150fa32",
+  "enabling_authority": "Province of Alberta",
+  "sections": [
+    {
+      "clause_id": "s.1",
+      "designation": "1",
+      "text": "1 (1) In this Act,\n(a) “abandonment” means the permanent deactivation of a pipeline or part of a pipeline in the manner prescribed by the rules, whether or not the pipeline or part of the pipeline is removed;\n(b) “abandonment costs” means the reasonable costs actually incurred in the abandonment of a pipeline;\n(c) “agent” means an agent appointed under section 19;\n(d) repealed 2012 cR-17.3 s101;\n(e) “controlled area” means a strip of land on each side of a pipeline within the distance or distances from the pipeline prescribed in the rules and, without limitation, includes land that comprises the right of way held for the construction of a pipeline or for or incidental to the operation of a pipeline under\n(i) a lease, easement, consent or other agreement,\n(ii) a right of entry order as defined in the Surface Rights Act or a right of entry order under Part 4 of the Metis Settlements Act , or\n(iii) a certificate of approval obtained for the purposes of a pipeline under the Expropriation Act before January 1, 1977;\n(f) “crude bitumen” means a naturally occurring viscous mixture, mainly of hydrocarbons heavier than pentane, that may contain sulphur compounds and that, in its naturally occurring viscous state, will not flow to a well;\n(g) “discontinuation” means the temporary deactivation of a pipeline or part of a pipeline;\n(h) “discontinuation costs” means the reasonable costs actually incurred in the discontinuation of a pipeline;\n(i) “gas” means\n(i) natural gas both before and after it has been subjected to any processing,\n(i.1) synthetic coal gas as defined in the Coal Conservation Act ,\n(ii) any substance recovered from natural gas, crude oil, oil sands or coal for transmission in a gaseous state, and\n(iii) any gaseous substance for injection to an underground formation through a well;\n(i.1) “gas utility pipeline” means a gas utility pipeline as defined in the Gas Utilities Act ;\n(j) “ground disturbance” means any work, operation or activity that results in a disturbance of the earth including, without limitation, excavating, digging, trenching, plowing, drilling, tunnelling, augering, backfilling, blasting, topsoil stripping, land levelling, peat removing, quarrying, clearing and grading, but does not include,\n(i) except as otherwise provided in subclause (ii), a disturbance of the earth to a depth of less than 30 centimetres that does not result in a reduction of the earth cover over the pipeline to a depth that is less than the cover provided when the pipeline was installed,\n(ii) cultivation to a depth of less than 45 centimetres below the surface of the ground, or\n(iii) any work, operation or activity that is specified in the rules not to be a ground disturbance;\n(k) “highway” means a provincial highway under the Highways Development and Protection Act ;\n(k.1) “impairment or damage” means impairment or damage that results in or could reasonably be expected to result in harm to the integrity of a pipeline, well or facility or harm to the environment, human health or safety or property;\n(l) “installation” means\n(i) any equipment, apparatus, mechanism, machinery or instrument incidental to the operation of a pipeline, and\n(ii) any building or structure that houses or protects anything referred to in subclause (i),\nbut does not include a refinery, processing plant, marketing plant or manufacturing plant;\n(m) “licence” means a licence to construct and operate a pipeline under this Act or a gas utility pipeline;\n(n) “licensee” means the holder of a licence for a pipeline according to the records of the Regulator or the holder of a licence for purposes of a gas utility pipeline according to the records of the Alberta Utilities Commission and includes a trustee or receiver-manager of the property of a licensee;\n(o) “local authority” means a member of the Executive Council or a municipal corporation or a Metis settlement having the administration or the direction, management and control of a road by or under any Act of the Legislature;\n(p) “manufacturing plant” means a plant that utilizes a mineral or a substance recovered from a mineral as a component of a product manufactured by the plant;\n(q) “marketing plant” means a plant used for the marketing or distribution of a product obtained from the refining, processing or purifying of oil and gas;\n(r) “oil” means\n(i) crude oil both before and after it has been subjected to any refining or processing,\n(ii) any hydrocarbon recovered from crude oil, oil sands, natural gas or coal for transmission in a liquid state,\n(iii) liquefied natural gas, and\n(iv) synthetic coal liquid as defined in the Coal Conservation Act ,\nand any other substance in association with that crude oil, hydrocarbon, liquefied natural gas or synthetic coal liquid;\n(s) “oil sands” means\n(i) sands and other rock materials containing crude bitumen,\n(ii) the crude bitumen contained in those sands and other rock materials, and\n(iii) any other mineral substances, other than natural gas, in association with that crude bitumen or those sands and other rock materials referred to in subclauses (i) and (ii);\n(t) “pipeline” means a pipe used to convey a substance or combination of substances, including installations associated with the pipe, but does not include\n(i) a pipe used to convey water other than water used in connection with\n(A) a facility, scheme or other matter authorized under the Oil and Gas Conservation Act or the Oil Sands Conservation Act ,\n(B) a coal processing plant or other matter authorized under the Coal Conservation Act ,\n(C) a facility licensed under the Geothermal Resource Development Act , or\n(D) a facility, scheme, processing plant or other matter authorized under the Mineral Resource Development Act ,\n(ii) a pipe used to convey gas, if the pipe is operated at a maximum pressure of 700 kilopascals or less, and is not used to convey gas in connection with a facility, scheme or other matter authorized under the Oil and Gas Conservation Act or the Oil Sands Conservation Act ,\n(iii) a pipe used to convey sewage, or\n(iv) a pipe used in the distribution of heat resulting from the development of geothermal resources;\n(u) “processing plant” means a plant for the extraction from gas of hydrogen sulphide, helium, ethane, natural gas liquids or other substances, but does not include a well head separator, treater or dehydrator;\n(v) “reclamation” means reclamation within the meaning of the Environmental Protection and Enhancement Act ;\n(w) “reclamation costs” means the reasonable costs actually incurred in respect of the reclamation of a pipeline and includes such costs associated with assessment for the purpose of applying for a reclamation certificate under the Environmental Protection and Enhancement Act ;\n(x) “refinery” means a manufacturing or industrial plant where oil is processed or refined;\n(x.1) “Regulator” means the Alberta Energy Regulator;\n(x.2) “remediation” means remediation within the meaning of the Environmental Protection and Enhancement Act ;\n(x.3) “remediation costs” means the reasonable costs actually incurred in the remediation in respect of a pipeline, and whether or not an application for a remediation certificate is made, includes such costs associated with assessment for the purpose of applying for a remediation certificate under the Environmental Protection and Enhancement Act ;\n(y) “road” means a public road or road allowance other than a highway;\n(z) “road allowance” means a road allowance as prescribed under the Surveys Act , whether containing an existing thoroughfare or not;\n(z.1) “rules” means rules made pursuant to this Act, unless the context otherwise requires;\n(aa) “transmission” includes storage.\n(2) A decision of the Regulator is final as to whether a particular thing falls within a definition in subsection (1), or whether a definition in subsection (1) applies to a particular case.\nRSA 2000 cP-15 s1;2004 cH-8.5 s70;2007 cA-37.2 s82(22); 2009 c20 s10;2011 c11 s7;2012 cR-17.3 s101;2020 cG-5.5 s33; 2020 c4 s2;2021 cM-16.8 s60",
+      "definitions": [
+        {
+          "term": "abandonment",
+          "definition_text": "the permanent deactivation of a pipeline or part of a pipeline in the manner prescribed by the rules, whether or not the pipeline or part of the pipeline is removed"
+        },
+        {
+          "term": "abandonment costs",
+          "definition_text": "the reasonable costs actually incurred in the abandonment of a pipeline"
+        },
+        {
+          "term": "agent",
+          "definition_text": "an agent appointed under section 19"
+        },
+        {
+          "term": "controlled area",
+          "definition_text": "a strip of land on each side of a pipeline within the distance or distances from the pipeline prescribed in the rules and, without limitation, includes land that comprises the right of way held for the construction of a pipeline or for or incidental to the operation of a pipeline under"
+        },
+        {
+          "term": "crude bitumen",
+          "definition_text": "a naturally occurring viscous mixture, mainly of hydrocarbons heavier than pentane, that may contain sulphur compounds and that, in its naturally occurring viscous state, will not flow to a well"
+        },
+        {
+          "term": "discontinuation",
+          "definition_text": "the temporary deactivation of a pipeline or part of a pipeline"
+        },
+        {
+          "term": "discontinuation costs",
+          "definition_text": "the reasonable costs actually incurred in the discontinuation of a pipeline"
+        },
+        {
+          "term": "gas",
+          "definition_text": "(i) natural gas both before and after it has been subjected to any processing,"
+        },
+        {
+          "term": "gas utility pipeline",
+          "definition_text": "a gas utility pipeline as defined in the Gas Utilities Act"
+        },
+        {
+          "term": "ground disturbance",
+          "definition_text": "any work, operation or activity that results in a disturbance of the earth including, without limitation, excavating, digging, trenching, plowing, drilling, tunnelling, augering, backfilling, blasting, topsoil stripping, land levelling, peat removing, quarrying, clearing and grading, but does not include,"
+        },
+        {
+          "term": "highway",
+          "definition_text": "a provincial highway under the Highways Development and Protection Act"
+        },
+        {
+          "term": "impairment or damage",
+          "definition_text": "impairment or damage that results in or could reasonably be expected to result in harm to the integrity of a pipeline, well or facility or harm to the environment, human health or safety or property"
+        },
+        {
+          "term": "installation",
+          "definition_text": "(i) any equipment, apparatus, mechanism, machinery or instrument incidental to the operation of a pipeline, and"
+        },
+        {
+          "term": "licence",
+          "definition_text": "a licence to construct and operate a pipeline under this Act or a gas utility pipeline"
+        },
+        {
+          "term": "licensee",
+          "definition_text": "the holder of a licence for a pipeline according to the records of the Regulator or the holder of a licence for purposes of a gas utility pipeline according to the records of the Alberta Utilities Commission and includes a trustee or receiver-manager of the property of a licensee"
+        },
+        {
+          "term": "local authority",
+          "definition_text": "a member of the Executive Council or a municipal corporation or a Metis settlement having the administration or the direction, management and control of a road by or under any Act of the Legislature"
+        },
+        {
+          "term": "manufacturing plant",
+          "definition_text": "a plant that utilizes a mineral or a substance recovered from a mineral as a component of a product manufactured by the plant"
+        },
+        {
+          "term": "marketing plant",
+          "definition_text": "a plant used for the marketing or distribution of a product obtained from the refining, processing or purifying of oil and gas"
+        },
+        {
+          "term": "oil",
+          "definition_text": "(i) crude oil both before and after it has been subjected to any refining or processing,"
+        },
+        {
+          "term": "oil sands",
+          "definition_text": "(i) sands and other rock materials containing crude bitumen,"
+        },
+        {
+          "term": "pipeline",
+          "definition_text": "a pipe used to convey a substance or combination of substances, including installations associated with the pipe, but does not include"
+        },
+        {
+          "term": "processing plant",
+          "definition_text": "a plant for the extraction from gas of hydrogen sulphide, helium, ethane, natural gas liquids or other substances, but does not include a well head separator, treater or dehydrator"
+        },
+        {
+          "term": "reclamation",
+          "definition_text": "reclamation within the meaning of the Environmental Protection and Enhancement Act"
+        },
+        {
+          "term": "reclamation costs",
+          "definition_text": "the reasonable costs actually incurred in respect of the reclamation of a pipeline and includes such costs associated with assessment for the purpose of applying for a reclamation certificate under the Environmental Protection and Enhancement Act"
+        },
+        {
+          "term": "refinery",
+          "definition_text": "a manufacturing or industrial plant where oil is processed or refined"
+        },
+        {
+          "term": "regulator",
+          "definition_text": "the Alberta Energy Regulator"
+        },
+        {
+          "term": "remediation",
+          "definition_text": "remediation within the meaning of the Environmental Protection and Enhancement Act"
+        },
+        {
+          "term": "remediation costs",
+          "definition_text": "the reasonable costs actually incurred in the remediation in respect of a pipeline, and whether or not an application for a remediation certificate is made, includes such costs associated with assessment for the purpose of applying for a remediation certificate under the Environmental Protection and Enhancement Act"
+        },
+        {
+          "term": "road",
+          "definition_text": "a public road or road allowance other than a highway"
+        },
+        {
+          "term": "road allowance",
+          "definition_text": "a road allowance as prescribed under the Surveys Act , whether containing an existing thoroughfare or not"
+        },
+        {
+          "term": "rules",
+          "definition_text": "rules made pursuant to this Act, unless the context otherwise requires"
+        }
+      ],
+      "cross_references": [
+        {
+          "raw_text": "Oil and Gas Conservation Act",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "Environmental Protection and Enhancement Act",
+          "scope": "external",
+          "target_instrument": "ab-epea",
+          "target_designation": ""
+        },
+        {
+          "raw_text": "section 19",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "19"
+        }
+      ],
+      "heading": "Interpretation"
+    },
+    {
+      "clause_id": "s.2",
+      "designation": "2",
+      "text": "2 Except as otherwise provided in this Act, this Act applies to all pipelines in Alberta other than\n(a) a pipeline situated wholly within the property of a refinery, processing plant, coal processing plant, marketing plant or manufacturing plant,\n(b) a pipeline for which there is in force\n(i) a certificate, or\n(ii) an order exempting the pipeline from a certificate,\nissued or made by the National Energy Board under the National Energy Board Act (Canada),\n(c) a pipe transmitting gas or oil for use as fuel from a tank that is situated wholly within the property of a consumer and the installations in connection with that pipe, or\n(d) a boiler, pressure vessel or pressure piping system within the meaning of the definitions under the Safety Codes Act .\nRSA 1980 cP-8 s2;1984 c32 s3;1985 c46 s3; 1991 cS-0.5 s70(10)",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Safety Codes Act",
+          "scope": "external",
+          "target_instrument": "ab-safety-codes-act",
+          "target_designation": ""
+        }
+      ],
+      "heading": "Application of Act"
+    },
+    {
+      "clause_id": "s.3",
+      "designation": "3",
+      "text": "3 (1) The Regulator may make rules\n(a) prescribing the information that is to be included or is to accompany any application under this Act or the rules;\n(b) prescribing conditions subject to which the holder of a licence under this Act or a person proposing to construct a pipeline may enter on land of another person in the absence of an agreement to that entry by that other person;\n(c) regarding matters preparatory to or in connection with the design, construction, testing, operation, maintenance or repair of pipelines;\n(d) requiring the upgrading of pipelines or portions of pipelines and respecting the standards of upgrading;\n(e) prescribing the distance or distances from a pipeline or category of pipeline that establish the boundary of the controlled area for that pipeline or category of pipeline;\n(f) specifying any work, operation or activity that results in a disturbance of the earth not to be a ground disturbance;\n(g) respecting matters preparatory to or in connection with any ground disturbance;\n(h) prescribing the distance from the area of a ground disturbance within which the duties and responsibilities prescribed in section 32 apply;\n(i) respecting approvals required under section 42;\n(j) regarding equipment, materials and installations that may be used in any pipeline or in any works, fittings, machinery or plant connected with any pipeline;\n(k) respecting the construction, operation, testing, maintenance and repair of pipelines;\n(l) respecting the discontinuation, abandonment and removal of pipelines, including the circumstances under which a pipeline must be discontinued, abandoned or removed, the timing of such discontinuation, abandonment or removal and the manner in which discontinuation, abandonment and removal are to be carried out;\n(l.1) respecting reasonable care and measures to prevent impairment or damage in respect of a pipeline;\n(m) respecting discontinuation costs, abandonment costs, the costs of providing reasonable care and measures to prevent impairment or damage, remediation costs and reclamation costs in respect of pipelines;\n(n) as to the inspection of pipelines both during and after construction;\n(o) prescribing the measures to be taken to identify and protect from public access any pipeline or installation;\n(p) prescribing the measures to be taken to identify and locate a pipeline and protect the pipeline from any ground disturbance or proposed ground disturbance;\n(q) defining the changes that may be made with respect to a pipeline without application to the Regulator;\n(r) requiring and prescribing tests and surveys at any time;\n(s) requiring the submission to the Regulator of information obtained by tests or surveys;\n(t) respecting the submission to the Regulator and the licensee whose pipeline may be affected by a ground disturbance of any information relating to the ground disturbance that the Regulator may require;\n(u) respecting the transfer of licences;\n(v) respecting the eligibility requirements in order to become and remain a licensee or agent;\n(w) respecting the definition of “resident” for the purpose of section 19;\n(w.1) respecting the exemption of licensees or classes of licensees from the application of some or all of the requirements in section 19, subject to any terms and conditions provided for in the rules, including the substitution of any other requirements;\n(x) as to the sale, leasing or change of operator of a pipeline;\n(y) exempting a pipeline or class of pipeline from any provision of this Act or the rules;\n(z) prescribing alternate provisions that may apply to a pipeline or class of pipeline exempted by rules made under clause (y);\n(aa) prescribing\n(i) methods and facilities to be utilized for the measurement of any substance transmitted by a pipeline,\n(ii) methods of recording the measurement, and\n(iii) standard conditions to which the measurements are to be converted;\n(bb) governing the maintenance of records and providing for their submission to the Regulator;\n(cc) governing the making of reports and the authority or person to whom they are to be made;\n(dd) as to when and to whom information contained in records, reports and information submitted to or acquired by the Regulator under this Act may be made available;\n(ee) to meet any special case that may arise and for which no provision is made in this Act;\n(ff) prescribing or approving forms to be used under this Act or the rules either generally or for a particular case;\n(gg) establishing a schedule of fees\n(i) pertaining to applications, or\n(ii) for any other service provided by the Regulator;\n(hh) respecting compliance with and enforcement of ALSA regional plans.\n(2) When rules under subsection (1)(a) prescribe the information to be included in or to accompany an application pursuant to a given provision of this Act or the rules, the Regulator is not precluded from considering or acting on an application pursuant to that provision that does not contain that information or from requiring additional information.\nRSA 2000 cP-15 s3;2008 c7 s8;2009 cA-26.8 s87; 2012 cR-17.3 s101;2020 c4 s2",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 32",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "32"
+        },
+        {
+          "raw_text": "section 42",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "42"
+        },
+        {
+          "raw_text": "section 19",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "19"
+        }
+      ],
+      "heading": "Rules"
+    },
+    {
+      "clause_id": "s.3.1",
+      "designation": "3.1",
+      "text": "3.1 (1) Subject to subsection (2), the Regulator has jurisdiction with respect to pipelines.\n(2) The Alberta Utilities Commission has jurisdiction with respect to gas utility pipelines and exercises all the powers, functions and duties of the Regulator with respect to gas utility pipelines.\n2007 cA-37.2 s82(22);2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Jurisdiction of Regulator"
+    },
+    {
+      "clause_id": "s.4",
+      "designation": "4",
+      "text": "4 The Regulator, when required by the Lieutenant Governor in Council shall, or on its own motion may, inquire into and examine any matter relating to\n(a) the economic, orderly and efficient development in the public interest of pipeline facilities in Alberta;\n(b) the observance of safe and efficient practices in the construction, operation, discontinuation and abandonment of pipelines;\n(c) the observance of safe and efficient methods in any work, operations or activities when a ground disturbance in a controlled area is being undertaken;\n(d) the control of pollution and conservation of the environment in the development, operation, discontinuation and abandonment of pipeline facilities.\nRSA 2000 cP-15 s4;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Investigation by Regulator"
+    },
+    {
+      "clause_id": "s.5",
+      "designation": "5",
+      "text": "5 (1) At any reasonable time, a person authorized by the Regulator\n(a) is entitled to access to pipelines and routes of proposed pipelines, and to all buildings, installations, structures and land incidental to those pipelines or routes,\n(b) is entitled to access to any controlled area,\n(c) may enter on any land that the person must cross to reach a pipeline, installation or controlled area,\n(d) may make inspections, investigations or tests\n(i) of pipelines, and\n(ii) in controlled areas,\nand\n(e) may inspect all books, records and documents pertaining to the construction, operation and maintenance of pipelines or the undertaking of a ground disturbance.\n(2) A person authorized by the person authorized by the Regulator to exercise any of the powers referred to in subsection (1) shall, at any time during which the person is exercising those powers, produce on demand the person’s certificate of authority from the Regulator.\n(3) A person who is the holder of a licence under Part 4, or a person in charge of a pipeline, installation or ground disturbance, or a contractor or employee of that person shall permit or assist any person authorized by the Regulator in the exercise of the powers conferred by subsection (1).\nRSA 2000 cP-15 s5;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Part 4",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "Part 4"
+        }
+      ],
+      "heading": "Inspections"
+    },
+    {
+      "clause_id": "s.6",
+      "designation": "6",
+      "text": "6 (1) No person shall construct a pipeline or any part of a pipeline or undertake any operations preparatory or incidental to the construction of a pipeline unless the person is the holder of a licence or unless the person is acting pursuant to a direction of the Regulator under section 33 authorizing the person to do so.\n(2) This section does not preclude a person proposing to apply for a licence or that person’s agent from\n(a) entering on any Crown or other land lying in the intended route of the pipeline to make surveys or examinations, or\n(b) negotiating for the acquisition of interests in land that may be required for the pipeline.\nRSA 2000 cP-15 s6;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 33",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "33"
+        }
+      ],
+      "heading": "Licence"
+    },
+    {
+      "clause_id": "s.7",
+      "designation": "7",
+      "text": "7 The Regulator shall not grant a licence for a pipeline that will be part of a rural gas utility as defined in the Gas Distribution Act without the consent of the Minister responsible for the Gas Distribution Act or a person authorized by the Minister to give that consent.\nRSA 2000 cP-15 s7;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Rural gas utilities"
+    },
+    {
+      "clause_id": "s.8",
+      "designation": "8",
+      "text": "8 The Regulator may, on its own initiative, make any changes and alterations in the plans and specifications of a pipeline that the Regulator considers expedient.\nRSA 2000 cP-15 s8;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Changes by Regulator"
+    },
+    {
+      "clause_id": "s.9",
+      "designation": "9",
+      "text": "9 (1) A licence for a pipeline may be granted by the Regulator subject to any terms and conditions expressed in the licence or the Regulator may refuse to grant a licence.\n(2) The Regulator, in a licence granted under this section, may stipulate that the licensee must acquire any interest in land not owned by the licensee and required for the purposes of the licensee’s pipeline by negotiation with the owner.\nRSA 2000 cP-15 s9;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Granting of licence"
+    },
+    {
+      "clause_id": "s.10",
+      "designation": "10",
+      "text": "10 (1) When a licensee desires to make a change with respect to a pipeline either before the commencement or during the construction of the pipeline, an application, unless otherwise provided in the rules, shall be submitted to the Regulator to amend the licence.\n(2) If an amendment involves a relocation or diversion of the pipeline or proposed pipeline, the Regulator may cancel the licence and grant a new licence.\nRSA 2000 cP-15 s10;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Amendment of licence"
+    },
+    {
+      "clause_id": "s.11",
+      "designation": "11",
+      "text": "11 (1) If a licensee, after the construction of a pipeline, desires to make a change with respect to that pipeline by alteration or addition to it or relocation, diversion or extension of it, the licensee shall submit an application for that purpose to the Regulator.\n(2) In granting an application under subsection (1) the Regulator may\n(a) amend the licence for the pipeline,\n(b) grant a new licence, or\n(c) exempt in writing the alteration, addition, relocation, diversion or extension from any or all of the provisions of this Part, subject to any terms and conditions it considers advisable.\n(3) Subsection (1) does not apply to\n(a) repairs or maintenance made in the course of operations,\n(b) minor improvements to an existing installation, or\n(c) changes made in an emergency.\n(4) When changes are made to a pipeline in an emergency, particulars of those changes shall be forwarded to the Regulator immediately.\nRSA 2000 cP-15 s11;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Application to amend licence"
+    },
+    {
+      "clause_id": "s.12",
+      "designation": "12",
+      "text": "12 The Regulator, on the request of the licensee or on its own initiative, may\n(a) amend a licence,\n(b) suspend a licence,\n(c) cancel a licence, or\n(d) subject to any terms or conditions the Regulator considers necessary, regrant a licence.\nRSA 2000 cP-15 s12;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Regulator ’ s powers re licences"
+    },
+    {
+      "clause_id": "s.13",
+      "designation": "13",
+      "text": "13 When a licence or an amendment of a licence is granted, or at any time after a licence or an amendment of a licence is granted, the Regulator may prescribe a date by which construction of a pipeline is to be commenced or completed.\nRSA 2000 cP-15 s13;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Date of construction"
+    },
+    {
+      "clause_id": "s.14",
+      "designation": "14",
+      "text": "14 The Regulator, in a licence or an amendment of a licence, may\n(a) prescribe the location and route of the pipeline as precisely as it considers suitable, and\n(b) prescribe the location of the right of way of the pipeline and the relationship of its boundaries to the pipeline or any part of the pipeline.\nRSA 2000 cP-15 s14;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Location of pipeline and rights of way"
+    },
+    {
+      "clause_id": "s.15",
+      "designation": "15",
+      "text": "15 The decision of the Regulator with respect to an application for a licence or with respect to the cancellation or suspension of a licence is final and there is no appeal from that decision.\nRSA 2000 cP-15 s15;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Finality of Regulator decision"
+    },
+    {
+      "clause_id": "s.16",
+      "designation": "16",
+      "text": "16 (1) No person shall operate a pipeline for any purpose unless the person is a licensee.\n(2) No person shall operate a pipeline unless the pipeline has first been tested pursuant to the rules or as otherwise approved by the Regulator, and been found to be satisfactory.\n(3) Despite subsection (1), on the direction or with the consent of the Regulator, a person other than the licensee may operate a pipeline to maintain the pipeline when ordered under section 22.1 to provide reasonable care and measures to prevent impairment or damage in respect of the pipeline, or when taking over management and control of a well or facility under section 105 of the Oil and Gas Conservation Act .\nRSA 2000 cP-15 s16;2012 cR-17.3 s101;2020 c4 s2",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 105 of the Oil and Gas Conservation Act",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": "105"
+        },
+        {
+          "raw_text": "section 22.1",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "22.1"
+        }
+      ],
+      "heading": "Licence to operate"
+    },
+    {
+      "clause_id": "s.17",
+      "designation": "17",
+      "text": "17 (1) No pipeline for which a licence has been granted may be used for the transmission of any substance other than the substance authorized by the licence.\n(2) On an application being made by a licensee to use the licensee’s pipeline for the transmission of a substance other than the substance authorized by the licensee’s licence, the Regulator may amend the licence or cancel the licence and issue a new licence subject to any terms and conditions it prescribes.\nRSA 2000 cP-15 s17;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Transmission of unauthorized substance"
+    },
+    {
+      "clause_id": "s.18",
+      "designation": "18",
+      "text": "18 (1) A licence may not be transferred without the consent in writing of the Regulator.\n(2) When the licensee of a pipeline or proposed pipeline sells or otherwise disposes of the licensee’s interest in the pipeline or proposed pipeline, a proposed transfer reflecting that transaction must be filed with the Regulator.\n(3) The Regulator may consent to the transfer of a licence subject to any conditions, restrictions or stipulations that the Regulator may prescribe, or the Regulator may refuse to consent to the transfer.\n(4) A proposed transfer must be in a form prescribed or approved by the Regulator and must have endorsed on it or attached to it proof of execution satisfactory to the Regulator.\n(5) The applicant shall submit the proposed transfer to the Regulator together with the prescribed fee.\n(6) The Regulator shall keep a record of every transfer to which it has given consent.\n(7) The Regulator may direct that a licence be transferred to a person who agrees to accept it and who, in the opinion of the Regulator, has the right to receive it, and the direction of the Regulator has the same effect as a transfer consented to under this section.\n(8) A transfer of a licence has no effect until the Regulator has consented to or directed the transfer under this section.\nRSA 2000 cP-15 s18;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Transfer of licence"
+    },
+    {
+      "clause_id": "s.19",
+      "designation": "19",
+      "text": "19 (1) In this section, “resident” means resident as defined in the rules.\n(2) Subject to the rules made under section 3(1)(w.1), each licensee of a pipeline shall register its address with the Regulator and, in the case of a licensee that is resident outside Alberta, shall\n(a) appoint an agent within Alberta to carry out the licensee’s duties and other responsibilities under this Act,\n(b) notify the Regulator in writing of the appointment, and\n(c) register with the Regulator the address in Alberta of the agent, which address shall also be the address for service of the licensee in Alberta.\n(3) A person is not eligible to be appointed or to remain as an agent under subsection (2) unless the person meets the requirements of section 21 and the rules.\n(4) The appointment of an agent under this section is ineffective unless the Regulator approves the appointment, and the Regulator may approve or refuse to approve the appointment.\n(5) The approval of an appointment by the Regulator does not relieve the licensee of any duty or responsibility to comply with this Act, the rules or an order of the Regulator, but if an agent has been appointed and the licensee fails or is unable to comply with a duty or responsibility, the agent is responsible for compliance with the duty or responsibility.\n(6) A licensee and an agent shall register any change of address with the Regulator within 15 days after the change.\n(7) An agent may not be changed or discharged without the consent, in writing, of the Regulator, and the Regulator may refuse that consent.\nRSA 2000 cP-15 s19;2008 c7 s8;2012 cR-17.3 s101",
+      "definitions": [
+        {
+          "term": "resident",
+          "definition_text": "resident as defined in the rules"
+        }
+      ],
+      "cross_references": [
+        {
+          "raw_text": "section 3",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "3"
+        },
+        {
+          "raw_text": "section 21",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "21"
+        }
+      ],
+      "heading": "Appointment of agent"
+    },
+    {
+      "clause_id": "s.20",
+      "designation": "20",
+      "text": "20 When a licensee of a pipeline or proposed pipeline changes the licensee’s name, the licensee shall forthwith advise the Regulator in writing and the Regulator may amend the licence accordingly.\nRSA 2000 cP-15 s20;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Notice of change of name"
+    },
+    {
+      "clause_id": "s.21",
+      "designation": "21",
+      "text": "21 (1) No person shall acquire or hold a licence unless the person meets the eligibility requirements set out in the rules and, in the case of a corporation, is\n(a) registered under the Companies Act ,\n(b) registered, incorporated or continued under the Business Corporations Act or the Cooperatives Act ,\n(c) an association within the meaning of the Co-operative Associations Act or the Rural Utilities Act ,\n(d) licensed under the Insurance Act ,\n(e) registered under the Loan and Trust Corporations Act ,\n(f) incorporated by or under an Act of Alberta and approved by the Regulator as a company that may acquire or hold a licence, or\n(g) incorporated or continued under the Bank Act (Canada).\n(2) No syndicate or association of persons other than those listed in subsection (1) shall acquire or hold a licence in the name of the syndicate or association unless it has been incorporated by or under an Act of Alberta and approved by the Regulator to acquire or hold a licence.\nRSA 2000 cP-15 s21;2001 cC-28.1 s463; 2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Capacity to hold licences"
+    },
+    {
+      "clause_id": "s.22",
+      "designation": "22",
+      "text": "22 No person shall apply for a licence unless the person holds a subsisting identification code issued under the Oil and Gas Conservation Act .\n2000 c12 s2(15)",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Oil and Gas Conservation Act",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": ""
+        }
+      ],
+      "heading": "Identification codes"
+    },
+    {
+      "clause_id": "s.22.1",
+      "designation": "22.1",
+      "text": "22.1 (1) A licensee shall provide reasonable care and measures to prevent impairment or damage in respect of a pipeline in accordance with the rules.\n(2) If reasonable care and measures to prevent impairment or damage in respect of a pipeline are not being provided in a manner satisfactory to the Regulator, the Regulator may order a licensee or a delegated authority under Part 11 of the Oil and Gas Conservation Act to provide reasonable care and measures to prevent impairment or damage in respect of the pipeline on any terms or conditions that the Regulator considers appropriate.\n(3) Reasonable care and measures to prevent impairment or damage in respect of a pipeline shall be provided in accordance with the rules.\n2020 c4 s2",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Part 11 of the Oil and Gas Conservation Act",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": "Part 11"
+        }
+      ],
+      "heading": "Reasonable care, measures to prevent impairment or damage"
+    },
+    {
+      "clause_id": "s.23",
+      "designation": "23",
+      "text": "23 (1) A licensee shall discontinue or abandon a pipeline when directed by the Regulator or required by the rules.\n(2) The Regulator may order that a pipeline be discontinued or abandoned where the Regulator considers that it is necessary to do so in order to protect the public or the environment.\n(3) A discontinuation or abandonment must be carried out in accordance with the rules.\nRSA 2000 cP-15 s23;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Discontinuation and abandonment"
+    },
+    {
+      "clause_id": "s.24",
+      "designation": "24",
+      "text": "24 If, in the opinion of the Regulator, a pipeline is not discontinued or abandoned in accordance with the direction of the Regulator or the rules, the Regulator may\n(a) authorize any person to discontinue or abandon the pipeline, or\n(b) discontinue or abandon the pipeline on the Regulator’s own motion.\nRSA 2000 cP-15 s24;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Discontinuation, abandonment by Regulator"
+    },
+    {
+      "clause_id": "s.25",
+      "designation": "25",
+      "text": "25 Abandonment of a pipeline does not relieve the licensee from the responsibility for further abandonment or other work with respect to the same pipeline or part of a pipeline that may become necessary, or from the responsibility for the costs of the further abandonment or other work.\n2000 c12 s2(17)",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Continuing liability"
+    },
+    {
+      "clause_id": "s.26",
+      "designation": "26",
+      "text": "26 (1) In the case of a pipeline that is discontinued or abandoned under section 24,\n(a) the Regulator may determine the discontinuation costs or abandonment costs and may prescribe a time for payment of those costs, and\n(b) the licensee of the pipeline shall pay the costs so determined.\n(2) A licensee who fails to pay the costs as determined under subsection (1) within the period of time prescribed by the Regulator must pay, unless the Regulator directs otherwise, a penalty equal to 25% of those costs.\n(3) Costs as determined under subsection (1), together with any penalty payable under subsection (2), constitute a debt payable to the Regulator.\n(4) A certified copy of the order of the Regulator determining the costs and penalty under this section may be filed in the office of the clerk of the Court of King’s Bench and, on being filed and on the payment of any fees prescribed by law, the order may be entered as a judgment of the Court and may be enforced according to the ordinary procedure for enforcement of judgments of the Court.\nRSA 2000 cP-15 s26;2012 cR-17.3 s101;AR 217/2022",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 24",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "24"
+        }
+      ],
+      "heading": "Discontinuation and abandonment costs"
+    },
+    {
+      "clause_id": "s.27",
+      "designation": "27",
+      "text": "27 (1) When abandonment of a pipeline is conducted by the Regulator or a person authorized by the Regulator, the Regulator may in a manner it sees fit sell or dispose of any installation or material found on the site or taken from the pipeline, but the Regulator shall not sell any installation or material that it knows is owned by someone other than the licensee of the pipeline.\n(2) A person to whom any installation or material is sold pursuant to subsection (1) receives good title to the installation or material, free of any claim whatsoever.\n(3) When the Regulator receives money on the sale or disposal of any installation or material under subsection (1), the Regulator shall\n(a) apply the money\n(i) first, to the payment of any unpaid costs and penalty determined by it under section 26, and\n(ii) 2nd, if any money remains after complying with subclause (i), to the payment of any other outstanding debt owing to the Regulator from the licensee,\nand\n(b) if any money remains after complying with clause (a), pay persons who file a claim with the Regulator within 6 months after the date of the sale and establish their entitlement to the money.\nRSA 2000 cP-15 s27;2006 c23 s64;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 26",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "26"
+        }
+      ],
+      "heading": "Sale of material, etc."
+    },
+    {
+      "clause_id": "s.28",
+      "designation": "28",
+      "text": "28 (1) A person ordered, directed or authorized to provide reasonable care and measures to prevent impairment or damage in respect of a pipeline is entitled to have access to and may enter on the land and any structures on the land concerned for the purposes of providing reasonable care and measures to prevent impairment or damage.\n(1.1) A person carrying out discontinuation or abandonment operations pursuant to section 23 or 24 is entitled to have access to and may enter on the land and any structures on the land concerned for the purpose of carrying out the discontinuation or abandonment operations.\n(2) A person shall, before entering on any land under subsection (1) or (1.1), give prior written notice of intention to enter to the landowner and to the occupant, if any, unless it is impractical under the circumstances to do so.\n(3) If a person who enters on any land under subsection (1) or (1.1) is prevented from entering, that person may apply to the Court of King’s Bench for an order permitting the person to enter on the land for the purposes specified in the order, and an order so made may be enforced by the sheriff.\n(4) A person who enters on any land under subsection (1) or (1.1) shall compensate the landowner or the occupant, if any, for direct expenses and for any damage to the landowner’s or occupant’s land, crop or livestock arising directly from that entry.\n(5) If a dispute arises as to the compensation payable pursuant to subsection (4), the compensation is to be determined by the Land and Property Rights Tribunal.\nRSA 2000 cP-15 s28;2009 c53 s133;2020 cL-2.3 s34;2020 c4 s2; AR 217/2022",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 23",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "23"
+        }
+      ],
+      "heading": "Entry on land"
+    },
+    {
+      "clause_id": "s.29",
+      "designation": "29",
+      "text": "29 (1) Where it appears to the Regulator or its authorized representative that in the construction or operation of a pipeline or in the undertaking of a ground disturbance there has been or is a contravention of this Act, the rules, a licence or an order or direction of the Regulator, or that a method or practice employed or any equipment or installation at a pipeline or in a controlled area is improper, hazardous, inadequate or defective,\n(a) the Regulator or its representative may order that the construction or operation of the pipeline, or the ground disturbance, is suspended and shall not be resumed until\n(i) the contravention ceases or this Act or the rules, licence or order or direction of the Regulator is complied with,\n(ii) approved methods or practices are employed or adopted,\n(iii) remedial measures are taken, or\n(iv) proper, safe and adequate equipment is used,\nor\n(b) the Regulator or its representative may order that the construction or operation of the pipeline or the ground disturbance be suspended until further order.\n(c) repealed 2026 c12 s14.\n(2) Where a representative of the Regulator makes an order under subsection (1)(a) or (b), the representative shall, as soon as possible, report to the Regulator and so advise in writing the licensee, if any, or person responsible for the ground disturbance, setting out the reasons for the representative’s actions.\nRSA 2000 cP-15 s29;2012 cR-17.3 s101;2026 c12 s14",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Suspension of construction or operation"
+    },
+    {
+      "clause_id": "s.30",
+      "designation": "30",
+      "text": "30 Repealed 2026 c12 s14.",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Part 5 Suspension and Shutting Down"
+    },
+    {
+      "clause_id": "s.31",
+      "designation": "31",
+      "text": "31 (1) Repealed 2026 c12 s14.\n(2) On the cancellation or suspension of a licence by the Regulator, no construction shall be carried out and no oil, gas, water or other substance shall be transmitted in the pipeline until the licence has been reinstated or a new licence has been issued by the Regulator except such as the Regulator authorizes to maintain the facilities in a state whereby operations can be carried out in accordance with this Act.\nRSA 2000 cP-15 s31;2012 cR-17.3 s101;2026 c12 s14",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Powers of Regulator"
+    },
+    {
+      "clause_id": "s.32",
+      "designation": "32",
+      "text": "32 (1) A person proposing to undertake or undertaking a ground disturbance shall, before commencing any work, operation or activity,\n(a) take all precautions reasonably necessary\n(i) to ascertain whether a pipeline exists within\n(A) the area in which the person proposes to undertake or undertakes the ground disturbance, and\n(B) the distance, prescribed in the rules, from the area referred to in paragraph (A),\n(ii) to determine who is the licensee of a pipeline in existence within the area or distance referred to in clause (a)(i), and\n(b) notify the licensee referred to in clause (a)(ii) of the nature of the proposed ground disturbance and the proposed schedule for the undertaking of that ground disturbance in accordance with the rules.\n(2) A licensee shall, on the request of a person proposing to undertake or undertaking a ground disturbance, provide to that person any information respecting a pipeline in existence within the area or distance referred to in subsection (1)(a)(i) that is contained in the records of the licensee and is required by that person for the purpose of complying with subsection (1) and the rules.\n(3) A licensee of a pipeline that may be or is affected by a ground disturbance shall provide to the person proposing to undertake or undertaking the ground disturbance any assistance that the person may reasonably require to enable the person to comply with this Act and the rules.\nRSA 2000 cP-15 s32;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Ground disturbance"
+    },
+    {
+      "clause_id": "s.33",
+      "designation": "33",
+      "text": "33 (1) When in its opinion it would be in the public interest to do so, the Regulator may, on any terms and conditions it considers proper, direct a licensee\n(a) to alter or relocate any part of the licensee’s pipeline,\n(b) to install additional or other equipment on the licensee’s pipeline, or\n(c) to erect permanent fencing on the right of way or provide any other protective measures within the controlled area that the Regulator considers necessary.\n(2) Where the Regulator directs the alteration or relocation of a pipeline, the installation of additional or other equipment on a pipeline, the erection of fences or the provision of other protective measures within the controlled area, it may order by whom and to whom payment of the cost of the work and material, or either, shall be made.\n(3) If a dispute arises as to the amount to be paid pursuant to an order under subsection (2), it shall be referred to the Regulator and the Regulator’s decision is final.\nRSA 2000 cP-15 s33;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Alteration or relocation"
+    },
+    {
+      "clause_id": "s.34",
+      "designation": "34",
+      "text": "34 (1) The Regulator may order that a representative sample of the substance being transmitted by a pipeline be taken and analyzed by a person it determines.\n(2) The Regulator may at any time require the licensee of a pipeline to make inspections, investigations or tests of the pipeline and may prescribe the manner in which they are to be made.\nRSA 2000 cP-15 s34;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Samples and tests"
+    },
+    {
+      "clause_id": "s.35",
+      "designation": "35",
+      "text": "35 (1) When a leak or break occurs in a pipeline, the licensee shall immediately cause the Regulator to be informed of the location of the leak or break.\n(2) Where contact is made with a pipeline during any ground disturbance, resulting in a puncture of or crack in the pipeline or in a scratch, gouge, flattening or dent on the surface of the pipeline, or in damage to its protective coating,\n(a) the particular ground disturbance that resulted in the contact with the pipeline shall be immediately stopped and the person responsible for the ground disturbance shall immediately advise the licensee of the pipeline of the location where the contact occurred and the kind of damage that resulted from the contact, and\n(b) the licensee of the pipeline shall immediately notify the Regulator of the location where the contact occurred and the kind of damage that resulted from the contact.\n(3) Where a particular ground disturbance has been stopped pursuant to subsection (2) it shall not be recommenced without the approval of the licensee of a pipeline with which contact was made or, if approval cannot be reasonably obtained from the licensee, without the approval of the Regulator.\n(4) When a leak or break in a pipeline or damage to a pipeline that resulted from a contact described in subsection (2) has been repaired, the Regulator may require the submission of reports in writing, in accordance with the rules.\n(5) When a pipeline that is transmitting oil breaks on Crown land or in a forested area, the licensee shall immediately report the location of the break and the approximate quantity of oil that has escaped, to an employee or officer of the Government designated by the Minister responsible for the Public Lands Act .\n(6) The provisions of this section extend to a pipeline for which there is in force a certificate or an order exempting the pipeline from a certificate made or issued by the National Energy Board under the National Energy Board Act (Canada) and to the person constructing or operating the pipeline as though that person were the licensee of the pipeline.\nRSA 2000 cP-15 s35;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Public Lands Act",
+          "scope": "external",
+          "target_instrument": "ab-public-lands-act",
+          "target_designation": ""
+        }
+      ],
+      "heading": "Leaks and breaks"
+    },
+    {
+      "clause_id": "s.36",
+      "designation": "36",
+      "text": "36 (1) When a substance escapes from a pipeline and it appears to the Regulator that the substance may not otherwise be contained and cleaned up forthwith, the Regulator may\n(a) direct the pipeline operator or licensee, or those pipeline operators or licensees who in the opinion of the Regulator could be responsible for a pipeline from which the substance escaped, to take any steps that the Regulator considers necessary to contain and clean up, to the satisfaction of the Regulator, the substance that has escaped and to prevent further escape of the substance, or\n(b) enter on the area where the substance has escaped and conduct any operations it considers necessary to contain and clean up the substance that has escaped and to prevent further escape of the substance.\n(2) When the Regulator enters on an area pursuant to subsection (1)(b),\n(a) every person responsible for the escape of the substance, every pipeline operator or licensee who in the opinion of the Regulator could be responsible for a pipeline from which the substance escaped and every officer and employee of that person, operator or licensee shall, until the operations to be conducted by the Regulator are completed, obey the orders concerning those operations given by the Regulator or a person or persons the Regulator places in charge of those operations;\n(b) the Regulator may recover, deal with and dispose of the escaped substance as if it were the property of the Regulator, and if any escaped substance is sold, apply the proceeds to pay the costs and expenses of the operations conducted by the Regulator;\n(c) the Regulator may engage any persons it considers necessary to conduct any of the operations on its behalf.\n(3) When any operations are conducted pursuant to this section\n(a) by an operator, licensee or other person under subsection (1)(a) and the operator, licensee or person requests the Regulator to do so, or\n(b) by or on behalf of the Regulator under subsection (1)(b),\nthe Regulator may determine the costs and expenses of the operations and direct by whom and to what extent they are to be paid.\n(4) No action or proceeding may be brought against a person named in a direction issued pursuant to subsection (1)(a) in respect of any act or thing done pursuant to the direction.\nRSA 2000 cP-15 s36;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Clean up of spills"
+    },
+    {
+      "clause_id": "s.37",
+      "designation": "37",
+      "text": "37 (1) Subject to sections 38 to 40, a person who has the right to construct or operate a pipeline under this Act has the right to do so on, across, over or under any highway or road.\n(2) A person exercising a right granted under subsection (1) shall\n(a) during construction or repair of the pipeline, take care to preserve, as far as possible, a free and uninterrupted passage to and over the portion of the highway or road affected, and\n(b) during operation of the pipeline, do nothing to prevent a free and uninterrupted passage to and over the portion of the highway or road affected.\nRSA 1980 cP-8 s38",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Pipeline under highway"
+    },
+    {
+      "clause_id": "s.38",
+      "designation": "38",
+      "text": "38 (1) No pipeline may be constructed on, across, over or under a highway without the approval of the Minister of Transportation and Economic Corridors.\n(2) An application for approval under subsection (1) shall be accompanied with a plan and profile of the portion of the highway affected.\n(3) The land in which an interest is required for a pipeline parallel to a highway shall not be located nearer than\n(a) 30 metres from the boundary of the highway, in the case of a highway other than a freeway under the Highways Development and Protection Act , or 115 metres from the centre line of such a freeway, without the approval of the Minister of Transportation and Economic Corridors, or\n(b) any greater distance from the boundary or centre line that the Regulator stipulates.\n(4) If a pipeline crosses a highway, no bend shall be permitted in that part of the pipeline that is\n(a) within the boundaries of the highway without the approval of the Minister of Transportation and Economic Corridors, or\n(b) within\n(i) 30 metres from the boundary of the highway, in the case of a highway other than a freeway under the Highways Development and Protection Act , or 115 metres from the centre line of such a freeway, without the approval of the Minister of Transportation and Economic Corridors, or\n(ii) any greater distance from the boundary or centre line that the Regulator stipulates.\nRSA 2000 cP-15 s38;2004 cH-8.5 s70; 2012 cR-17.3 s101;2022 c21 s66",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Approval of pipeline"
+    },
+    {
+      "clause_id": "s.39",
+      "designation": "39",
+      "text": "39 (1) No pipeline shall be constructed on, across, over or under a road without the approval of the local authority concerned.\n(2) The land in which an interest is required for a pipeline parallel to a road shall not be located nearer than 30 metres to the boundary of the road without the approval of the local authority concerned.\n(3) If a pipeline crosses a road, no bend shall be permitted in that portion of the pipeline within the boundaries of the road or within 8 metres of the boundary of the road without the approval of the local authority concerned.\nRSA 1980 cP-8 s40",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Pipeline crossing road"
+    },
+    {
+      "clause_id": "s.40",
+      "designation": "40",
+      "text": "40 If the Regulator is satisfied that an approval required by section 39 cannot reasonably be obtained from a municipal corporation or a Metis settlement, it may, on application, grant the required approval subject to any terms and conditions it considers suitable in the circumstances.\nRSA 2000 cP-15 s40;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 39",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "39"
+        }
+      ],
+      "heading": "Regulator approval"
+    },
+    {
+      "clause_id": "s.41",
+      "designation": "41",
+      "text": "41 No pipeline may be constructed on, across, over or under an irrigation canal or ditch under the Irrigation Districts Act or a drainage ditch under the Drainage Districts Act without the approval of the owner, or, if approval cannot reasonably be obtained from the owner, without the approval of the Regulator.\nRSA 2000 cP-15 s41;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Irrigation canal or drainage ditch"
+    },
+    {
+      "clause_id": "s.42",
+      "designation": "42",
+      "text": "42 No ground disturbance may be undertaken in the right of way for a pipeline without the approval of the licensee of the pipeline in accordance with the rules, or, if approval cannot reasonably be obtained from the licensee, without the approval of the Regulator.\nRSA 2000 cP-15 s42;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Approval to undertake ground disturbance"
+    },
+    {
+      "clause_id": "s.43",
+      "designation": "43",
+      "text": "43 When the description of land in a certificate of title issued to a person other than the Crown does not except, reserve or otherwise refer to land, owned by the Crown, that comprises at any time the bed or shore of a lake, river, stream or other body of water then, notwithstanding anything in the Public Lands Act , a person who has the right to construct or operate a pipeline under this Act has the right to do so on, across, over or under that bed or shore.\nRSA 1980 cP-8 s43",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Public Lands Act",
+          "scope": "external",
+          "target_instrument": "ab-public-lands-act",
+          "target_designation": ""
+        }
+      ],
+      "heading": "River or stream"
+    },
+    {
+      "clause_id": "s.44",
+      "designation": "44",
+      "text": "44 No person, without the authority of the Regulator, shall construct a pipeline or part of a pipeline so as to interfere with the present workings of a mine or quarry or obstruct any opening to a mine or quarry.\nRSA 2000 cP-15 s44;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Mines and quarries"
+    },
+    {
+      "clause_id": "s.45",
+      "designation": "45",
+      "text": "45 If during construction or operation of a pipeline any damage occurs to any structure, another pipeline or to a private or public utility, the licensee shall immediately cause the damage to be repaired unless an arrangement has otherwise been made with the owner of that structure, pipeline or utility.\nRSA 1980 cP-8 s45;2000 c12 s2(25)",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Repair of damage"
+    },
+    {
+      "clause_id": "s.46",
+      "designation": "46",
+      "text": "46 (1) No pipeline shall be constructed under a building used or capable of being used as a public building, residence, office, warehouse or factory without the approval of the Regulator, and the Regulator may make its approval subject to any terms and conditions it prescribes.\n(2) Subsection (1) does not apply when the pipeline will deliver a substance to the building for use in the building.\nRSA 2000 cP-15 s46;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Public buildings, etc."
+    },
+    {
+      "clause_id": "s.47",
+      "designation": "47",
+      "text": "47 In sections 48 to 50, “land” means land other than mines or minerals.\nRSA 1980 cP-8 s47;2000 c12 s2(26)",
+      "definitions": [
+        {
+          "term": "land",
+          "definition_text": "land other than mines or minerals"
+        }
+      ],
+      "cross_references": [],
+      "heading": "Definition"
+    },
+    {
+      "clause_id": "s.48",
+      "designation": "48",
+      "text": "48 (1) When a licensee requires an interest in land for the purposes of the licensee’s pipeline, the interest may be acquired in land owned by the Crown or by any other person\n(a) by negotiation with the owner,\n(b) by proceedings under the Surface Rights Act , or\n(c) in respect of patented land as defined in the Metis Settlements Act , by proceedings under Part 4 of the Metis Settlements Act .\n(2) Notwithstanding subsection (1), when a licence for a pipeline contains a stipulation in accordance with section 9(2) and the licensee requires an interest in land for the purposes of that pipeline, the licensee shall not acquire the interest otherwise than by negotiation with the owner.\n(3) When it appears to the Minister of Infrastructure that an interest in land for the purposes of a pipeline of a rural gas utility cannot be acquired in accordance with subsection (2), then, notwithstanding the stipulation contained in the licence, the Minister may direct that the interest be acquired by proceedings under the Surface Rights Act or Part 4 of the Metis Settlements Act under any terms and conditions the Minister prescribes and in that case the operation shall not by reason only of proceeding in that manner, be in contravention of the stipulation contained in the licence.\nRSA 1980 cP-8 s48;1983 c27 s7;1986 c15 s10; 1990 cM-14.3 s279;2000 c12 s2(27)",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 9",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "9"
+        }
+      ],
+      "heading": "Acquisition of interest in lands"
+    },
+    {
+      "clause_id": "s.49",
+      "designation": "49",
+      "text": "49 If a licensee obtains a certificate of approval under the Expropriation Act for the purposes of the licensee’s pipeline pursuant to proceedings commenced before January 1, 1977,\n(a) the certificate of approval, unless otherwise provided, vests in the licensee an exclusive interest in the land described in the certificate for the purposes named in it, with any annexed rights in or over other land that may be specified in the certificate, but the certificate of approval does not give a licensee\n(i) any right or entitlement to a certificate of title under the Land Titles Act for the interest in land acquired by the licensee by the certificate of approval, or\n(ii) the right to carry away sand, gravel, clay or marl from the land in respect of which the certificate of approval was granted,\nand\n(b) the certificate of approval is deemed to be an instrument referred to in section 69 of the Land Titles Act .\nRSA 1980 cP-8 s49;1983 c37 s53;2000 c12 s2(28)",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Effect of orders"
+    },
+    {
+      "clause_id": "s.50",
+      "designation": "50",
+      "text": "50 Subject to section 48(2), if the location of a right of way is precisely defined in the licence, the powers granted by this Part to the licensee of the pipeline apply to land within that location.\nRSA 1980 cP-8 s50;2000 c12 s2(29)",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 48",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "48"
+        }
+      ],
+      "heading": "Land that may be acquired"
+    },
+    {
+      "clause_id": "s.51",
+      "designation": "51",
+      "text": "51 (1) Where a licensee\n(a) contravenes or fails to comply with an order of the Regulator, or\n(b) has an outstanding debt to the Regulator, or to the Regulator to the account of the orphan fund under the Oil and Gas Conservation Act , in respect of discontinuation, abandonment or reclamation costs,\nand the Regulator considers it in the public interest to do so, the Regulator may make a declaration setting out the nature of the contravention, failure to comply or debt and naming one or more directors, officers, agents or other persons who in the Regulator’s opinion were directly or indirectly in control of the licensee at the time of the contravention, failure to comply or failure to pay.\n(2) The Regulator may not make a declaration under subsection (1) unless it first gives written notice of its intention to do so to the affected directors, officers, agents or other persons and gives them at least 10 days to show cause as to why the declaration should not be made.\n(3) Where the Regulator makes a declaration under subsection (1), the Regulator may, subject to any terms and conditions it considers appropriate,\n(a) suspend any operations of a licensee under this Act, the Geothermal Resource Development Act or the Oil and Gas Conservation Act , an approval holder under the Oil and Gas Conservation Act or a permittee, licensee or approval holder under the Mineral Resource Development Act ,\n(b) refuse to consider any application for an identification code, licence or approval from an applicant under this Act, the Geothermal Resource Development Act , the Mineral Resource Development Act or the Oil and Gas Conservation Act or for a permit from an applicant under the Mineral Resource Development Act ,\n(c) refuse to consider an application to transfer a licence under this Act, the Oil and Gas Conservation Act , the Geothermal Resource Development Act or the Mineral Resource Development Act , an approval under the Oil and Gas Conservation Act or the Mineral Resource Development Act or a permit under the Mineral Resource Development Act ,\n(d) require the submission of abandonment and reclamation deposits in an amount determined by the Regulator prior to granting any licence, approval or transfer to an applicant, transferor or transferee under the Oil and Gas Conservation Act , and\n(e) require the submission of abandonment and reclamation deposits in an amount determined by the Regulator for any wells or facilities of any licensee or approval holder under the Oil and Gas Conservation Act ,\nwhere the person named in the declaration is the permittee, licensee, approval holder, applicant, transferee or transferor referred to in clauses (a) to (e) or is a director, officer, agent or other person who in the Regulator’s opinion is directly or indirectly in control of the permittee, licensee, approval holder, applicant, transferee or transferor referred to in clauses (a) to (e).\n(4) This section applies in respect of a contravention, failure to comply or debt whether the contravention, failure to comply or debt arose before or after the coming into force of this section.\nRSA 2000 cP-15 s51;2012 cR-17.3 s101;2020 cG-5.5 s33; 2021 cM-16.8 s60;2023 c9 s23",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "Oil and Gas Conservation Act",
+          "scope": "external",
+          "target_instrument": "ab-ogca-rsa-2000-o-6",
+          "target_designation": ""
+        }
+      ],
+      "heading": "Actions re principals"
+    },
+    {
+      "clause_id": "s.52",
+      "designation": "52",
+      "text": "52 (1) A person who\n(a) obstructs or causes any obstruction to the construction, repair, operation or dismantling of a pipeline,\n(b) wilfully does any damage to a pipeline, or\n(c) harms, removes, defaces or destroys a sign erected under this Act or the rules except for replacement, repair or removal under the rules,\nis guilty of an offence.\n(2) A person who\n(a) whether as a principal or otherwise, contravenes any provision of this Act or of the rules or of any order, direction or licence under this Act,\n(b) either alone or in conjunction or participation with others causes any holder of a licence to contravene any of those provisions, or\n(c) instructs, orders, directs or causes any officer, agent or employee of any holder of an approval or licence to contravene any of those provisions,\nis guilty of an offence.\n(3) A person who prevents, hinders, obstructs, molests or otherwise interferes with, or who fails to assist, a person authorized by the Regulator in the exercise of the powers conferred by section 5(1) is guilty of an offence.\n(4) A person who knowingly makes a false statement in any record required to be kept or any report required to be made by this Act or the rules is guilty of an offence.\nRSA 2000 cP-15 s52;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [
+        {
+          "raw_text": "section 5",
+          "scope": "internal",
+          "target_instrument": "ab-pipeline-act-rsa-2000-p-15",
+          "target_designation": "5"
+        }
+      ],
+      "heading": "Offences"
+    },
+    {
+      "clause_id": "s.53",
+      "designation": "53",
+      "text": "53 A prosecution for an offence under this Act may not be commenced more than 2 years after\n(a) the date on which the offence was committed, or\n(b) the date on which evidence of the offence first came to the attention of the Regulator,\nwhichever is later.\nRSA 2000 cP-15 s53;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Limitation period for prosecution"
+    },
+    {
+      "clause_id": "s.54",
+      "designation": "54",
+      "text": "54 (1) A person who is guilty of an offence under this Act is liable\n(a) in the case of a corporation, to a fine of not more than $500 000, or\n(b) in the case of an individual, to a fine of not more than $50 000.\n(2) No person shall be convicted of an offence under this Act if that person establishes on a balance of probabilities that the person took all reasonable steps to prevent its commission.\n(3) A person who is guilty of an offence under this Act is liable on conviction for each day or part of a day on which the offence occurs or continues.\nRSA 2000 cP-15 s54;2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Penalties"
+    },
+    {
+      "clause_id": "s.55",
+      "designation": "55",
+      "text": "55 Regulations made under this Act that are in force when this section comes into force are deemed to be rules for the purposes of this Act.\n2012 cR-17.3 s101",
+      "definitions": [],
+      "cross_references": [],
+      "heading": "Board regulations deemed to be rules"
+    }
+  ]
+}

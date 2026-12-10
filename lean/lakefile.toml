@@ -1,0 +1,18 @@
+name = "ab-energy"
+version = "0.1.0"
+defaultTargets = ["AbEnergy", "AuditGen", "ab-energy-cli"]
+testDriver = "ab_energy_tests"
+
+[[lean_lib]]
+name = "AbEnergy"
+
+[[lean_lib]]
+name = "AuditGen"
+
+[[lean_exe]]
+name = "ab-energy-cli"
+root = "Main"
+
+[[lean_exe]]
+name = "ab_energy_tests"
+root = "Tests"

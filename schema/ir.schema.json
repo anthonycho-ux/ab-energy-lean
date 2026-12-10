@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ab-energy-lean.local/schema/ir.schema.json",
+  "title": "Alberta Energy Regulatory Instrument IR",
+  "type": "object",
+  "required": [
+    "instrument_id",
+    "title",
+    "issuer",
+    "instrument_type",
+    "effective_date",
+    "source_url",
+    "source_sha256",
+    "sections"
+  ],
+  "properties": {
+    "instrument_id": {
+      "type": "string",
+      "description": "Canonical slug, e.g. aer-directive-060, ab-ogca-rsa-2000-o-6"
+    },
+    "title": { "type": "string" },
+    "issuer": {
+      "type": "string",
+      "enum": ["AER", "AB_KINGS_PRINTER", "ECCC", "JUSTICE_CANADA"]
+    },
+    "instrument_type": {
+      "type": "string",
+      "enum": ["act", "regulation", "directive", "manual", "bulletin"]
+    },
+    "effective_date": { "type": "string", "format": "date" },
+    "source_url": { "type": "string", "format": "uri" },
+    "source_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "enabling_authority": { "type": "string" },
+    "sections": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Section" }
+    }
+  },
+  "$defs": {
+    "Section": {
+      "type": "object",
+      "required": ["clause_id", "designation", "text", "definitions", "cross_references"],
+      "properties": {
+        "clause_id": { "type": "string" },
+        "designation": { "type": "string" },
+        "heading": { "type": "string" },
+        "text": { "type": "string" },
+        "definitions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["term", "definition_text"],
+            "properties": {
+              "term": { "type": "string" },
+              "definition_text": { "type": "string" }
+            }
+          }
+        },
+        "cross_references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["raw_text", "scope", "target_instrument", "target_designation"],
+            "properties": {
+              "raw_text": { "type": "string" },
+              "scope": { "type": "string", "enum": ["internal", "external", "definition"] },
+              "target_instrument": { "type": "string" },
+              "target_designation": { "type": "string" },
+              "target_term": { "type": "string" }
+            }
+          }
+        },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Section" }
+        }
+      }
+    }
+  }
+}
