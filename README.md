@@ -1,35 +1,69 @@
-# `ab-energy-lean` — Alberta Energy Rules-as-Code & Big-5 Lean 4 Audit
+# Alberta Energy Rules-as-Code (`ab-energy-lean`)
 
-Formal Lean 4.36.0 verification kernel and structural cross-reference audit for Alberta's upstream oil and gas regulatory stack (AER Directives 056, 060, 084, 088; Manuals 012, 023; OGCA; OGCR; Pipeline Act; Pipeline Rules) plus Canada's finalized Federal Enhanced Methane Regulations (`CEPA SOR/2025-280`).
+**Verify Alberta provincial and Canadian federal methane compliance before locking in wellpad, battery, or A&D capital.**
 
-> Read the narrative essay behind this project in [`docs/STORY.md`](./docs/STORY.md) and the verification boundaries in [`DISCLAIMER.md`](./DISCLAIMER.md).
+Live tool (no install): **[Open the Pre-Flight Checker](https://anthonycho-ux.github.io/ab-energy-lean/)** | **[7-Slide Executive Summary (PDF)](./launch/linkedin-carousel.pdf)** | **[Read the Project Story](./docs/STORY.md)**
 
-![ab-energy-lean Pre-Flight Checker](./audit/ab-energy-preflight.png)
+![Pre-Flight Checker showing a 2028 battery passing AER Directive 060 while failing Federal CEPA SOR/2025-280](./audit/ab-energy-preflight.png)
 
-## Why This Exists
+## Why Calgary and Houston Leaders Care
 
-Operators in Alberta navigate overlapping provincial statutes, AER directives, regional Peace River overrides (`Directive 084`), and federal methane mandates (`SOR/2025-280`) via static PDFs. `ab-energy-lean` treats the regulatory stack like source code:
+Upstream operators, A&D deal teams, and engineering firms active in Western Canada work under two rulebooks that no longer agree on every compliance date.
 
-1. **Layer 1 — Big-5 Structural & Cross-Reference Audit (`corpus/`, `scripts/run_audit.py`, `audit/faults.csv`):**
-   - Ingests all **10 official King's Printer & AER instruments** (`1,393` sections, `360` definitions, `1,448` cross-references) with verified SHA-256 digests in [`corpus/manifest.json`](./corpus/manifest.json).
-   - Compiles 10 sharded Lean 4 modules (`lean/AuditGen/`) proving **`65` verified reference faults** (`42` dangling internal pointers, `20` live citations to legacy Interim Directives / Informational Letters such as `ID 91-03`, `ID 2001-03`, `IL 93-09`, and `3` broken cross-instrument links), while separating `421` valid external directive references (`Directive 017`, `Directive 039`, `EPEA`) so there are zero false positives.
-2. **Layer 2 — Executable Directive 060 + Directive 084 + Federal Methane Kernel (`lean/AbEnergy/`):**
-   - Formalizes typed physical units (`M3PerDay`, `MolPerKmol`, `EffectiveDate`), Jan 1, 2030 phase-in gates, Peace River overrides, Petrinex vs. OneStop reporting routes, and explicit `HumanAttestation` inputs for discretionary clauses.
-   - Proves **7 theorems** in [`lean/AbEnergy/Theorems.lean`](./lean/AbEnergy/Theorems.lean) with **zero `sorry`** and **zero `axiom`**, including `federal_2028_new_facility_equivalency_conflict` and `federal_2030_legacy_venting_equivalency_conflict`.
-3. **Layer 3 — Zero-Install Pre-Flight Checker UI & 7-Slide Launch Pack (`web/`, `launch/`):**
-   - Static 4-input web checker bit-for-bit parity-tested against all `16` compiled `ab-energy-cli` verdicts, complete with an **Inspect Lean Proof Trace** drawer and **Big-5 Audit Browser**.
+For Calgary operations and regulatory teams, provincial rules and federal methane mandates (`CEPA SOR/2025-280`) diverge starting January 1, 2028. A new facility can pass Alberta Energy Regulator (AER) Directive 060 on paper and still fail federal zero-venting rules. Regional overrides in the Peace River area (`Directive 084`) add tighter venting limits and separate reporting triggers on top.
 
-## Quick Verification (For AER Staff & Operators)
+In Houston, US operators and cross-border buyers evaluating Alberta assets often model compliance on historical provincial standards. That misses upcoming `2028` and `2030` retrofit obligations, automatic ignition mandates, and glycol dehydrator emission controls that change capital budgets and asset valuations.
 
-### Option A — Use the Browser Pre-Flight Checker (No Install)
-Open the hosted static site on GitHub Pages (`https://anthonycho-ux.github.io/ab-energy-lean/`) or serve `web/dist/` locally:
+This project turns those overlapping rules, effective dates, and reporting routes into one deterministic checker, paired with a line-by-line audit of the provincial rulebook.
+
+## What You Get in 60 Seconds
+
+The browser tool requires zero installation and tests a facility against `16` benchmark scenarios or custom inputs across `2026`, `2028`, and `2030` rule cutoffs. Enter asset type, install date, region, flare or vent volume, H2S level, ignition type, and dehydrator controls to get separate AER and federal verdicts alongside exact Petrinex and OneStop reporting triggers.
+
+Rules with fixed physical cutoffs (`500 m3/day` Directive 060 vent limits, `10 mol/kmol` sour gas ignition thresholds, and federal zero-venting dates) are verified mathematically in Lean 4. Discretionary calls above `900 m3/day`, including economic conservation evaluations and `500 m` resident notifications, are flagged explicitly for human engineering and legal sign-off rather than automated away.
+
+Every section and cross-reference across `1,393` live clauses was also audited against official Alberta statutory and AER publications. That check uncovered **`65` broken or outdated citations** still sitting in active documents, each linked back to its source URL and SHA-256 document hash.
+
+![Big-5 Audit Browser showing 10 instruments audited and 65 verified citation faults](./audit/ab-energy-audit-browser.png)
+
+## Key Findings at a Glance
+
+| Metric | Verified Result | Business Impact |
+| --- | --- | --- |
+| Instruments audited | `10` official Alberta statutes plus AER directives and manuals | Covers upstream licensing, flaring/venting, Peace River, and lifecycle rules |
+| Clauses and links checked | `1,393` sections, `1,448` cross-references | Full structural coverage tied to SHA-256 document hashes |
+| Broken internal pointers | `42` dangling section references | Applicants and engineers sent to sections that do not exist |
+| Retired directives still cited | `20` live links to pre-2002 documents (`ID 91-03`, `ID 2001-03`, `IL 93-09`) | Active manuals point teams toward superseded guidance |
+| Broken cross-document links | `3` mismatched directive-to-manual pointers | Licensing handbooks (`Manual 012`) reference missing Directive 056/060 sections |
+| Valid external references | `421` checked cleanly | Zero false alarms on active rules such as `Directive 017` and `EPEA` |
+| Formal compliance theorems | `7` proved in Lean 4 with zero ungrounded assumptions | Locks down `2028` and `2030` provincial-federal traps across `16` benchmark scenarios |
+
+## Example Conflicts This Tool Catches
+
+| Scenario | Provincial AER Result | Federal / Regional Reality |
+| --- | --- | --- |
+| **2028 New Battery Trap** (`300 m3/day` sweet gas, installed Feb 2028, General Alberta) | Passes AER Directive 060 (`<= 500 m3/day` vent limit) | Fails Federal `CEPA SOR/2025-280 s. 26` (zero routine venting on new sites from 2028) |
+| **2030 Legacy Well Cliff** (`300 m3/day` sweet gas, installed Jan 2024, General Alberta) | Passes AER Directive 060 OVG cap before 2030 | Fails Federal `CEPA SOR/2025-280 s. 30` on January 1, 2030 |
+| **Peace River Override** (`350 m3/day` sweet battery moved from General Alberta) | Passes General Alberta Directive 060 | Fails Peace River `Directive 084` and triggers monthly OneStop reporting on top of Petrinex |
+
+## Scope and Disclaimer
+
+`ab-energy-lean` is an open-source technical and regulatory verification aid. It is not legal or engineering advice and does not replace official provincial or federal filings through the AER, ECCC, Petrinex, or OneStop. See [`DISCLAIMER.md`](./DISCLAIMER.md) for verification boundaries.
+
+---
+
+## Technical Verification and Local Reproduction
+
+Engineering and regulatory policy teams can inspect the formal proofs or re-run the entire audit locally.
+
+### Option A: Serve the Pre-Flight Checker Locally
 
 ```bash
 cd web && npm run build
 python3 -m http.server 8080 --directory dist
 ```
 
-### Option B — Reproduce Every Lean Proof & CSV Audit Locally
+### Option B: Reproduce the Lean 4 Proofs and Audit CSV
 
 Prerequisites: [Lean 4 (`elan`)](https://leanprover.github.io/lean4/doc/setup.html), Python 3.11+, Node.js 20+.
 
@@ -40,7 +74,7 @@ python3 -m venv .venv
 # 1. Validate all 10 parsed regulatory IR files against schema/ir.schema.json
 make validate-ir
 
-# 2. Build the Lean 4 kernel & 10 sharded AuditGen proof modules (zero sorry/axiom)
+# 2. Build the Lean 4 kernel & 10 sharded AuditGen proof modules
 make build-lean
 
 # 3. Run all 13 kernel & AuditGen tests
@@ -73,14 +107,17 @@ make web-build && (cd web && npm test)
 
 ## Repository Map
 
-- `schema/` — JSON Schema (Draft 2020-12) contracts for regulatory IR (`ir.schema.json`) and pre-flight verdicts (`verdict.schema.json`).
-- `corpus/` — Verified download manifest (`manifest.json`), extracted plain text (`text/`), and schema-valid IR (`ir/`).
-- `scripts/` — Reproducible corpus fetcher, IR parser, cross-reference auditor, and schema validators.
-- `lean/` — Lean 4.36.0 formalization (`AbEnergy/`), generated audit shards (`AuditGen/`), CLI (`Main.lean`), and test suite (`Tests.lean`).
-- `audit/` — Traced output `faults.csv`, `summary.json`, 16 canonical `ab-energy-cli` verdicts, and independent cross-family critic report (`critic-review.md`).
-- `web/` — Static zero-bundler Pre-Flight Checker + Big-5 Audit Browser + 16-scenario parity test + Chromium E2E test.
-- `launch/` — 7-slide LinkedIn PDF carousel (`linkedin-carousel.pdf`) and AER constructive outreach note (`aer-heads-up-note.md`).
+| Folder | Contents |
+| --- | --- |
+| `audit/` | Traced `faults.csv`, `summary.json`, `16` canonical CLI verdicts, and cross-family critic report (`critic-review.md`) |
+| `corpus/` | Verified download manifest (`manifest.json`), extracted text (`text/`), and schema-valid regulatory IR (`ir/`) |
+| `docs/` | Narrative project story (`STORY.md`) and sourced fact pack (`FACT_PACK.md`) |
+| `launch/` | 7-slide LinkedIn executive PDF (`linkedin-carousel.pdf`) and AER outreach note (`aer-heads-up-note.md`) |
+| `lean/` | Lean 4.36.0 formalization (`AbEnergy/`), generated audit shards (`AuditGen/`), CLI (`Main.lean`), and test suite (`Tests.lean`) |
+| `schema/` | JSON Schema (Draft 2020-12) contracts for regulatory IR (`ir.schema.json`) and pre-flight verdicts (`verdict.schema.json`) |
+| `scripts/` | Corpus fetcher, IR parser, cross-reference auditor, and schema validators |
+| `web/` | Static zero-bundler Pre-Flight Checker, Big-5 Audit Browser, 16-scenario parity test, and Chromium E2E test |
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](./LICENSE) — matching the Lean 4 toolchain, preserving clear attribution and modification notices if anyone adapts these rules, and providing an express patent grant for industry and regulatory adopters. See [`DISCLAIMER.md`](./DISCLAIMER.md) for non-legal-advice scope.
+Licensed under the [Apache License, Version 2.0](./LICENSE), matching the Lean 4 toolchain and including an express patent grant for industry and regulatory adopters.
